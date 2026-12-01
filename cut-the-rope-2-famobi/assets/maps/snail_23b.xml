@@ -1,0 +1,24 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="booka" timer="-1" />
+<fruit_challenge minFruits="57" />
+</layer>
+<layer name="Objects">
+<snail x="91" y="116" attachTo="a" speed="2" percent="0.0" activeOnStart="0" />
+<booka x="89" y="73" id="booka" />
+<booka x="152" y="72" id="booka" />
+<polygon_materialized x="82" y="121" material="wood" polygon="-17,-8,-10,-36,10,-35,34,-35,56,-35,74,-35,99,-41,98,-4,71,2,38,2," smoothFactor="5" id="a" />
+<polygon_materialized x="290" y="197" material="wood" polygon="-20,-10,-25,-40,-15,-64,1,-80,26,-40,20,-9," smoothFactor="5" id="b" />
+<polygon_materialized x="75" y="457" material="wood" polygon="-53,-28,-60,-122,-57,-184,-33,-230,-4,-185,-26,-143,-38,-97,-27,-37," smoothFactor="5" id="c" />
+<frog x="294" y="160" path="-227,106," tongueOut="0" />
+<polygon_materialized x="54" y="455" material="wood" polygon="-14,-32,15,-15,86,-10,110,-16,125,-34,136,-62,156,-65,182,-68,207,-66,203,-42,184,-19,155,1,107,15," smoothFactor="5" id="w" />
+<omnom x="130" y="417" id="omnom" angle="0" />
+<candy x="121" y="71" id="candy" />
+<balloonGenerator x="109" y="343" rope_length="50" balloons="1" />
+<star x="105" y="196" showPath="true" cyclePath="false" speed="1.0" />
+<star x="218" y="365" showPath="true" cyclePath="false" speed="1.0" />
+<star x="169" y="294" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

@@ -1,0 +1,21 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="city" characterPreview="thrower" characterPreviewDelay="0" tutorial="none" clocks="true" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="3" />
+<fruit_challenge minFruits="21" />
+</layer>
+<layer name="Objects">
+<candy x="245" y="217" id="candy" />
+<omnom x="228" y="134" id="omnom" angle="0" />
+<star x="170" y="137" showPath="true" cyclePath="false" speed="1.0" />
+<star x="126" y="177" showPath="true" cyclePath="false" speed="1.0" />
+<star x="94" y="232" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="223" y="199" material="wood" polygon="-23,-12,-26,-39,13,-43,50,-45,52,-19,40,-3," smoothFactor="2" />
+<thrower x="62" y="332" id="thrower" angle="15" />
+<polygon_materialized x="75" y="403" material="wood" polygon="-27,-1,-53,-19,-62,-45,-56,-58,-20,-52,27,-38,28,-7," smoothFactor="2" />
+<polygon_materialized x="161" y="348" material="wood" polygon="43,-12,55,8,34,33,-29,34,-31,9," smoothFactor="2" />
+<polygon_materialized x="261" y="338" material="wood" polygon="-34,-3,-40,-16,-10,-36,13,-59,31,-50,23,-8," smoothFactor="2" />
+<tutorial_tap x="55" y="343" delay="1.5" />
+</layer>
+</map>

@@ -1,0 +1,28 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" clocks="0" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="gremlin" timer="-1" />
+<fruit_challenge minFruits="43" />
+</layer>
+<layer name="Objects">
+<candy x="155" y="53" id="candy" />
+<omnom x="279" y="372" id="omnom" angle="0" />
+<rectangle_materialized x="162" y="312" material="wood_dynamic" width="100" height="20" angle="0" id="b" />
+<balloon x="201" y="53" length="130" target_x="-60" target_y="0" target_id="e" />
+<balloon x="111" y="53" length="130" target_x="-60" target_y="0" target_id="r" />
+<frog x="287" y="85" path="-244,0," tongueOut="true" />
+<polygon_materialized x="10" y="84" material="wood" polygon="-1,-32,10,-45,35,-47,37,-19,35,9," smoothFactor="5" />
+<star x="67" y="294" showPath="true" cyclePath="false" speed="1.0" />
+<star x="231" y="335" showPath="true" cyclePath="false" speed="1.0" />
+<star x="160" y="197" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="286" y="327" material="wood" polygon="-30,-8,-31,-75,-32,-284,-23,-296,4,-284,39,-163,31,-72," smoothFactor="5" />
+<gremlin x="161" y="282" angle="0" />
+<pump x="278" y="153" angle="270" />
+<rectangle_materialized x="122" y="261" material="wood_dynamic" width="120" height="20" angle="90" id="r" />
+<pin x="121" y="312" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="208" y="311" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="204" y="262" material="wood_dynamic" width="120" height="20" angle="90" id="e" />
+<water x="153" y="379" flowspeed="0" />
+</layer>
+</map>

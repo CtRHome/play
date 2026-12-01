@@ -1,0 +1,27 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="canyon" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="1" minScore="-1" maxRopes="-1" forbiddenElements="frog" timer="-1" />
+<fruit_challenge minFruits="41" gift="none" />
+</layer>
+<layer name="Objects">
+<polygon_materialized x="84" y="153" material="wood" polygon="7,-3,19,-2,31,8,38,18,28,28,10,24,5,14," smoothFactor="1" />
+<polygon_materialized x="83" y="257" material="wood" polygon="10,-7,21,-3,31,8,38,18,31,23,13,25,6,16," smoothFactor="1" />
+<polygon_materialized x="79" y="362" material="wood" polygon="9,-5,18,-6,32,5,39,15,34,21,16,26,4,17,3,10," smoothFactor="1" />
+<polygon_materialized x="215" y="55" material="wood" polygon="-14,29,-10,45,6,66,2,138,6,203,-6,245,17,278,45,293,49,261,45,228,46,206,60,192,67,177,48,112,27,91,34,44,47,19,47,9,29,0,14,-7," smoothFactor="1" />
+<frog x="228" y="84" path="-109,83," tongueOut="false" />
+<frog x="241" y="185" path="-122,86," tongueOut="false" />
+<frog x="236" y="293" path="-121,80," tongueOut="false" />
+<star x="31" y="161" showPath="true" cyclePath="false" speed="1.0" />
+<star x="190" y="294" showPath="true" cyclePath="false" speed="1.0" />
+<star x="37" y="400" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="63" y="62" length="65" target_x="0" target_y="0" target_id="c" balloons="0" />
+<circle_materialized x="111" y="103" material="wood_dynamic" radius="25" id="c" />
+<candy x="210" y="149" id="candy" />
+<grab x="300" y="133" length="100" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<polygon_materialized x="311" y="408" material="wood" polygon="9,63,-56,53,-66,55,-92,66,-117,60,-135,49,-129,30,-17,35,-17,14,-26,-17,-44,-30,-65,-49,-80,-76,-52,-66,-50,-59,-42,-43,-26,-35," smoothFactor="1" />
+<omnom x="259" y="410" id="omnom" angle="3" />
+<rope_instance x="283" y="30" length="45" body1_id="c" x_shift_1="0" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+</layer>
+</map>

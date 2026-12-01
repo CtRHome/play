@@ -1,0 +1,30 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Layer 1">
+<circle_materialized x="78" y="258" material="wood_dynamic" radius="25" id="c" hardness="0.1" />
+<polygon_materialized x="172" y="295" material="wood" polygon="-15,4,-40,-12,-63,-39,-58,-55,-35,-55,4,-55,52,-55,59,-53,63,-39,58,-23,43,-14,23,-7," smoothFactor="3" hardness="0.1" />
+<candy x="227" y="309" id="candy" type="type_0" />
+<grab x="223" y="49" length="75" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<omnom x="195" y="212" id="omnom" angle="0" scale="100" type="type_0" />
+<booka x="222" y="127" id="booka" />
+<polygon_materialized x="118" y="383" material="wood" polygon="-22,-5,-22,-25,-2,-28,21,-31,53,-33,79,-29,103,-25,136,-21,150,-21,162,-24,166,-41,166,-79,166,-109,156,-145,145,-164,123,-199,125,-214,141,-220,162,-229,175,-234,190,-223,189,-169,188,-105,188,15,167,52,130,54,71,26,31,8," smoothFactor="3" hardness="0.1" />
+<booka x="110" y="85" id="booka2" />
+<pump x="264" y="399" angle="0" power="0.15" />
+<star x="151" y="85" showPath="true" cyclePath="false" speed="1.0" />
+<star x="122" y="329" showPath="true" cyclePath="false" speed="1.0" />
+<star x="258" y="272" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="26" y="103" length="80" target_x="0" target_y="0" target_id="booka2" balloons="0" />
+<grab x="169" y="261" length="85" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="26" y="159" length="108" target_x="0" target_y="0" target_id="c" balloons="0" />
+<grab x="295" y="245" length="90" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="169" y="261" length="90" target_x="0" target_y="0" target_id="c" balloons="0" />
+<grab x="223" y="49" length="110" target_x="0" target_y="0" target_id="booka2" balloons="0" />
+<polygon_materialized x="13" y="100" material="wood" polygon="10,-10,27,0,31,29,34,52,36,71,10,83,-1,70,0,43," smoothFactor="3" hardness="0.1" />
+<polygon_materialized x="210" y="22" material="wood" polygon="-14,18,-7,42,20,49,37,36,31,1," smoothFactor="3" hardness="0.1" />
+</layer>
+</map>

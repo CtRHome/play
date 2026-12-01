@@ -1,0 +1,24 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" clocks="0" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="0" forbiddenElements="none" timer="5" />
+<fruit_challenge minFruits="34" />
+</layer>
+<layer name="Objects">
+<gremlin x="43" y="335" angle="0" />
+<circle_materialized x="44" y="304" material="wood_dynamic" radius="25" id="c" />
+<gremlin x="277" y="330" angle="0" />
+<circle_materialized x="275" y="288" material="wood_dynamic" radius="25" id="d" />
+<rectangle_materialized x="160" y="327" material="wood_dynamic" width="110" height="20" angle="0" id="b" />
+<candy x="201" y="301" id="candy" />
+<star x="205" y="235" showPath="true" cyclePath="false" speed="1.0" />
+<star x="120" y="191" showPath="true" cyclePath="false" speed="1.0" />
+<star x="163" y="117" showPath="true" cyclePath="false" speed="1.0" />
+<rope_instance x="31" y="60" length="30" body1_id="c" x_shift_1="0" y_shift_1="0" body2_id="b" x_shift_2="-55" y_shift_2="0" />
+<rope_instance x="88" y="62" length="30" body1_id="d" x_shift_1="0" y_shift_1="0" body2_id="b" x_shift_2="55" y_shift_2="0" />
+<omnom x="138" y="382" id="omnom" angle="0" />
+<polygon_materialized x="311" y="352" material="wood" polygon="-51,0,-71,-4,-74,-19,-68,-207,-67,-250,-87,-252,-90,-142,-92,0,-78,20,-34,20,-3,19," smoothFactor="2" />
+<polygon_materialized x="11" y="357" material="wood" polygon="38,0,62,-5,66,-39,67,-89,69,-254,91,-254,90,-218,88,17,96,54,157,57,191,70,211,84,206,93,139,87,75,82,62,53,62,25,42,18,2,24," smoothFactor="3" />
+</layer>
+</map>

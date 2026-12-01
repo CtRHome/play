@@ -1,0 +1,27 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="9" />
+<fruit_challenge minFruits="27" />
+</layer>
+<layer name="Objects">
+<polygon_materialized x="93" y="307" material="wood" polygon="-7,-17,6,-24,34,-24,110,-25,160,-26,178,-24,183,-10,173,0,142,1,43,1," smoothFactor="3" id="cd" />
+<rectangle_materialized x="136" y="273" material="wood_dynamic" width="70" height="20" angle="0" id="b" />
+<rectangle_materialized x="137" y="214" material="wood_dynamic" width="135" height="16" angle="90" id="b" />
+<rectangle_materialized x="148" y="137" material="wood_dynamic" width="170" height="16" angle="-50" id="b" />
+<rectangle_materialized x="81" y="184" material="wood_dynamic" width="60" height="20" angle="35" id="b" />
+<pin x="98" y="195" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="136" y="151" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="137" y="274" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<snail x="98" y="348" attachTo="cd" speed="1.5" percent="94" activeOnStart="0" />
+<star x="244" y="76" showPath="true" cyclePath="false" speed="1.0" />
+<star x="187" y="151" showPath="true" cyclePath="false" speed="1.0" />
+<candy x="103" y="96" id="candy" />
+<polygon_materialized x="13" y="113" material="wood" polygon="4,28,28,42,61,35,94,18,108,-6,91,-1,77,-6,59,-27,37,-29,15,-21," smoothFactor="3" />
+<pump x="48" y="120" angle="65" />
+<star x="113" y="246" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="69" y="450" material="wood" polygon="-31,-23,-55,-59,-65,-114,-54,-185,-42,-197,-32,-190,-42,-158,-44,-118,-30,-69,-9,-48,17,-36,60,-26,111,-26,125,-30,136,-41,156,-43,154,-25,139,-8,115,5,80,9,38,8," smoothFactor="2" />
+<omnom x="161" y="401" id="omnom" angle="0" />
+</layer>
+</map>

@@ -1,0 +1,24 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="booka" />
+<fruit_challenge minFruits="45" />
+</layer>
+<layer name="Objects">
+<omnom x="207" y="282" id="omnom" angle="0" />
+<grab x="186" y="55" length="80" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<candy x="181" y="146" id="candy" />
+<booka x="20" y="140" id="booka" />
+<star x="55" y="318" showPath="true" cyclePath="0" speed="1.0" />
+<star x="201" y="340" showPath="true" cyclePath="0" speed="1.0" />
+<grab x="25" y="57" length="80" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<water x="159" y="277" flowspeed="0" />
+<booka x="281" y="146" id="booka1" />
+<grab x="284" y="56" length="80" target_x="0" target_y="0" target_id="booka1" balloons="0" />
+<star x="181" y="192" showPath="true" cyclePath="false" speed="1.0" />
+<rope_instance x="103" y="146" length="100" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="booka" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="238" y="147" length="70" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="booka1" x_shift_2="0" y_shift_2="0" />
+<clover x="201" y="416" />
+</layer>
+</map>

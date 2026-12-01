@@ -1,0 +1,21 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="84" />
+</layer>
+<layer name="Objects">
+<magnet x="80" y="83" />
+<candy x="254" y="274" id="candy" />
+<grab x="258" y="130" length="145" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="126" y="250" length="145" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<star x="285" y="274" showPath="true" cyclePath="false" speed="1.0" />
+<star x="137" y="204" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="150" y="398" material="wood" polygon="30,5,52,4,62,-11,69,-29,69,-53,24,-64,36,-84,67,-78,107,-70,117,-61,119,-50,106,-43,101,-31,105,-11,107,12,91,27,61,27,3,28," smoothFactor="2" />
+<omnom x="177" y="374" id="omnom" angle="0" />
+<star x="119" y="370" showPath="true" cyclePath="false" speed="1.0" />
+<tutorial_tap x="86" y="96" delay="0.5" />
+<polygon_materialized x="23" y="51" material="wood" polygon="-1,38,2,85,39,74,110,33,126,7,124,-11,98,-13,72,-13,38,-14," smoothFactor="2" />
+</layer>
+</map>

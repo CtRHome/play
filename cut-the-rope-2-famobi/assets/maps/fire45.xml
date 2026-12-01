@@ -1,0 +1,26 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="39" gift="none" />
+</layer>
+<layer name="Objects">
+<omnom x="57" y="299" id="omnom" angle="0" />
+<candy x="238" y="84" id="candy" />
+<polygon_materialized x="197" y="327" material="wood" polygon="40,-11,59,-16,75,-28,78,-48,73,-136,78,-174,120,-188,123,-21,87,60,67,58,68,38,58,18,21,20,15,50,23,97,-37,121,-98,128,-115,99,-106,36,-110,19,-149,22,-138,55,-191,64,-180,-90,-166,-84,-175,-41,-166,-10,-144,-4,-97,-5,-87,12,-88,68,-75,82,-41,83,-6,81,2,72,-5,27," smoothFactor="3" />
+<frog x="299" y="255" path="-271,0," tongueOut="false" />
+<polygon_materialized x="114" y="150" material="wood" polygon="-46,13,-56,33,-42,46,-22,46,31,46,56,40,59,21,49,7," smoothFactor="3" id="r" />
+<snail x="158" y="117" attachTo="r" speed="-5.0" percent="0" activeOnStart="false" />
+<thrower x="157" y="382" id="thrower" angle="0" />
+<star x="236" y="298" showPath="true" cyclePath="false" speed="1.0" />
+<star x="56" y="226" showPath="true" cyclePath="false" speed="1.0" />
+<star x="239" y="146" showPath="true" cyclePath="false" speed="1.0" />
+<fireball x="157" y="348" id="f" />
+<rectangle_materialized x="210" y="93" material="wood_dynamic" width="50" height="20" angle="45" id="j" />
+<pin x="275" y="83" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="90" use_explicit_scale="true" explicit_scale="0.7" />
+<frog x="296" y="173" path="-199,151," tongueOut="0" />
+<rectangle_materialized x="265" y="93" material="wood_dynamic" width="50" height="20" angle="-45" id="b" />
+<pin x="198" y="82" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="true" explicit_scale="0.7" />
+</layer>
+</map>

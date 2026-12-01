@@ -1,0 +1,29 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="booka" timer="-1" />
+<fruit_challenge minFruits="90" />
+</layer>
+<layer name="Objects">
+<candy x="172" y="111" id="candy" />
+<magnet x="35" y="281" />
+<booka x="168" y="220" id="booka" />
+<omnom x="271" y="386" id="omnom" angle="0" />
+<polygon_materialized x="1" y="418" material="wood" polygon="73,0,65,43,35,49,2,29," smoothFactor="1" />
+<star x="41" y="349" showPath="true" cyclePath="false" speed="1.0" />
+<star x="283" y="286" showPath="true" cyclePath="0" speed="1.0" />
+<rope_instance x="170" y="162" length="40" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="booka" x_shift_2="0" y_shift_2="0" />
+<balloon x="152" y="55" length="40" target_x="0" target_y="0" target_id="candy" />
+<magnet x="291" y="114" />
+<booka x="164" y="288" id="booka1" />
+<balloon x="190" y="55" length="40" target_x="0" target_y="0" target_id="candy" />
+<rope_instance x="167" y="253" length="40" body1_id="booka" x_shift_1="0" y_shift_1="0" body2_id="booka1" x_shift_2="0" y_shift_2="0" />
+<polygon_materialized x="5" y="11" material="wood" polygon="84,-13,94,9,126,4,125,-11,184,-11,263,-9,310,5,307,26,4,26," smoothFactor="1" />
+<polygon_materialized x="130" y="419" material="wood" polygon="62,0,68,50,15,55,-6,47," smoothFactor="1" />
+<polygon_materialized x="238" y="419" material="wood" polygon="76,0,84,30,16,38," smoothFactor="1" />
+<polygon_materialized x="315" y="93" material="wood" polygon="5,33,-9,48,-33,50,-46,42,-52,24,-49,6,-28,-7," smoothFactor="1" />
+<polygon_materialized x="52" y="254" material="wood" polygon="11,23,4,38,-9,50,-35,53,-50,37,-49,15,-35,1,-16,-1," smoothFactor="1" />
+<star x="163" y="389" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

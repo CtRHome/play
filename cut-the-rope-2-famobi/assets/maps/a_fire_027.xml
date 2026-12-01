@@ -1,0 +1,27 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="thrower" timer="-1" />
+<fruit_challenge minFruits="40" gift="none" />
+</layer>
+<layer name="Objects">
+<candy x="211" y="56" id="candy" />
+<polygon_materialized x="182" y="84" material="wood" polygon="19,3,57,1,70,-50,57,-57,48,-46,52,-32,45,-17,13,-20,3,-25,-26,-22,-18,-8," smoothFactor="3" />
+<rope_instance x="207" y="114" length="60" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="f" x_shift_2="0" y_shift_2="0" />
+<fireball x="206" y="172" id="f" />
+<pump x="289" y="250" angle="-45" />
+<rectangle_materialized x="207" y="234" material="wood_dynamic" width="73" height="20" angle="15" id="b" />
+<rectangle_materialized x="87" y="200" material="wood_dynamic" width="70" height="20" angle="15" id="b" />
+<polygon_materialized x="208" y="350" material="wood" polygon="51,-11,58,-42,60,-61,95,-67,106,-77,107,-122,106,-164,97,-168,49,-126,37,-111,36,-77,35,-27,25,-20,-4,-20,-35,-20,-40,-22,-43,-55,-41,-115,-42,-134,-63,-141,-83,-135,-88,-106,-88,-48,-82,-14,-46,-1," smoothFactor="3" />
+<thrower x="206" y="312" id="thrower" angle="0" />
+<pin x="184" y="228" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="true" explicit_scale="0.7" />
+<pin x="62" y="193" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="-1.3" max_force="7" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" />
+<trigger x="208" y="90" angle="180" />
+<polygon_materialized x="10" y="145" material="wood" polygon="35,31,34,88,34,204,52,242,109,260,173,264,245,267,242,285,204,288,79,286,6,236,0,109," smoothFactor="3" />
+<omnom x="203" y="380" id="omnom" angle="0" />
+<star x="85" y="280" showPath="true" cyclePath="false" speed="1.0" />
+<star x="204" y="264" showPath="true" cyclePath="false" speed="1.0" />
+<star x="147" y="176" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

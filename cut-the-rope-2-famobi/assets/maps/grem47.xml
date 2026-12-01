@@ -1,0 +1,25 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="1" minScore="-1" maxRopes="-1" forbiddenElements="frog" timer="-1" />
+<fruit_challenge minFruits="43" gift="none" />
+</layer>
+<layer name="Objects">
+<candy x="163" y="296" id="candy" />
+<balloon x="62" y="332" length="80" target_x="0" target_y="0" target_id="candy" />
+<star x="135" y="331" showPath="true" cyclePath="false" speed="1.0" />
+<star x="245" y="240" showPath="true" cyclePath="false" speed="1.0" />
+<star x="91" y="122" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="242" y="127" id="omnom" angle="0" />
+<water x="165" y="274" flowspeed="0" />
+<gremlin x="63" y="298" angle="180" />
+<polygon_materialized x="207" y="338" material="wood" polygon="13,-85,51,-84,103,-83,108,-61,24,-53,22,15,19,27,12,25," smoothFactor="3" />
+<balloon x="261" y="332" length="120" target_x="0" target_y="0" target_id="candy" />
+<gremlin x="262" y="298" angle="180" />
+<polygon_materialized x="11" y="254" material="wood" polygon="53,0,102,3,108,23,106,74,94,113,85,114,82,60,76,25,45,26,4,27," smoothFactor="3" />
+<frog x="43" y="70" path="169,88," tongueOut="0" />
+<polygon_materialized x="217" y="153" material="wood" polygon="30,0,51,0,57,39,-4,40," smoothFactor="3" />
+<polygon_materialized x="9" y="44" material="wood" polygon="60,0,59,49,-2,48," smoothFactor="2" />
+</layer>
+</map>

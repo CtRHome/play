@@ -1,0 +1,148 @@
+[7a4d7184e44995051cf5688f73ca427a]
+  <achievements_config>
+        <achievement name="acForestCompleted" reveal_on="0-0">
+            <reward>
+                <bomb amount="1"/>
+            </reward>
+        </achievement>
+        <achievement name="acForestPerfect" reveal_on="0-0">
+            <reward>
+                <gold amount="150"/>
+            </reward>
+        </achievement>
+        <achievement name="acSandCompleted" reveal_on="0-24">
+            <reward>
+                <bomb amount="2"/>
+            </reward>
+        </achievement>
+        <achievement name="acSandPerfect" reveal_on="0-24">
+            <reward>
+                <gold amount="180"/>
+            </reward>
+        </achievement>
+        <achievement name="acJunkyardCompleted" reveal_on="1-20">
+            <reward>
+                <teleport amount="1"/>
+            </reward>
+        </achievement>
+        <achievement name="acJunkyardPerfect" reveal_on="1-20">
+            <reward>
+                <gold amount="200"/>
+            </reward>
+        </achievement>
+        <achievement name="acParkCompleted" reveal_on="2-20">
+            <reward>
+                <teleport amount="2"/>
+            </reward>
+        </achievement>
+        <achievement name="acParkPerfect" reveal_on="2-20">
+            <reward>
+                <bomb amount="5"/>
+            </reward>
+        </achievement>
+        <achievement name="acUndergroundCompleted" reveal_on="3-22">
+            <reward>
+                <teleport amount="2"/>
+            </reward>
+        </achievement>
+        <achievement name="acUndergroundPerfect" reveal_on="3-22">
+            <reward>
+                <gold amount="250"/>
+            </reward>
+        </achievement>
+        <achievement name="acMarketCompleted" reveal_on="4-20">
+            <reward>
+                <teleport amount="3"/>
+            </reward>
+        </achievement>
+        <achievement name="acMarketPerfect" reveal_on="4-20">
+            <reward>
+                <hint amount="1"/>
+            </reward>
+        </achievement>
+        <achievement name="acRopes200" reveal_on="0-0">
+            <reward>
+                <bomb amount="2"/>
+            </reward>
+        </achievement>
+        <achievement name="acAir10" reveal_on="0-0">
+            <reward>
+                <balloons amount="5"/>
+            </reward>
+        </achievement>
+        <achievement name="acCuriosity" reveal_on="0-0">
+            <reward>
+                <balloons amount="2"/>
+            </reward>
+        </achievement>
+        <achievement name="acMissions100" reveal_on="0-6">
+            <reward>
+                <gold amount="250"/>
+            </reward>
+        </achievement>
+        <achievement name="acCatch10" reveal_on="0-10">
+            <reward>
+                <gold amount="50"/>
+            </reward>
+        </achievement>
+        <achievement name="acBaloons100" reveal_on="0-5">
+            <reward>
+                <bomb amount="3"/>
+            </reward>
+        </achievement>
+        <achievement name="acSeaStars10" reveal_on="1-14">
+            <reward>
+                <gold amount="80"/>
+            </reward>
+        </achievement>
+        <achievement name="acTipTongue" reveal_on="0-24">
+            <reward>
+                <balloons amount="3"/>
+            </reward>
+        </achievement>
+        <achievement name="acBlues100" reveal_on="1-20">
+            <reward>
+                <balloons amount="5"/>
+            </reward>
+        </achievement>
+        <achievement name="acLevitation" reveal_on="2-9">
+            <reward>
+                <balloons amount="5"/>
+            </reward>
+        </achievement>
+        <achievement name="acCreepyFlight" reveal_on="3-22">
+            <reward>
+                <bomb amount="5"/>
+            </reward>
+        </achievement>
+        <achievement name="acBooAlert" reveal_on="3-22">
+            <reward>
+                <balloons amount="7"/>
+            </reward>
+        </achievement>
+        <achievement name="acSlowSteady" reveal_on="4-20">
+            <reward>
+                <gold amount="150"/>
+            </reward>
+        </achievement>
+        <achievement name="acRoundupOfFriends" reveal_on="0-14">
+            <reward>
+                <bomb amount="7"/>
+            </reward>
+        </achievement>
+        <achievement name="acVictoriousCombo" reveal_on="0-14">
+            <reward>
+                <teleport amount="2"/>
+            </reward>
+        </achievement>
+        <achievement name="acTurnTheTables" reveal_on="0-14">
+            <reward>
+                <gold amount="150"/>
+            </reward>
+        </achievement>
+        <achievement name="acRichCrop" reveal_on="0-14">
+            <reward>
+                <hint amount="1"/>
+            </reward>
+        </achievement>
+    </achievements_config>

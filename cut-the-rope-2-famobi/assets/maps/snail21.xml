@@ -1,0 +1,29 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="snail" timer="-1" />
+<fruit_challenge minFruits="75" />
+</layer>
+<layer name="Objects">
+<candy x="145" y="206" id="candy" />
+<polygon_materialized x="92" y="161" material="wood" polygon="124,0,171,0,171,30,105,30,22,30,-52,30,-50,0," smoothFactor="3" id="q" />
+<rope_instance x="125" y="265" length="60" body1_id="r" x_shift_1="-30" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="183" y="265" length="60" body1_id="t" x_shift_1="-30" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<pin x="102" y="378" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="101" y="355" material="wood_dynamic" width="60" height="20" angle="90" id="r" />
+<rectangle_materialized x="197" y="354" material="wood_dynamic" width="60" height="20" angle="90" id="t" />
+<balloon x="183" y="48" length="150" target_x="0" target_y="0" target_id="candy" />
+<pin x="199" y="376" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="150" y="377" material="wood_dynamic" width="110" height="20" angle="0" id="e" />
+<balloon x="206" y="65" length="150" target_x="0" target_y="0" target_id="candy" />
+<balloon x="123" y="58" length="150" target_x="0" target_y="0" target_id="candy" />
+<balloon x="158" y="46" length="150" target_x="0" target_y="0" target_id="candy" />
+<omnom x="153" y="335" id="omnom" angle="0" />
+<snail x="20" y="134" attachTo="q" speed="3.0" percent="0" activeOnStart="0" />
+<star x="81" y="211" showPath="true" cyclePath="false" speed="1.0" />
+<star x="250" y="210" showPath="true" cyclePath="false" speed="1.0" />
+<star x="204" y="425" showPath="true" cyclePath="false" speed="1.0" />
+<water x="154" y="446" flowspeed="0" />
+</layer>
+</map>

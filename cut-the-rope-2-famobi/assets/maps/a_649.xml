@@ -1,0 +1,19 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="helicopter" timer="5" />
+<fruit_challenge minFruits="24" gift="none" />
+</layer>
+<layer name="Objects">
+<polygon_materialized x="59" y="374" material="wood" polygon="34,-51,62,-77,75,-69,81,-52,76,-42,60,-31,48,-14,50,31,76,35,75,53,39,77,-4,61," smoothFactor="3" id="qqqq" />
+<helicopter x="271" y="59" path="-14,45,-39,84,-75,119,-124,148,-174,167," startOnContact="false" cyclePath="false" speed="0.75" />
+<snail x="49" y="351" attachTo="qqqq" speed="0.9" percent="0" activeOnStart="true" />
+<omnom x="273" y="97" id="omnom" angle="0" />
+<candy x="64" y="335" id="candy" />
+<tutorial_tap x="71" y="322" delay="1.5" />
+<star x="253" y="172" showPath="true" cyclePath="false" speed="1.0" />
+<star x="152" y="270" showPath="true" cyclePath="false" speed="1.0" />
+<star x="205" y="222" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

@@ -1,0 +1,25 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<rectangle_materialized x="185" y="112" material="wood_dynamic" width="50" height="50" angle="0" id="b1" hardness="0.1" />
+<balloon x="182" y="55" length="30" target_x="0" target_y="0" target_id="b1" angle="0" />
+<balloon x="180" y="158" length="40" target_x="0" target_y="0" target_id="b2" angle="0" />
+<rectangle_materialized x="185" y="209" material="wood_dynamic" width="50" height="50" angle="0" id="b2" hardness="0.1" />
+<balloon x="183" y="258" length="40" target_x="0" target_y="0" target_id="candy" angle="0" />
+<candy x="180" y="306" id="candy" type="type_0" />
+<pump x="118" y="292" angle="135" power="0.15" />
+<pump x="248" y="301" angle="-135" power="0.15" />
+<star x="265" y="432" showPath="true" cyclePath="false" speed="1.0" />
+<star x="185" y="205" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="106" y="214" id="omnom" angle="0" scale="100" type="type_0" />
+<polygon_materialized x="235" y="105" material="wood" polygon="-2,-45,-21,-83,-62,-90,-121,-75,-171,-45,-211,9,-223,50,-219,67,-207,67,-196,28,-181,-4,-152,-37,-110,-53,-99,-41,-100,27,-101,115,-106,136,-130,137,-150,130,-161,133,-162,145,-159,166,-151,190,-124,217,-89,215,-76,193,-77,168,-79,55,-77,-53,-72,-71,-31,-71,-23,-44,-23,65,-23,180,-23,194,-10,224,14,242,51,257,74,254,55,208,7,132,2,85," smoothFactor="3" hardness="0.1" />
+<rectangle_materialized x="154" y="169" material="wood" width="260" height="10" angle="90" id="b" hardness="0.1" />
+<rectangle_materialized x="216" y="169" material="wood" width="260" height="10" angle="90" id="b" hardness="0.1" />
+<star x="60" y="167" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

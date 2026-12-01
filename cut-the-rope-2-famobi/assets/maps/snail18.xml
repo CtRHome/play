@@ -1,0 +1,36 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="booka" timer="-1" />
+<fruit_challenge minFruits="44" />
+</layer>
+<layer name="Objects">
+<omnom x="257" y="316" id="omnom" angle="0" />
+<polygon_materialized x="79" y="107" material="wood" polygon="-24,1,-23,-28,125,-28,203,-28,203,-2," smoothFactor="3" id="r" />
+<snail x="58" y="139" attachTo="r" speed="-2.0" percent="0" activeOnStart="0" />
+<polygon_materialized x="58" y="430" material="wood" polygon="-52,0,-51,32,160,33,246,34,253,-2,183,-1,106,0," smoothFactor="3" id="m" />
+<rectangle_materialized x="248" y="356" material="wood_dynamic" width="110" height="20" angle="0" id="b" />
+<pin x="205" y="356" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="203" y="361" material="wood_dynamic" width="100" height="20" angle="90" id="b" />
+<pin x="294" y="356" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="293" y="377" material="wood_dynamic" width="70" height="20" angle="90" id="b" />
+<snail x="256" y="399" attachTo="m" speed="-2.0" percent="30" activeOnStart="false" />
+<grab x="58" y="185" length="80" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<circle_materialized x="202" y="402" material="wood_dynamic" radius="30" id="c" />
+<pin x="203" y="404" pin_to_world="0" fixed_rotation="0" enable_motor="0" motor_speed="1" max_force="1" />
+<circle_materialized x="295" y="402" material="wood_dynamic" radius="30" id="c" />
+<pin x="294" y="403" pin_to_world="0" fixed_rotation="0" enable_motor="0" motor_speed="1" max_force="1" />
+<rectangle_materialized x="208" y="314" material="wood_dynamic" width="30" height="15" angle="2" id="b" />
+<pin x="201" y="313" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<booka x="55" y="270" id="booka" />
+<rectangle_materialized x="179" y="260" material="wood_dynamic" width="110" height="20" angle="90" id="b" />
+<balloon x="126" y="58" length="45" target_x="0" target_y="0" target_id="candy" />
+<candy x="125" y="127" id="candy" />
+<trigger x="255" y="110" angle="180" />
+<pin x="179" y="213" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="1" max_force="1" />
+<star x="55" y="324" showPath="true" cyclePath="false" speed="1.0" />
+<star x="248" y="182" showPath="true" cyclePath="false" speed="1.0" />
+<star x="142" y="253" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

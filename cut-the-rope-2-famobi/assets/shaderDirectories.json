@@ -1,0 +1,13 @@
+{
+    "hotReload": false,
+    "directories": [
+        {
+            "absolute": "builtInShaders/",
+            "relative": "builtInShaders/"
+        },
+        {
+            "absolute": "shaders/",
+            "relative": "shaders/"
+        }
+    ]
+}

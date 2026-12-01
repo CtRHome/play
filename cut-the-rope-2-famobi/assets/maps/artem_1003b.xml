@@ -1,0 +1,27 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="forest" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="1" minScore="-1" maxRopes="0" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="43" />
+</layer>
+<layer name="Objects">
+<rectangle_materialized x="237" y="147" material="wood_dynamic" width="110" height="20" angle="2" id="b1" />
+<polygon_materialized x="172" y="185" material="wood" polygon="-22,-1,-27,-14,-26,-31,-2,-29,64,-24,79,-23,73,2,33,1," smoothFactor="2" />
+<polygon_materialized x="311" y="185" material="wood" polygon="-21,-2,-18,-36,-11,-68,7,-69,6,-32," smoothFactor="2" />
+<rope_instance x="269" y="164" length="40" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="b1" x_shift_2="-55" y_shift_2="0" />
+<candy x="240" y="91" id="candy" />
+<helicopter x="240" y="69" path="-82,0,-163,0,-188,14,-192,43," startOnContact="false" cyclePath="false" speed="1.8" />
+<star x="271" y="233" showPath="true" cyclePath="false" speed="1.0" />
+<helicopter x="71" y="260" path="77,2,171,10,192,20,195,54," startOnContact="false" cyclePath="false" speed="1.8" />
+<circle_materialized x="81" y="298" material="wood_dynamic" radius="25" id="c2" />
+<rectangle_materialized x="79" y="357" material="wood_dynamic" width="110" height="20" angle="4" id="b2" />
+<polygon_materialized x="13" y="412" material="wood" polygon="19,-3,20,-18,18,-38,9,-75,-11,-72,-11,-53,-4,-4," smoothFactor="2" />
+<rope_instance x="52" y="392" length="46" body1_id="c2" x_shift_1="0" y_shift_1="0" body2_id="b2" x_shift_2="55" y_shift_2="0" />
+<polygon_materialized x="122" y="402" material="wood" polygon="-51,-1,-51,-30,-22,-29,27,-26,72,-23,75,-10,70,1,36,1," smoothFactor="2" id="qq" />
+<star x="52" y="326" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="264" y="416" id="omnom" angle="0" />
+<star x="221" y="393" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="247" y="467" material="wood" polygon="42,1,62,-6,70,-33,67,-75,65,-99,52,-104,39,-98,44,-67,51,-32,39,-23,6,-23,-12,-27,-21,-48,-32,-50,-43,-45,-35,-13,-26,-2," smoothFactor="2" />
+</layer>
+</map>

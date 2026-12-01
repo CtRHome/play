@@ -1,0 +1,30 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="1" minScore="-1" maxRopes="-1" forbiddenElements="helicopter" timer="-1" />
+<fruit_challenge minFruits="78" gift="none" />
+</layer>
+<layer name="Objects">
+<candy x="113" y="232" id="candy" />
+<polygon_materialized x="219" y="335" material="wood" polygon="13,26,19,48,21,82,28,102,42,104,67,104,89,104,95,103,99,85,117,92,121,131,83,144,46,150,-109,174,-170,184,-208,123,-208,102,-187,99,-160,99,-138,99,-76,99,-51,99,-24,93,-5,49,-19,7,-38,-13,-49,-25,-46,-30,-33,-28," smoothFactor="3" />
+<helicopter x="276" y="60" path="-224,1," startOnContact="true" cyclePath="false" speed="1.8" />
+<thrower x="281" y="417" id="thrower" angle="0" />
+<thrower x="282" y="396" id="thrower" angle="0" />
+<star x="41" y="142" showPath="true" cyclePath="false" speed="1.0" />
+<rectangle_materialized x="114" y="161" material="wood_dynamic" width="165" height="20" angle="0" id="b" />
+<grab x="116" y="55" length="110" target_x="2" target_y="0" target_id="b" balloons="0" />
+<grab x="228" y="97" length="216" target_x="78" target_y="0" target_id="b" balloons="0" />
+<grab x="29" y="101" length="108" target_x="-73" target_y="0" target_id="b" balloons="0" />
+<omnom x="168" y="405" id="omnom" angle="0" />
+<rectangle_materialized x="117" y="367" material="wood_dynamic" width="155" height="20" angle="-45" id="e" />
+<pin x="162" y="322" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" />
+<rope_instance x="198" y="372" length="90" body1_id="c" x_shift_1="0" y_shift_1="0" body2_id="f" x_shift_2="0" y_shift_2="0" />
+<fireball x="122" y="412" id="f" />
+<circle_materialized x="279" y="366" material="wood_dynamic" radius="26" id="c" />
+<rope_instance x="69" y="188" length="50" body1_id="b" x_shift_1="-80" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="172" y="191" length="50" body1_id="b" x_shift_1="80" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<star x="106" y="139" showPath="true" cyclePath="false" speed="1.0" />
+<star x="237" y="321" path="1,-95," showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

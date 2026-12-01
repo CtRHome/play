@@ -1,0 +1,27 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="city" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="85" />
+</layer>
+<layer name="Objects">
+<candy x="287" y="147" id="candy" />
+<polygon_materialized x="182" y="193" material="wood" polygon="-4,-29,42,-29,80,-29,123,-29,121,18,47,15," smoothFactor="3" />
+<trigger x="285" y="217" angle="180" />
+<rectangle_materialized x="162" y="342" material="wood_dynamic" width="130" height="20" angle="0" id="b" />
+<rectangle_materialized x="163" y="343" material="wood_dynamic" width="130" height="20" angle="90" id="b" />
+<pin x="165" y="344" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="1" max_force="1" />
+<polygon_materialized x="230" y="437" material="wood" polygon="35,0,70,0,76,42,35,55,-7,41," smoothFactor="3" />
+<omnom x="272" y="366" id="omnom" angle="0" />
+<thrower x="270" y="415" id="thrower" angle="0" />
+<star x="69" y="137" showPath="true" cyclePath="false" speed="1.0" />
+<star x="194" y="373" showPath="true" cyclePath="false" speed="1.0" />
+<magnet x="92" y="65" />
+<polygon_materialized x="73" y="35" material="wood" polygon="37,5,47,35,32,59,-5,60,-29,48,-29,14," smoothFactor="2" />
+<rectangle_materialized x="100" y="172" material="wood_dynamic" width="130" height="20" angle="0" id="b" />
+<rectangle_materialized x="101" y="173" material="wood_dynamic" width="130" height="20" angle="90" id="b" />
+<pin x="103" y="174" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="-1" max_force="1" />
+<star x="129" y="206" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

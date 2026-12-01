@@ -1,0 +1,21 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="canyon" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" clocks="0" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="5" />
+<fruit_challenge minFruits="41" />
+</layer>
+<layer name="Objects">
+<polygon_materialized x="58" y="97" material="wood" polygon="-25,46,-19,100,-48,140,-54,201,-32,207,-11,196,20,111,4,58,29,19,73,12,94,13,128,5,154,8,181,-5,178,-32,151,-39,123,-28,76,-20,46,-18,27,-11," smoothFactor="1" />
+<polygon_materialized x="228" y="386" material="wood" polygon="-51,21,-105,49,-128,35,-131,16,-113,8,-52,-7,-12,-27,5,-75,17,-86,49,-100,62,-117,60,-148,46,-155,32,-160,29,-169,43,-191,68,-202,83,-190,86,-151,79,-132,80,-87,37,-56,26,-17," smoothFactor="1" />
+<frog x="27" y="280" path="232,-59," tongueOut="true" />
+<star x="86" y="240" showPath="true" cyclePath="false" speed="1.0" />
+<star x="269" y="253" showPath="true" cyclePath="false" speed="1.0" />
+<helicopter x="282" y="76" startOnContact="0" cyclePath="0" speed="1.0" />
+<omnom x="279" y="119" id="omnom" angle="0" />
+<grab x="218" y="79" length="185" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<candy x="135" y="226" id="candy" />
+<star x="198" y="334" showPath="true" cyclePath="false" speed="1.0" />
+<helicopter x="52" y="345" startOnContact="0" cyclePath="0" speed="1.0" />
+</layer>
+</map>

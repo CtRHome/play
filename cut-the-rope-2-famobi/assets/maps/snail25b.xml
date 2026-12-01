@@ -1,0 +1,28 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="1" minScore="-1" maxRopes="1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="46" />
+</layer>
+<layer name="Objects">
+<snail x="141" y="216" attachTo="r" speed="2" percent="95" activeOnStart="false" />
+<rectangle_materialized x="112" y="119" material="wood_dynamic" width="110" height="20" angle="90" id="f" />
+<rectangle_materialized x="202" y="118" material="wood_dynamic" width="110" height="20" angle="90" id="d" />
+<rectangle_materialized x="157" y="73" material="wood_dynamic" width="110" height="20" angle="0" id="g" />
+<pin x="113" y="75" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="202" y="75" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<candy x="155" y="121" id="candy" />
+<rope_instance x="162" y="98" length="30" body1_id="g" x_shift_1="0" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<omnom x="35" y="311" id="omnom" angle="0" />
+<balloon x="104" y="237" length="60" target_x="40" target_y="0" target_id="f" />
+<balloon x="191" y="232" length="60" target_x="40" target_y="0" target_id="d" />
+<polygon_materialized x="139" y="208" material="wood" polygon="-30,0,-60,0,-74,-16,-60,-31,-28,-31,26,-31,62,-34,83,-32,93,-19,88,-2,70,3," smoothFactor="3" id="r" />
+<balloonGenerator x="241" y="291" rope_length="50" balloons="1" />
+<star x="250" y="189" showPath="true" cyclePath="false" speed="1.0" />
+<star x="92" y="287" showPath="true" cyclePath="false" speed="1.0" />
+<water x="156" y="415" flowspeed="0" />
+<polygon_materialized x="9" y="340" material="wood" polygon="28,-1,54,2,66,24,42,43,31,76,36,124,16,125,-21,43," smoothFactor="3" />
+<star x="242" y="406" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

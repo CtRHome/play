@@ -1,0 +1,30 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="8" />
+<fruit_challenge minFruits="62" />
+</layer>
+<layer name="Objects">
+<thrower x="181" y="269" id="thrower" angle="0" />
+<grab x="54" y="48" length="200" target_x="-30" target_y="0" target_id="r" balloons="0" />
+<grab x="221" y="48" length="200" target_x="-30" target_y="0" target_id="t" balloons="0" />
+<rectangle_materialized x="137" y="306" material="wood_dynamic" width="170" height="20" angle="0" id="u" />
+<pump x="276" y="295" angle="270" />
+<candy x="190" y="388" id="candy" />
+<star x="91" y="138" showPath="true" cyclePath="false" speed="1.0" />
+<star x="238" y="151" showPath="true" cyclePath="false" speed="1.0" />
+<star x="191" y="342" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="282" y="211" id="omnom" angle="0" />
+<polygon_materialized x="321" y="243" material="wood" polygon="-83,-1,-83,85,4,87," smoothFactor="1" />
+<thrower x="95" y="269" id="thrower" angle="0" />
+<rectangle_materialized x="53" y="277" material="wood_dynamic" width="70" height="15" angle="90" id="r" />
+<pin x="52" y="303" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="138" y="276" material="wood_dynamic" width="70" height="15" angle="90" id="b" />
+<pin x="137" y="302" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="222" y="277" material="wood_dynamic" width="70" height="15" angle="90" id="t" />
+<pin x="221" y="303" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<polygon_materialized x="142" y="404" material="wood" polygon="5,31,33,52,47,32,66,37,66,63,112,57,101,27,141,14,159,34,173,0," smoothFactor="1" />
+<booka x="91" y="238" id="booka" />
+</layer>
+</map>

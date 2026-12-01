@@ -1,0 +1,30 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="city" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="58" />
+</layer>
+<layer name="Objects">
+<rope_instance x="123" y="257" length="60" body1_id="t" x_shift_1="50" y_shift_1="0" body2_id="b2" x_shift_2="-25" y_shift_2="-7" />
+<star x="160" y="200" showPath="true" cyclePath="false" speed="1.0" />
+<rectangle_materialized x="160" y="356" material="wood_dynamic" width="100" height="20" angle="0" id="b" />
+<candy x="265" y="63" id="candy" />
+<rope_instance x="197" y="257" length="60" body1_id="q" x_shift_1="-50" y_shift_1="0" body2_id="b3" x_shift_2="-25" y_shift_2="7" />
+<rectangle_materialized x="120" y="339" material="wood_dynamic" width="54" height="20" angle="90" id="b2" />
+<rectangle_materialized x="200" y="339" material="wood_dynamic" width="54" height="20" angle="90" id="b3" />
+<pin x="200" y="357" pin_to_world="false" fixed_rotation="false" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="120" y="357" pin_to_world="false" fixed_rotation="false" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="95" y="188" material="wood_dynamic" width="105" height="20" angle="0" id="t" />
+<rectangle_materialized x="225" y="188" material="wood_dynamic" width="105" height="20" angle="0" id="q" />
+<pin x="50" y="188" pin_to_world="true" fixed_rotation="false" enable_motor="true" motor_speed="-1.2" max_force="3" />
+<pin x="270" y="188" pin_to_world="true" fixed_rotation="false" enable_motor="true" motor_speed="1.2" max_force="3" />
+<omnom x="286" y="423" id="omnom" angle="0" />
+<polygon_materialized x="228" y="463" material="wood" polygon="35,-11,90,-12,98,28,35,48,-13,11,-20,-11," smoothFactor="3" />
+<helicopter x="263" y="37" startOnContact="false" cyclePath="false" speed="1.0" />
+<star x="193" y="450" showPath="true" cyclePath="false" speed="1.0" />
+<star x="36" y="299" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="8" y="428" material="wood" polygon="46,0,65,0,56,37,9,41," smoothFactor="4" />
+<thrower x="37" y="404" id="thrower" angle="0" />
+</layer>
+</map>

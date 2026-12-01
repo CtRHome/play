@@ -1,0 +1,29 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="13" />
+<fruit_challenge minFruits="43" />
+</layer>
+<layer name="Objects">
+<rectangle_materialized x="111" y="97" material="wood_dynamic" width="80" height="20" angle="0" id="b" />
+<pin x="142" y="100" pin_to_world="false" fixed_rotation="true" enable_motor="true" motor_speed="1" max_force="1" />
+<rectangle_materialized x="144" y="117" material="wood_dynamic" width="50" height="17" angle="90" id="b" />
+<polygon_materialized x="60" y="167" material="wood" polygon="-5,-26,7,-26,74,-24,113,-28,141,-31,180,-29,212,-27,217,-6,205,1,112,12," smoothFactor="3" id="jj" />
+<rectangle_materialized x="79" y="117" material="wood_dynamic" width="50" height="17" angle="90" id="b" />
+<pin x="79" y="100" pin_to_world="false" fixed_rotation="true" enable_motor="true" motor_speed="1" max_force="1" />
+<trigger x="166" y="391" angle="0" />
+<candy x="121" y="77" id="candy" />
+<polygon_materialized x="131" y="434" material="wood" polygon="30,20,70,-4,67,-43,13,-45,-11,-51,-12,-28," smoothFactor="3" />
+<snail x="84" y="194" attachTo="jj" speed="-2" percent="95" activeOnStart="0" />
+<star x="72" y="61" showPath="true" cyclePath="false" speed="1.0" />
+<star x="176" y="58" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="168" y="249" id="omnom" angle="0" />
+<polygon_materialized x="108" y="271" material="wood" polygon="57,2,120,-2,122,14,75,49,45,49,7,24," smoothFactor="3" />
+<frog x="170" y="299" path="-154,-76," tongueOut="0" />
+<polygon_materialized x="18" y="237" material="wood" polygon="3,-18,1,-51,-20,-76,-23,-45,-15,0," smoothFactor="3" />
+<frog x="167" y="421" path="132,-110," tongueOut="0" />
+<polygon_materialized x="309" y="340" material="wood" polygon="-16,-28,-16,-76,6,-78,32,-61,26,-24," smoothFactor="3" />
+<star x="115" y="241" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

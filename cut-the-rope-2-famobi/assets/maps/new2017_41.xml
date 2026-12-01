@@ -1,0 +1,24 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<candy x="172" y="187" id="candy" type="type_0" />
+<omnom x="173" y="406" id="omnom" angle="0" scale="100" type="type_0" />
+<pin x="216" y="237" pin_to_world="true" fixed_rotation="false" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="216" y="290" material="wood_dynamic" width="120" height="20" angle="90" id="b" hardness="0.1" />
+<pump x="284" y="299" angle="270" power="0.15" />
+<polygon_materialized x="282" y="215" material="wood" polygon="9,-49,-14,-90,-39,-121,-62,-149,-88,-176,-117,-176,-147,-163,-179,-148,-211,-132,-241,-135,-255,-145,-236,-157,-206,-171,-170,-187,-132,-203,-74,-192,-51,-164,1,-99,21,-69,28,-42,31,105,30,181,2,247,-30,254,-73,248,-110,241,-135,235,-134,216,-109,216,-72,216,-47,215,-32,193,-32,152,-32,76,-18,38," smoothFactor="3" hardness="0.1" />
+<pin x="97" y="304" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="-1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="133" y="305" material="wood_dynamic" width="90" height="20" angle="0" id="er" hardness="0.1" />
+<trigger x="249" y="346" angle="270" />
+<star x="92" y="212" path="5,25,-22,46,-52,28,-45,-2,-16,-13," showPath="true" cyclePath="true" speed="1.0" />
+<rope_instance x="159" y="245" length="55" body1_id="er" x_shift_1="44" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<balloon x="173" y="143" length="40" target_x="0" target_y="0" target_id="candy" />
+<star x="215" y="369" showPath="true" cyclePath="false" speed="1.0" />
+<star x="258" y="210" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

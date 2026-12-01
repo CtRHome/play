@@ -1,0 +1,19 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="25" />
+<fruit_challenge minFruits="68" />
+</layer>
+<layer name="Objects">
+<polygon_materialized x="8" y="426" material="wood" polygon="79,4,86,-41,117,-48,134,-168,156,-169,163,-187,109,-190,114,-180,111,-160,79,-161,78,-146,108,-142,100,-74,88,-62,30,-60,14,-73,7,-136,39,-239,82,-244,146,-247,151,-256,152,-275,194,-276,199,-294,117,-296,117,-278,109,-262,53,-258,16,-270,6,-313,42,-382,160,-414,281,-381,299,-313,293,-241,286,-222,262,-218,216,-220,218,-164,234,-164,232,-204,281,-203,289,-85,273,-64,178,-51,179,-106,229,-106,229,-120,170,-119,169,-35,230,-35,233,14,308,3,306,-214,309,-351,268,-406,236,-419,108,-418,51,-408,15,-389,-5,-355,-4,-186," smoothFactor="5" />
+<water x="168" y="78" flowspeed="0" />
+<omnom x="262" y="73" id="omnom" angle="0" />
+<candy x="212" y="409" id="candy" />
+<magnet x="60" y="404" />
+<magnet x="281" y="402" />
+<star x="76" y="141" showPath="true" cyclePath="false" speed="1.0" />
+<star x="108" y="305" showPath="true" cyclePath="false" speed="1.0" />
+<star x="209" y="351" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

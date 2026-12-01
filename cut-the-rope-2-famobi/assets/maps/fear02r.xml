@@ -1,0 +1,23 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="gremlin" timer="-1" />
+<fruit_challenge minFruits="45" />
+</layer>
+<layer name="Objects">
+<omnom x="209" y="376" id="omnom" angle="0" />
+<polygon_materialized x="179" y="440" material="wood" polygon="60,0,64,41,-4,46," smoothFactor="1" />
+<gremlin x="207" y="422" angle="0" />
+<booka x="210" y="158" id="d" />
+<balloon x="210" y="90" length="40" target_x="0" target_y="0" target_id="d" />
+<grab x="211" y="240" length="80" target_x="0" target_y="0" target_id="d" balloons="0" />
+<pump x="271" y="102" angle="270" />
+<candy x="89" y="311" id="candy" />
+<polygon_materialized x="319" y="39" material="wood" polygon="-31,-1,-78,44,-76,106,6,103," smoothFactor="1" />
+<star x="157" y="252" showPath="true" cyclePath="0" speed="1.0" />
+<star x="208" y="312" showPath="true" cyclePath="0" speed="1.0" />
+<star x="96" y="251" path="2,-163," showPath="false" cyclePath="false" speed="1.2" />
+<polygon_materialized x="23" y="326" material="wood" polygon="114,0,112,25,81,25,78,53,115,58,115,112,6,108,7,76,41,70,36,24,1,23," smoothFactor="1" />
+</layer>
+</map>

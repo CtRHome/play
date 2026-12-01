@@ -1,0 +1,31 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="forest" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="36" />
+</layer>
+<layer name="Objects">
+<star x="165" y="323" showPath="true" cyclePath="false" speed="1.0" />
+<star x="163" y="177" showPath="true" cyclePath="false" speed="1.0" />
+<star x="165" y="276" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="93" y="117" id="omnom" angle="0" />
+<candy x="186" y="416" id="candy" />
+<grab x="35" y="150" length="80" target_x="0" target_y="0" target_id="c1" balloons="0" />
+<grab x="286" y="151" length="80" target_x="0" target_y="0" target_id="c3" balloons="0" />
+<circle_materialized x="98" y="199" material="wood_dynamic" radius="25" id="c1" />
+<circle_materialized x="162" y="215" material="wood_dynamic" radius="25" id="c2" />
+<circle_materialized x="227" y="201" material="wood_dynamic" radius="25" id="c3" />
+<rope_instance x="129" y="202" length="35" body1_id="c1" x_shift_1="0" y_shift_1="0" body2_id="c2" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="203" y="202" length="35" body1_id="c2" x_shift_1="0" y_shift_1="0" body2_id="c3" x_shift_2="0" y_shift_2="0" />
+<grab x="287" y="293" length="80" target_x="0" target_y="0" target_id="c6" balloons="0" />
+<circle_materialized x="228" y="343" material="wood_dynamic" radius="25" id="c6" />
+<rope_instance x="204" y="344" length="35" body1_id="c5" x_shift_1="0" y_shift_1="0" body2_id="c6" x_shift_2="0" y_shift_2="0" />
+<circle_materialized x="163" y="357" material="wood_dynamic" radius="25" id="c5" />
+<rope_instance x="130" y="344" length="35" body1_id="c4" x_shift_1="0" y_shift_1="0" body2_id="c5" x_shift_2="0" y_shift_2="0" />
+<circle_materialized x="99" y="341" material="wood_dynamic" radius="25" id="c4" />
+<grab x="36" y="292" length="80" target_x="0" target_y="0" target_id="c4" balloons="0" />
+<helicopter x="93" y="74" path="132,0," startOnContact="true" cyclePath="false" speed="1" />
+<polygon_materialized x="99" y="444" material="wood" polygon="-37,-17,-43,-32,-36,-44,2,-37,52,-20,95,-15,158,-34,177,-29,179,-12,154,0,55,8," smoothFactor="2" />
+</layer>
+</map>

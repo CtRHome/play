@@ -1,0 +1,24 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="city" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="30" />
+</layer>
+<layer name="Objects">
+<omnom x="49" y="394" id="omnom" angle="0" />
+<candy x="64" y="122" id="candy" />
+<pin x="152" y="312" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="1" max_force="1" />
+<rectangle_materialized x="100" y="313" material="wood_dynamic" width="130" height="20" angle="0" id="b" />
+<grab x="162" y="41" length="130" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<polygon_materialized x="240" y="302" material="wood" polygon="27,-6,53,-7,71,-4,74,26,53,55,18,55,-7,23," smoothFactor="2" />
+<trigger x="266" y="139" angle="270" />
+<polygon_materialized x="286" y="97" material="wood" polygon="-16,18,-13,71,29,55,42,40,47,22,31,-18," smoothFactor="3" />
+<grab x="60" y="38" length="80" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<polygon_materialized x="19" y="418" material="wood" polygon="76,1,105,0,93,37,28,39," smoothFactor="4" />
+<star x="159" y="167" showPath="true" cyclePath="false" speed="1.0" />
+<star x="249" y="249" showPath="true" cyclePath="false" speed="1.0" />
+<star x="71" y="344" showPath="true" cyclePath="false" speed="1.0" />
+<tutorial_swipe x="66" y="80" delay="0" angle="0" />
+</layer>
+</map>

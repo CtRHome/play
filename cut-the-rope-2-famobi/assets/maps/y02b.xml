@@ -1,0 +1,19 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="forest" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="0" />
+</layer>
+<layer name="Objects">
+<candy x="96" y="114" id="candy" />
+<omnom x="77" y="342" id="omnom" angle="0" />
+<star x="132" y="350" showPath="true" cyclePath="0" speed="1.0" />
+<star x="246" y="310" showPath="true" cyclePath="0" speed="1.0" />
+<star x="226" y="222" showPath="true" cyclePath="0" speed="1.0" />
+<grab x="283" y="180" length="200" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="64" y="71" length="130" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<polygon_materialized x="128" y="220" material="wood" polygon="-24,-4,-42,-27,-49,-54,-33,-49,24,-28,56,-17,34,-3," smoothFactor="3" />
+<polygon_materialized x="208" y="405" material="wood" polygon="-60,0,-97,-8,-140,-21,-160,-36,-82,-38,6,-55,63,-82,75,-87,69,-64,48,-31," smoothFactor="3" />
+</layer>
+</map>

@@ -1,0 +1,24 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="city" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="4" />
+<fruit_challenge minFruits="77" gift="none" />
+</layer>
+<layer name="Objects">
+<candy x="89" y="389" id="candy" />
+<balloon x="90" y="309" length="55" target_x="0" target_y="0" target_id="candy" />
+<omnom x="162" y="206" id="omnom" angle="0" />
+<rectangle_materialized x="159" y="274" material="wood_dynamic" width="170" height="20" angle="0" id="z" />
+<grab x="80" y="124" length="150" target_x="-80" target_y="0" target_id="z" balloons="0" />
+<grab x="236" y="125" length="150" target_x="80" target_y="0" target_id="z" balloons="0" />
+<thrower x="161" y="243" id="thrower" angle="0" />
+<pump x="30" y="307" angle="90" />
+<polygon_materialized x="6" y="274" material="wood" polygon="38,1,55,16,54,55,38,72,-1,76,-14,61,-15,26," smoothFactor="2" />
+<polygon_materialized x="202" y="455" material="wood" polygon="4,-50,55,-40,75,-42,118,-50,141,-41,139,-8,103,13,54,16," smoothFactor="3" />
+<thrower x="290" y="388" id="thrower" angle="-5" />
+<star x="53" y="55" path="191,0," showPath="false" cyclePath="false" speed="1.0" />
+<star x="172" y="424" showPath="true" cyclePath="false" speed="1.0" />
+<star x="126" y="424" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

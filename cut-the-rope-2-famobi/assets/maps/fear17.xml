@@ -1,0 +1,24 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="5" />
+<fruit_challenge minFruits="33" />
+</layer>
+<layer name="Objects">
+<omnom x="174" y="223" id="omnom" angle="0" />
+<candy x="114" y="118" id="candy" />
+<booka x="96" y="383" id="booka" />
+<star x="178" y="373" showPath="true" cyclePath="0" speed="1.0" />
+<star x="76" y="143" path="-2,-42,41,-68,83,-41,80,-3,47,16," showPath="false" cyclePath="true" speed="1.0" />
+<grab x="89" y="382" length="200" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<polygon_materialized x="176" y="478" material="wood" polygon="-45,-38,-113,-55,-138,-28,-195,-83,-174,-129,-100,-129,-93,-88,136,-88,129,-50,90,-21," smoothFactor="1" />
+<helicopter x="174" y="192" startOnContact="0" cyclePath="0" speed="1.0" />
+<pump x="32" y="377" angle="90" />
+<trigger x="288" y="385" angle="0" />
+<rectangle_materialized x="68" y="292" material="wood_dynamic" width="100" height="20" angle="90" id="b" />
+<pin x="69" y="249" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="-1" max_force="1" />
+<grab x="113" y="16" length="100" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<star x="30" y="321" showPath="false" cyclePath="false" speed="1.0" />
+</layer>
+</map>

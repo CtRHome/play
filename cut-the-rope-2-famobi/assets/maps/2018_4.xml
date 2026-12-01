@@ -1,0 +1,28 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<pump x="286" y="281" angle="-65" power="0.15" />
+<circle_materialized x="227" y="208" material="wood_dynamic" radius="26" id="c" hardness="0.1" />
+<trigger x="32" y="185" angle="82" />
+<polygon_materialized x="19" y="83" material="wood" polygon="27,-40,103,-70,174,-42,246,45,247,63,234,61,193,8,161,-18,97,-32,30,21,14,67,17,127,41,135,48,145,41,162,32,166,11,164,1,150,-12,106,-12,49," smoothFactor="3" hardness="0.1" />
+<rectangle_materialized x="126" y="260" material="wood_dynamic" width="120" height="20" angle="20" id="b" hardness="0.1" />
+<pin x="78" y="242" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<polygon_materialized x="240" y="367" material="wood" polygon="50,-37,72,-76,73,-114,65,-141,48,-162,18,-160,7,-139,7,-115,2,-86,-10,-79,-35,-89,-50,-94,-52,-67,-42,-42,-26,-10," smoothFactor="3" hardness="0.1" />
+<pump x="230" y="331" angle="0" power="0.15" />
+<water x="159" y="388" flowspeed="0" />
+<polygon_materialized x="92" y="337" material="wood" polygon="-16,-3,-19,-18,-9,-25,3,-21,7,-7," smoothFactor="3" hardness="0.1" />
+<omnom x="265" y="391" id="omnom" angle="0" scale="100" type="type_0" />
+<candy x="229" y="271" id="candy" type="type_0" />
+<balloon x="224" y="148" length="35" target_x="0" target_y="0" target_id="c" angle="0" />
+<star x="222" y="142" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="288" y="228" length="62" target_x="0" target_y="0" target_id="c" balloons="0" />
+<grab x="25" y="128" length="200" target_x="0" target_y="0" target_id="c" balloons="0" />
+<star x="142" y="321" showPath="true" cyclePath="false" speed="1.0" />
+<star x="150" y="176" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

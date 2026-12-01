@@ -1,0 +1,25 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="city" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="helicopter" timer="-1" />
+<fruit_challenge minFruits="79" />
+</layer>
+<layer name="Objects">
+<thrower x="49" y="381" id="thrower" angle="0" />
+<polygon_materialized x="7" y="404" material="wood" polygon="58,0,208,0,303,0,320,10,286,40,183,42,107,28,21,31," smoothFactor="5" />
+<candy x="63" y="321" id="candy" />
+<omnom x="166" y="372" id="omnom" angle="0" />
+<thrower x="64" y="345" id="thrower" angle="0" />
+<helicopter x="288" y="54" path="-257,-2," startOnContact="false" cyclePath="false" speed="2.0" />
+<star x="53" y="202" showPath="true" cyclePath="false" speed="1.0" />
+<star x="286" y="286" showPath="true" cyclePath="false" speed="1.0" />
+<thrower x="268" y="382" id="thrower" angle="0" />
+<thrower x="283" y="346" id="thrower" angle="0" />
+<rectangle_materialized x="236" y="243" material="wood_dynamic" width="100" height="20" angle="0" id="b" />
+<pin x="201" y="244" pin_to_world="true" fixed_rotation="false" enable_motor="true" motor_speed="-1.4" max_force="1" />
+<rectangle_materialized x="82" y="166" material="wood_dynamic" width="100" height="20" angle="0" id="b" />
+<pin x="120" y="165" pin_to_world="true" fixed_rotation="false" enable_motor="true" motor_speed="1.4" max_force="1" />
+<star x="178" y="110" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

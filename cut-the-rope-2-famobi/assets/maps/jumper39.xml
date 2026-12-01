@@ -1,0 +1,30 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="city" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="33" />
+</layer>
+<layer name="Objects">
+<thrower x="194" y="185" id="thrower" angle="-90" />
+<candy x="125" y="183" id="candy" />
+<omnom x="75" y="400" id="omnom" angle="0" />
+<thrower x="110" y="183" id="thrower" angle="90" />
+<star x="41" y="187" showPath="true" cyclePath="false" speed="1.0" />
+<star x="287" y="182" showPath="true" cyclePath="false" speed="1.0" />
+<star x="254" y="354" showPath="true" cyclePath="false" speed="1.0" />
+<rectangle_materialized x="77" y="182" material="wood_dynamic" width="110" height="20" angle="90" id="y" />
+<grab x="100" y="58" length="80" target_x="0" target_y="0" target_id="t" balloons="0" />
+<rectangle_materialized x="98" y="143" material="wood_dynamic" width="60" height="20" angle="30" id="t" />
+<pin x="78" y="136" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="78" y="228" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="98" y="220" material="wood_dynamic" width="60" height="20" angle="-30" id="b" />
+<rectangle_materialized x="229" y="183" material="wood_dynamic" width="110" height="20" angle="90" id="y" />
+<pin x="230" y="229" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="208" y="224" material="wood_dynamic" width="60" height="20" angle="30" id="b" />
+<rectangle_materialized x="209" y="147" material="wood_dynamic" width="60" height="20" angle="-30" id="h" />
+<pin x="230" y="137" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<grab x="213" y="58" length="80" target_x="0" target_y="0" target_id="h" balloons="0" />
+<polygon_materialized x="37" y="418" material="wood" polygon="35,9,93,7,152,4,201,-8,230,-38,237,-79,217,-124,182,-147,187,-164,234,-145,261,-115,272,-50,242,26,174,55,96,58,-12,49,-33,19,-35,-55,-21,-92,5,-107,57,-103,97,-75,128,-60,147,-62,158,-77,162,-91,172,-99,194,-88,199,-63,176,-38,139,-32,104,-37,72,-54,48,-71,5,-63,-13,-31," smoothFactor="2" />
+</layer>
+</map>

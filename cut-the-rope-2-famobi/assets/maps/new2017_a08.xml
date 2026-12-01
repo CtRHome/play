@@ -1,0 +1,29 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="forest" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<candy x="161" y="367" id="candy" type="type_0" />
+<grab x="162" y="446" length="79" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<balloon x="162" y="324" length="35" target_x="0" target_y="0" target_id="candy" />
+<balloon x="195" y="340" length="35" target_x="0" target_y="0" target_id="candy" />
+<balloon x="130" y="338" length="35" target_x="0" target_y="0" target_id="candy" />
+<balloon x="143" y="289" length="75" target_x="0" target_y="0" target_id="candy" />
+<balloon x="183" y="292" length="75" target_x="0" target_y="0" target_id="candy" />
+<balloon x="106" y="310" length="75" target_x="0" target_y="0" target_id="candy" />
+<balloon x="219" y="308" length="75" target_x="0" target_y="0" target_id="candy" />
+<balloon x="113" y="381" length="25" target_x="0" target_y="0" target_id="candy" />
+<balloon x="218" y="391" length="25" target_x="0" target_y="0" target_id="candy" />
+<balloon x="163" y="253" length="89" target_x="0" target_y="0" target_id="candy" />
+<polygon_materialized x="21" y="213" material="wood" polygon="1,24,15,39,41,28,93,3,119,-11,110,-29,84,-17,61,-7,41,-3,19,-3," smoothFactor="4" hardness="0.1" />
+<polygon_materialized x="295" y="255" material="wood" polygon="-26,-6,-47,-16,-78,-33,-110,-52,-103,-71,-78,-58,-45,-42,-29,-38,-9,-38,2,-38,9,-23," smoothFactor="3" hardness="0.1" />
+<polygon_materialized x="69" y="27" material="wood" polygon="43,16,63,24,80,24,145,-5,173,-14,208,9,223,28,213,35,194,25,182,21,146,36,100,58,82,58,39,38,1,21,-12,26,-31,34,-40,27,-23,9," smoothFactor="3" hardness="0.1" />
+<omnom x="48" y="183" id="omnom" angle="0" scale="100" type="type_0" />
+<star x="161" y="197" showPath="true" cyclePath="false" speed="1.0" />
+<star x="161" y="109" showPath="true" cyclePath="false" speed="1.0" />
+<star x="48" y="126" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

@@ -1,0 +1,23 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="pump" timer="-1" />
+<fruit_challenge minFruits="56" />
+</layer>
+<layer name="Objects">
+<candy x="204" y="377" id="candy" />
+<omnom x="230" y="231" id="omnom" angle="0" />
+<polygon_materialized x="264" y="387" material="wood" polygon="2,-23,2,-325,35,-329,66,-243,41,-186,39,-148,72,-1,24,62,-69,63,-137,31,-249,33,-268,-28,-254,-71,-260,-103,-264,-124,-202,-62,-191,4,-122,6,-29,6," smoothFactor="4" />
+<frog x="283" y="285" path="-99,1," tongueOut="true" />
+<gremlin x="149" y="374" angle="0" />
+<star x="222" y="110" showPath="true" cyclePath="false" speed="1.0" />
+<star x="73" y="209" showPath="true" cyclePath="false" speed="1.0" />
+<magnet x="289" y="359" />
+<magnet x="32" y="361" />
+<magnet x="154" y="218" />
+<polygon_materialized x="145" y="263" material="wood" polygon="43,24,45,-7,44,-68,35,-88,-22,-87,-32,-54," smoothFactor="3" />
+<star x="222" y="309" showPath="true" cyclePath="false" speed="1.0" />
+<pump x="291" y="138" angle="270" />
+</layer>
+</map>

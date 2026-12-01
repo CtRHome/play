@@ -1,0 +1,100 @@
+[8a4d077be6bf1dd0b094045acf4e083c]
+<missions_config>
+	<missions>
+
+	     <mission id="1" reward="medium" string="cut_the_rope_in" timestampStart="0" timestampFinish="1616571200" type="rope_cut" count="30" timeout="900" unique="false"/>
+
+	    <mission id="2" reward="medium" string="cut_the_rope_in" timestampStart="0" timestampFinish="1616571200" type="collect_star" count="30" timeout="1800" unique="true"/>
+	    <mission id="3" reward="small" string="cut_the_rope_in" timestampStart="0" timestampFinish="1616571200" type="water_omnom" count="15" timeout="900" unique="false"/>
+	    <mission id="4" reward="small" string="cut_the_rope_in" timestampStart="0" timestampFinish="1617391999" type="level_no_star" count="5" timeout="900" unique="true"/>
+
+	<!--    <mission id="5" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="level_3_star_in_a_row" count="5" timeout="0" unique="true"/>
+	    <mission id="6" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="complete_pack_no_stars" count="24" timeout="0" unique="true"/>
+	    <mission id="7" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="omnom_swim" count="100" timeout="0" unique="false"/>
+	    <mission id="8" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="reach_bottom" count="1" timeout="0" unique="false"/>
+
+	    <mission id="9" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="feed_in_air" count="1" timeout="0" unique="false"/>    
+	    <mission id="10" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="eat_candy" count="100" timeout="0" unique="false"/>
+	    <mission id="11" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="pop_balloon" count="100" timeout="0" unique="true"/>
+	    <mission id="12" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="add_balloon" count="100" timeout="0" unique="true"/>
+	    <mission id="13" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="cut_3_ropes" count="1" timeout="0" unique="true"/>
+	    <mission id="14" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="push_2_pumps" count="1" timeout="0" unique="true"/>
+
+	    <mission id="15" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="complete_in_5_seconds" count="10" timeout="0" unique="true"/>
+	    
+		<mission id="16" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="teleport_chewing" count="1" timeout="0" unique="false"/>
+		
+		<mission id="17" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="level_no_ropes" count="5" timeout="0" unique="false"/>
+		
+		<mission id="18" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="omnom_flewaway" count="5" timeout="0" unique="false"/>
+		
+
+		<mission id="19" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="consume_money" count="5000" timeout="0" unique="false"/>
+		
+		<mission id="20" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="attach_5_balloons_to_candy" count="1" timeout="0" unique="false"/>
+		
+		<mission id="25" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="level_in_three_hats" count="3" timeout="0" unique="false"/>
+	
+		<mission id="26" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="eat_marmelade_candy" count="3" timeout="0" unique="false"/>
+		<mission id="27" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="eat_christmas_candy" count="3" timeout="0" unique="false"/>
+		<mission id="28" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="eat_hypno_candy" count="3" timeout="0" unique="false"/>
+
+		<mission id="29" reward="large" argument="2" timestampStart="1414368000" timestampFinish="1417391999" type="cut_with_trace" count="3" timeout="0" unique="false"/>
+
+		<mission id="30" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="acquire_medal" count="10" timeout="0" unique="false"/>
+		
+		<mission id="31" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="level_on_pack" count="3" timeout="0" unique="true"/>
+		
+		<mission id="32" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="acquire_medal3" count="3" timeout="0" unique="true"/>
+		
+		<mission id="33" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="fruit_collected" count="100" timeout="0" unique="false"/>
+		
+		<mission id="34" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="fruit_collected_omnom" count="100" timeout="0" unique="false"/>
+
+		<mission id="35" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="fruit_collected_fallen" count="100" timeout="0" unique="false"/>
+		
+		<mission id="36" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="fruits_mission_in_a_row" count="10" timeout="0" unique="true"/>
+
+		<mission id="37" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="play_blitz" count="10" timeout="0" unique="true"/>
+		<mission id="38" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="revanche_blitz" count="10" timeout="0" unique="true"/>
+
+		<mission id="39" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="collect_money" count="10000" timeout="0" unique="false"/>
+
+		<mission id="40" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="add_score" count="100000" timeout="0" unique="false"/>
+		
+		<mission id="41" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="activate_trigger" count="5" timeout="0" unique="true"/>
+		
+		<mission id="42" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="push_pump" count="150" timeout="0" unique="false"/>
+	
+		<mission id="43" reward="large" timestampStart="1414368000" timestampFinish="1417391999" type="beat_friend" count="3" timeout="0" unique="true"/>
+	-->	
+	</missions>
+
+	<rewards>
+		<small>
+	        <bomb min="3" max="3" probab="1"/>
+		</small>
+		<medium>
+	        <hint min="1" max="1" probab="1"/>
+		</medium>
+		<large>
+	        <balloons min="3" max="3" probab="1"/>
+		</large>
+	</rewards>
+
+    <strings>
+    	<string id="cut_the_rope_in">
+    		<en description="Cut %1 ropes in %2 minutes"/>
+    		<ru description="Разрезать %1 верёвок за %2 минут"/>
+		</string>
+
+		<string id="collect_stars">
+    		<en description="Collect %1 stars"/>
+		</string>
+
+		<string id="get_omnom_into_water">
+    		<en description="Dive into water %1 times"/>
+		</string>
+    </strings>
+
+</missions_config>

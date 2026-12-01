@@ -1,0 +1,25 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="helicopter" timer="-1" />
+<fruit_challenge minFruits="60" />
+</layer>
+<layer name="Layer 1">
+<polygon_materialized x="135" y="379" material="wood" polygon="-23,0,-38,-14,-24,-29,6,-30,57,-30,80,-29,92,-12,79,0,62,0," smoothFactor="3" id="fg" />
+<polygon_materialized x="135" y="288" material="wood" polygon="-23,0,-38,-14,-24,-29,6,-30,57,-30,80,-29,92,-12,79,0,62,0," smoothFactor="3" />
+<polygon_materialized x="135" y="196" material="wood" polygon="-23,0,-39,-9,-23,-29,6,-30,57,-30,80,-29,92,-12,79,0,62,0," smoothFactor="3" id="gh" />
+<circle_materialized x="162" y="323" material="wood_dynamic" radius="23" id="c" />
+<balloon x="148" y="232" length="140" target_x="0" target_y="0" target_id="c" />
+<balloon x="182" y="233" length="140" target_x="0" target_y="0" target_id="c" />
+<candy x="163" y="403" id="candy" />
+<rope_instance x="281" y="41" length="40" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="c" x_shift_2="0" y_shift_2="0" />
+<snail x="218" y="322" attachTo="fg" speed="-3" percent="56" activeOnStart="0" />
+<snail x="229" y="137" attachTo="gh" speed="-3.0" percent="5" activeOnStart="0" />
+<star x="161" y="320" showPath="true" cyclePath="false" speed="1.0" />
+<star x="163" y="229" showPath="true" cyclePath="false" speed="1.0" />
+<star x="253" y="398" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="162" y="74" id="omnom" angle="0" />
+<helicopter x="161" y="36" startOnContact="0" cyclePath="0" speed="1.0" />
+</layer>
+</map>

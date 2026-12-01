@@ -1,0 +1,27 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Layer 1">
+<omnom x="252" y="318" id="omnom" angle="0" scale="100" type="type_0" />
+<polygon_materialized x="71" y="317" material="wood" polygon="-10,-28,-10,-68,0,-103,21,-137,49,-162,76,-178,103,-185,120,-185,144,-175,157,-149,155,-131,143,-109,117,-99,95,-103,75,-120,49,-111,27,-87,17,-56,19,-24,40,12,76,31,101,31,142,31,175,31,190,31,193,44,183,65,166,78,137,80,107,69,82,61,46,44,23,27," smoothFactor="3" hardness="0.1" />
+<grab x="72" y="399" length="245" target_x="0" target_y="0" target_id="b" balloons="0" />
+<grab x="189" y="253" length="154" target_x="0" target_y="0" target_id="b" balloons="0" />
+<balloon x="106" y="98" length="40" target_x="0" target_y="0" target_id="b" />
+<balloon x="74" y="92" length="40" target_x="0" target_y="0" target_id="b" />
+<candy x="191" y="432" id="candy" type="type_0" />
+<circle_materialized x="75" y="147" material="wood_dynamic" radius="25" id="b" hardness="0.1" />
+<booka x="113" y="143" id="booka" />
+<star x="188" y="281" showPath="true" cyclePath="false" speed="1.0" />
+<star x="253" y="426" showPath="true" cyclePath="false" speed="1.0" />
+<balloonGenerator x="288" y="383" rope_length="65" balloons="1" />
+<rope_instance x="196" y="380" length="55" body1_id="c4" x_shift_1="0" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<rectangle_materialized x="196" y="322" material="wood_dynamic" width="50" height="50" angle="0" id="c4" hardness="0.1" />
+<star x="271" y="230" showPath="true" cyclePath="false" speed="1.0" />
+<balloon x="46" y="100" length="40" target_x="0" target_y="0" target_id="b" />
+<polygon_materialized x="199" y="54" material="wood" polygon="20,-14,51,-6,61,19,51,43,18,48,-1,34," smoothFactor="3" hardness="0.1" />
+</layer>
+</map>

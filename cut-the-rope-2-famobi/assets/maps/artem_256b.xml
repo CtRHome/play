@@ -1,0 +1,26 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="canyon" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="helicopter" timer="-1" />
+<fruit_challenge minFruits="24" gift="none" />
+</layer>
+<layer name="Layer 1">
+<circle_materialized x="75" y="194" material="wood_dynamic" radius="21" id="c1" />
+<circle_materialized x="163" y="156" material="wood_dynamic" radius="20" id="c2" />
+<candy x="248" y="191" id="candy" />
+<rope_instance x="160" y="77" length="80" body1_id="c1" x_shift_1="0" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="58" y="79" length="50" body1_id="c1" x_shift_1="0" y_shift_1="0" body2_id="c2" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="275" y="74" length="50" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="c2" x_shift_2="0" y_shift_2="0" />
+<star x="105" y="248" showPath="true" cyclePath="false" speed="1.0" />
+<star x="104" y="327" showPath="true" cyclePath="false" speed="1.0" />
+<star x="243" y="290" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="145" y="287" material="wood" polygon="-19,-6,-24,-21,-8,-55,16,-85,42,-55,58,-21,53,-13,38,-12," smoothFactor="1" />
+<helicopter x="163" y="140" path="-1,-93," startOnContact="false" cyclePath="false" speed="1.3" />
+<frog x="296" y="299" path="-253,70," tongueOut="0" />
+<polygon_materialized x="-6" y="376" material="wood" polygon="4,17,15,27,21,26,37,10,50,7,51,-15,35,-46,22,-63,19,-91,3,-113,-9,-116,-12,-100,0,-63,-6,-13," smoothFactor="1" />
+<polygon_materialized x="278" y="323" material="wood" polygon="15,12,31,36,52,31,65,11,67,-39,56,-51,27,-58,12,-51,-11,-28," smoothFactor="1" />
+<omnom x="164" y="385" id="omnom" angle="0" />
+<polygon_materialized x="129" y="427" material="wood" polygon="14,-13,32,-12,60,-12,68,-19,75,-9,89,7,104,32,111,45,102,64,72,80,19,66,3,67,-18,44,-22,37,-15,22," smoothFactor="1" />
+</layer>
+</map>

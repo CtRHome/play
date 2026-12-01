@@ -1,0 +1,52 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="2" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="61" gift="none" />
+</layer>
+<layer name="Objects">
+<polygon_materialized x="7" y="463" material="wood" polygon="-12,-144,-2,-149,-1,-128,3,-88,23,-81,78,-81,278,-81,298,-83,307,-112,308,-140,323,-155,333,-94,308,-10,264,-17,253,-32,240,-54,208,-60,92,-30,43,0," smoothFactor="3" hardness="0.1" />
+<fireball x="241" y="61" id="f" />
+<fireball x="240" y="122" id="f1" />
+<fireball x="238" y="180" id="f2" />
+<fireball x="237" y="240" id="f3" />
+<rectangle_materialized x="85" y="114" material="wood_dynamic" width="40" height="20" angle="0" id="b" hardness="0.1" />
+<pin x="85" y="112" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="true" explicit_scale="0.7" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="115" y="180" material="wood_dynamic" width="40" height="20" angle="0" id="b" hardness="0.1" />
+<pin x="115" y="179" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="true" explicit_scale="0.7" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="55" y="180" material="wood_dynamic" width="40" height="20" angle="0" id="b" hardness="0.1" />
+<pin x="54" y="180" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="true" explicit_scale="0.7" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="144" y="219" material="wood_dynamic" width="40" height="20" angle="0" id="b" hardness="0.1" />
+<pin x="143" y="218" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="true" explicit_scale="0.7" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="86" y="219" material="wood_dynamic" width="40" height="20" angle="0" id="b" hardness="0.1" />
+<pin x="85" y="219" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="true" explicit_scale="0.7" is_spring="0" spring_gain="0" />
+<omnom x="85" y="80" id="omnom" angle="0" scale="100" type="type_0" />
+<candy x="114" y="155" id="candy" type="type_0" />
+<pin x="91" y="361" pin_to_world="false" fixed_rotation="false" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<circle_materialized x="197" y="361" material="wood_dynamic" radius="21" id="c" hardness="0.1" />
+<pin x="197" y="361" pin_to_world="false" fixed_rotation="false" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<thrower x="143" y="298" id="thrower" angle="0" />
+<pump x="27" y="418" angle="45" power="0.15" />
+<pump x="291" y="417" angle="-45" power="0.15" />
+<star x="57" y="150" showPath="true" cyclePath="false" speed="1.0" />
+<star x="31" y="353" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="243" y="12" length="50" target_x="0" target_y="0" target_id="f" balloons="0" />
+<rope_instance x="242" y="93" length="27" body1_id="f" x_shift_1="0" y_shift_1="0" body2_id="f1" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="241" y="157" length="27" body1_id="f1" x_shift_1="0" y_shift_1="0" body2_id="f2" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="242" y="212" length="27" body1_id="f2" x_shift_1="0" y_shift_1="0" body2_id="f3" x_shift_2="0" y_shift_2="0" />
+<rectangle_materialized x="29" y="219" material="wood_dynamic" width="40" height="20" angle="0" id="b" hardness="0.1" />
+<pin x="28" y="219" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="true" explicit_scale="0.7" is_spring="0" spring_gain="0" />
+<star x="155" y="64" showPath="true" cyclePath="false" speed="1.0" />
+<rectangle_materialized x="146" y="344" material="wood_dynamic" width="49" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="145" y="360" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="144" y="327" material="wood_dynamic" width="138" height="20" angle="0" id="b" hardness="0.1" />
+<pin x="144" y="326" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<circle_materialized x="90" y="361" material="wood_dynamic" radius="21" id="c" hardness="0.1" />
+<rectangle_materialized x="84" y="317" material="wood_dynamic" width="40" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="84" y="327" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="204" y="317" material="wood_dynamic" width="40" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="204" y="327" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="144" y="361" material="wood_dynamic" width="120" height="20" angle="0" id="b" hardness="0.1" />
+</layer>
+</map>

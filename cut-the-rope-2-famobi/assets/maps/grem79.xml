@@ -1,0 +1,30 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="gremlin" timer="-1" />
+<fruit_challenge minFruits="33" />
+</layer>
+<layer name="Objects">
+<rectangle_materialized x="177" y="182" material="wood_dynamic" width="100" height="20" angle="0" id="v" />
+<balloon x="144" y="75" length="90" target_x="-50" target_y="0" target_id="v" />
+<balloon x="205" y="75" length="90" target_x="50" target_y="0" target_id="v" />
+<candy x="293" y="148" id="candy" />
+<pump x="32" y="230" angle="90" />
+<omnom x="79" y="370" id="omnom" angle="0" />
+<gremlin x="94" y="230" angle="0" />
+<polygon_materialized x="115" y="51" material="wood" polygon="101,-1,125,-1,118,-29,12,-28," smoothFactor="3" />
+<polygon_materialized x="16" y="396" material="wood" polygon="38,2,90,0,92,35,45,38,-2,37," smoothFactor="4" />
+<polygon_materialized x="277" y="307" material="wood" polygon="41,-24,52,-10,59,15,56,44,44,70,-2,30," smoothFactor="3" />
+<polygon_materialized x="-2" y="201" material="wood" polygon="60,1,68,21,67,49,119,58,117,79,55,80,14,81,-8,55,-8,18," smoothFactor="4" />
+<grab x="295" y="48" length="80" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<star x="176" y="341" showPath="true" cyclePath="false" speed="1.0" />
+<star x="116" y="312" showPath="true" cyclePath="false" speed="1.0" />
+<star x="283" y="210" showPath="true" cyclePath="false" speed="1.0" />
+<rope_instance x="139" y="220" length="40" body1_id="r" x_shift_1="-50" y_shift_1="0" body2_id="v" x_shift_2="-50" y_shift_2="0" />
+<rope_instance x="212" y="220" length="40" body1_id="r" x_shift_1="50" y_shift_1="0" body2_id="v" x_shift_2="50" y_shift_2="0" />
+<rectangle_materialized x="178" y="256" material="wood_dynamic" width="110" height="20" angle="0" id="r" />
+<water x="164" y="415" flowspeed="0" />
+<balloon x="176" y="73" length="90" target_x="0" target_y="0" target_id="v" />
+</layer>
+</map>

@@ -1,0 +1,29 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="canyon" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<rectangle_materialized x="161" y="157" material="wood_dynamic" width="120" height="20" angle="90" id="b" hardness="0.1" />
+<rectangle_materialized x="197" y="106" material="wood_dynamic" width="90" height="22" angle="0" id="b" hardness="0.1" />
+<polygon_materialized x="213" y="222" material="wood" polygon="-34,-9,-34,-46,-9,-59,26,-79,40,-89,40,-100,27,-110,27,-124,46,-132,71,-116,71,-71," smoothFactor="1" hardness="0.1" />
+<pin x="160" y="108" pin_to_world="0" fixed_rotation="true" enable_motor="0" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<pin x="161" y="206" pin_to_world="true" fixed_rotation="0" enable_motor="0" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<frog x="46" y="85" path="0,304," tongueOut="false" />
+<omnom x="246" y="237" id="omnom" angle="0" scale="100" type="type_0" />
+<polygon_materialized x="105" y="438" material="wood" polygon="26,-15,26,-32,17,-40,-35,-49,-59,-50,-71,-47,-71,-35,-39,-19," smoothFactor="1" hardness="0.1" />
+<star x="67" y="364" showPath="true" cyclePath="false" speed="1.0" />
+<star x="79" y="186" showPath="true" cyclePath="false" speed="1.0" />
+<candy x="232" y="132" id="candy" type="type_0" />
+<grab x="300" y="58" length="103" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<star x="251" y="382" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="68" y="52" material="wood" polygon="-25,-4,-38,12,-51,22,-51,45,-28,60,0,45," smoothFactor="1" hardness="0.1" />
+<frog x="286" y="422" path="-163,-22," tongueOut="0" />
+<polygon_materialized x="311" y="409" material="wood" polygon="-22,-16,-52,2,-58,25,-49,40,-36,40,-12,47,0,33," smoothFactor="1" hardness="0.1" />
+<rectangle_materialized x="245" y="281" material="wood_dynamic" width="96ч" height="20" angle="0" id="bo" hardness="0.1" />
+<pin x="282" y="281" pin_to_world="true" fixed_rotation="0" enable_motor="0" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<grab x="199" y="199" length="80" target_x="-45" target_y="0" target_id="bo" balloons="0" />
+</layer>
+</map>

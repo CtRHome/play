@@ -1,0 +1,22 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="3" minScore="-1" maxRopes="0" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="49" />
+</layer>
+<layer name="Objects">
+<candy x="169" y="145" id="candy" />
+<booka x="204" y="149" id="booka" />
+<omnom x="89" y="136" id="omnom" angle="0" />
+<rope_instance x="157" y="161" length="60" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="booka" x_shift_2="0" y_shift_2="0" />
+<magnet x="197" y="410" />
+<water x="160" y="146" flowspeed="0" />
+<pump x="277" y="243" angle="270" />
+<star x="192" y="300" showPath="true" cyclePath="0" speed="1.0" />
+<star x="84" y="64" path="88,0," showPath="false" cyclePath="false" speed="1.0" />
+<star x="119" y="222" path="-88,0," showPath="false" cyclePath="false" speed="1.0" />
+<polygon_materialized x="166" y="376" material="wood" polygon="66,0,74,61,53,81,-9,70," smoothFactor="1" />
+<polygon_materialized x="319" y="200" material="wood" polygon="-83,-1,-83,97,13,81," smoothFactor="1" />
+</layer>
+</map>

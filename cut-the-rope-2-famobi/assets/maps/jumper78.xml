@@ -1,0 +1,30 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="trigger" timer="-1" />
+<fruit_challenge minFruits="39" />
+</layer>
+<layer name="Objects">
+<candy x="109" y="278" id="candy" />
+<balloon x="163" y="61" length="80" target_x="0" target_y="0" target_id="booka" />
+<balloon x="90" y="91" length="90" target_x="0" target_y="0" target_id="booka" />
+<balloon x="198" y="69" length="80" target_x="0" target_y="0" target_id="booka" />
+<balloon x="230" y="94" length="90" target_x="0" target_y="0" target_id="booka" />
+<balloon x="127" y="68" length="80" target_x="0" target_y="0" target_id="booka" />
+<polygon_materialized x="17" y="115" material="wood" polygon="30,-37,58,-60,239,-58,264,-30,293,-5,295,-11,293,-30,269,-81,60,-111,3,-50,-2,-9," smoothFactor="3" />
+<polygon_materialized x="141" y="430" material="wood" polygon="-137,0,-139,16,-110,32,-61,55,61,63,147,24,176,-3,174,-14,1,-14," smoothFactor="1" />
+<star x="38" y="399" showPath="true" cyclePath="false" speed="1.0" />
+<star x="300" y="329" showPath="true" cyclePath="false" speed="1.0" />
+<star x="190" y="313" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="214" y="389" id="omnom" angle="0" />
+<booka x="162" y="157" id="booka" />
+<trigger x="89" y="427" angle="0" />
+<grab x="162" y="412" length="150" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<thrower x="291" y="395" id="thrower" angle="0" />
+<pin x="278" y="203" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="-1" max_force="1" />
+<rectangle_materialized x="215" y="203" material="wood_dynamic" width="160" height="20" angle="0" id="b" />
+<grab x="188" y="236" length="90" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="27" y="253" length="80" target_x="0" target_y="0" target_id="candy" balloons="0" />
+</layer>
+</map>

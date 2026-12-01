@@ -1,0 +1,27 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<candy x="176" y="107" id="candy" type="type_0" />
+<trigger x="88.9861831665039" y="180" angle="0" />
+<omnom x="191" y="310" id="omnom" angle="0" scale="100" type="type_0" />
+<rectangle_materialized x="192" y="352" material="wood_dynamic" width="95" height="20" angle="0" id="b2" hardness="0.1" />
+<circle_materialized x="240" y="352" material="wood_dynamic" radius="25" id="c1" hardness="0.1" />
+<circle_materialized x="145" y="351" material="wood_dynamic" radius="25" id="c" hardness="0.1" />
+<pin x="145" y="351" pin_to_world="false" fixed_rotation="true" enable_motor="true" motor_speed="3" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<pin x="239" y="352" pin_to_world="0" fixed_rotation="0" enable_motor="0" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<polygon_materialized x="59" y="417" material="wood" polygon="-41,2,-68,-10,-72,-46,-73,-76,-72,-140,-71,-198,-62,-227,-48,-234,-27,-234,25,-235,74,-235,94,-235,103,-230,109,-217,108,-192,107,-178,82,-173,40,-173,-24,-172,-41,-172,-50,-163,-52,-145,-52,-89,-52,-60,-40,-41,-21,-40,10,-40,77,-40,171,-40,193,-40,206,-55,207,-71,208,-110,208,-135,201,-151,188,-162,167,-174,156,-180,150,-190,151,-208,151,-250,153,-267,163,-272,186,-271,229,-271,249,-265,254,-248,254,-150,254,-30,252,3,226,35,156,41,94,14,53,2," smoothFactor="3" hardness="0.1" />
+<pump x="293" y="351" angle="270" power="0.15" />
+<balloon x="179" y="38" length="40" target_x="0" target_y="0" target_id="candy" />
+<rope_instance x="238" y="238" length="124" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="b2" x_shift_2="50" y_shift_2="0" />
+<rope_instance x="158" y="240" length="124" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="b2" x_shift_2="-50" y_shift_2="0" />
+<star x="241.41537475585938" y="351.4307556152344" showPath="true" cyclePath="false" speed="1.0" />
+<pump x="240" y="416" angle="0" power="0.15" />
+<star x="58" y="292" showPath="true" cyclePath="false" speed="1.0" />
+<star x="29" y="56" path="10,26,26,48,52,59,83,67," showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

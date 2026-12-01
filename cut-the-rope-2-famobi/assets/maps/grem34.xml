@@ -1,0 +1,28 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="frog" timer="-1" />
+<fruit_challenge minFruits="83" />
+</layer>
+<layer name="Objects">
+<candy x="88" y="150" id="candy" />
+<rope_instance x="79" y="229" length="80" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="c" x_shift_2="0" y_shift_2="0" />
+<circle_materialized x="83" y="314" material="wood_dynamic" radius="20" id="c" />
+<omnom x="200" y="81" id="omnom" angle="0" />
+<star x="271" y="399" showPath="true" cyclePath="false" speed="1.0" />
+<star x="198" y="154" showPath="true" cyclePath="false" speed="1.0" />
+<star x="188" y="398" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="88" y="70" length="80" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<polygon_materialized x="114" y="425" material="wood" polygon="116,0,177,-1,143,32,80,42,30,33," smoothFactor="5" />
+<magnet x="292" y="151" />
+<frog x="24" y="298" path="287,-86," tongueOut="false" />
+<rectangle_materialized x="137" y="398" material="wood_dynamic" width="50" height="50" angle="0" id="b" />
+<rectangle_materialized x="229" y="398" material="wood_dynamic" width="50" height="50" angle="0" id="b" />
+<rectangle_materialized x="184" y="348" material="wood_dynamic" width="50" height="50" angle="0" id="b" />
+<polygon_materialized x="3" y="245" material="wood" polygon="37,32,44,57,32,81,0,97,-12,49,-10,22,-1,3," smoothFactor="4" />
+<polygon_materialized x="244" y="117" material="wood" polygon="67,99,69,1," smoothFactor="4" />
+<rectangle_materialized x="184" y="298" material="wood_dynamic" width="50" height="50" angle="0" id="b" />
+<helicopter x="200" y="51" startOnContact="false" cyclePath="false" speed="1.0" />
+</layer>
+</map>

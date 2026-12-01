@@ -1,0 +1,21 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="6" />
+<fruit_challenge minFruits="35" />
+</layer>
+<layer name="Objects">
+<omnom x="202" y="391" id="omnom" angle="0" />
+<candy x="93" y="156" id="candy" />
+<booka x="142" y="243" id="booka" />
+<star x="273" y="354" showPath="true" cyclePath="false" speed="1.0" />
+<star x="146" y="324" showPath="true" cyclePath="false" speed="1.0" />
+<star x="84" y="301" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="94" y="50" length="100" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="142" y="138" length="100" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<polygon_materialized x="4" y="219" material="wood" polygon="59,1,58,201,241,201,314,114,343,137,319,233,271,267,148,280,135,238,106,234,71,260,15,249,-20,159,0,106,27,109,23,79,-18,44," smoothFactor="1" />
+<pump x="29" y="392" angle="90" />
+<frog x="29" y="251" path="289,85," tongueOut="true" />
+</layer>
+</map>

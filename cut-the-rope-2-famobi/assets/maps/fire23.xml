@@ -1,0 +1,28 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="47" gift="none" />
+</layer>
+<layer name="Layer 1">
+<balloon x="185" y="67" length="45" target_x="0" target_y="0" target_id="f" />
+<fireball x="185" y="135" id="f" />
+<omnom x="224" y="420" id="omnom" angle="0" />
+<candy x="268" y="117" id="candy" />
+<polygon_materialized x="236" y="248" material="wood" polygon="-41,6,-164,45,-190,48,-205,35,-214,0,-230,0,-246,56,-234,228,-137,231,-111,204,-169,207,-211,193,-229,117,-215,83,-149,74,-25,78,6,72,15,31," smoothFactor="3" />
+<magnet x="195" y="294" />
+<grab x="268" y="192" length="73" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="185" y="209" length="60" target_x="0" target_y="0" target_id="f" balloons="0" />
+<circle_materialized x="273" y="250" material="wood_dynamic" radius="30" id="c" />
+<polygon_materialized x="321" y="295" material="wood" polygon="-3,183,-82,183,-125,156,-67,159,-34,149,-24,121,-27,71,-26,-12,-17,-45,-19,-63,-32,-117,-18,-144,-1,-157," smoothFactor="3" />
+<grab x="98" y="229" length="60" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<booka x="98" y="160" id="booka" />
+<star x="215" y="356" showPath="true" cyclePath="false" speed="1.0" />
+<star x="80" y="403" showPath="true" cyclePath="false" speed="1.0" />
+<star x="47" y="242" showPath="true" cyclePath="false" speed="1.0" />
+<balloon x="268" y="61" length="40" target_x="0" target_y="0" target_id="candy" />
+<balloon x="98" y="88" length="40" target_x="0" target_y="0" target_id="booka" />
+<water x="158" y="458" flowspeed="0" />
+</layer>
+</map>
