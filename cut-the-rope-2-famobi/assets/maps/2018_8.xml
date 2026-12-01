@@ -1,0 +1,26 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<omnom x="94" y="64" id="omnom" angle="0" scale="100" type="type_0" />
+<pump x="38" y="129" angle="45" power="0.15" />
+<polygon_materialized x="91" y="137" material="wood" polygon="-25,15,-42,25,-73,21,-74,-35,-52,-45,-27,-45,25,-47,35,-37,31,-20," smoothFactor="3" hardness="0.1" />
+<frog x="284" y="188" path="-163,-92," tongueOut="0" />
+<polygon_materialized x="311" y="307" material="wood" polygon="-4,70,-11,113,-20,123,-26,111,-26,18,-26,-79,-44,-99,-67,-119,-68,-135,-45,-153,-29,-165,-22,-189,-25,-223,-32,-237,-69,-271,-107,-271,-131,-269,-145,-278,-138,-293,-92,-293,-56,-293,-21,-259,2,-216,2,-174,2,-132," smoothFactor="3" hardness="0.1" />
+<balloon x="161" y="317" length="45" target_x="0" target_y="0" target_id="candy" angle="0" />
+<balloon x="195" y="318" length="45" target_x="0" target_y="0" target_id="candy" angle="0" />
+<candy x="180" y="371" id="candy" type="type_0" />
+<polygon_materialized x="136" y="215" material="wood" polygon="-23,-15,-25,-31,-12,-34,19,-14,33,-4,51,11,64,36,54,35,26,16," smoothFactor="3" hardness="0.1" />
+<circle_materialized x="181" y="438" material="wood_dynamic" radius="28" id="c1" hardness="0.1" />
+<rope_instance x="276" y="275" length="30" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="c1" x_shift_2="0" y_shift_2="0" />
+<star x="232" y="261" showPath="true" cyclePath="false" speed="1.0" />
+<star x="260" y="134" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="63" y="412" length="116" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="299" y="326" length="116" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<star x="63" y="294" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

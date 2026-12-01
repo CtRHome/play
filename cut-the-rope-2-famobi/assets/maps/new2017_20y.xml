@@ -1,0 +1,23 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<rope_instance x="315" y="4" length="51" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="booka" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="316" y="62" length="85" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="bookae" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="316" y="129" length="102" body1_id="bookae" x_shift_1="0" y_shift_1="0" body2_id="booka1" x_shift_2="0" y_shift_2="0" />
+<polygon_materialized x="124" y="159" material="wood" polygon="-31,91,-58,94,-61,77,-43,31,-8,-59,24,-130,53,-132,89,-47,128,51,137,75,139,96,109,96,98,63,73,-13,54,-74,43,-101,37,-104,24,-75," smoothFactor="3" hardness="0.1" />
+<booka x="206" y="55" id="booka" />
+<booka x="52" y="210" id="booka1" />
+<candy x="107" y="66" id="candy" type="type_0" />
+<polygon_materialized x="12" y="194" material="wood" polygon="9,-14,19,-4,12,28,6,64,9,157,24,196,46,218,67,226,97,232,189,233,233,225,277,196,290,158,294,120,293,81,288,41,279,6,282,-7,296,-2,301,26,304,53,304,150,296,197,279,223,253,238,207,251,42,236,5,196,-8,104,-7,41," smoothFactor="3" hardness="0.1" />
+<omnom x="158" y="396" id="omnom" angle="0" scale="100" type="type_0" />
+<star x="91" y="346" path="6,-38,-19,-52,-47,-43,-59,-15,-45,13,-13,9," showPath="true" cyclePath="true" speed="1.0" />
+<star x="130" y="316" path="35,-25,59,-5,56,18,23,31,1,4," showPath="true" cyclePath="true" speed="1.1" />
+<star x="267" y="340" path="-32,-4,-47,13,-46,39,-25,52,12,41,21,4," showPath="true" cyclePath="true" speed="1.0" />
+<booka x="245" y="141" id="bookae" />
+</layer>
+</map>

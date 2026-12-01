@@ -1,0 +1,36 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<omnom x="265" y="199" id="omnom" angle="0" scale="100" type="type_0" />
+<candy x="48" y="217" id="candy" type="type_0" />
+<rectangle_materialized x="165" y="62" material="wood_dynamic" width="300" height="20" angle="0" id="b" hardness="0.1" />
+<rectangle_materialized x="165" y="204" material="wood_dynamic" width="100" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="165" y="169" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="1" max_force="2" use_explicit_angle="true" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="165" y="243" material="wood_dynamic" width="300" height="20" angle="0" id="b" hardness="0.1" />
+<pin x="166" y="242" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<pin x="26" y="61" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<pin x="26" y="242" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="25" y="152" material="wood_dynamic" width="200" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="305" y="62" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<pin x="305" y="243" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="304" y="153" material="wood_dynamic" width="200" height="20" angle="90" id="b" hardness="0.1" />
+<rectangle_materialized x="78" y="213" material="wood_dynamic" width="80" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="79" y="243" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="120" y="92" material="wood_dynamic" width="80" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="120" y="63" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<polygon_materialized x="2" y="360" material="wood" polygon="5,-45,27,-48,60,-16,89,9,142,54,183,59,189,76,172,88,97,101,51,26,14,24," smoothFactor="1" hardness="0.1" />
+<star x="129" y="206" showPath="true" cyclePath="false" speed="1.0" />
+<star x="222" y="132" showPath="true" cyclePath="false" speed="1.0" />
+<pump x="23" y="343" angle="40" power="0.15" />
+<trigger x="165" y="416" angle="0" />
+<grab x="299" y="377" length="80" target_x="0" target_y="0" target_id="c" balloons="0" />
+<circle_materialized x="260" y="305" material="wood_dynamic" radius="30" id="c" hardness="0.1" />
+<star x="52" y="91" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="230" y="354" material="wood" polygon="20,-11,56,-28,74,-37,86,-22,86,52,67,56,48,37,15,32," smoothFactor="1" hardness="0.1" />
+</layer>
+</map>

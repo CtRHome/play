@@ -1,0 +1,19 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="forest" characterPreview="helicopter" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="39" />
+</layer>
+<layer name="Objects">
+<star x="117" y="328" showPath="true" cyclePath="false" speed="1.0" />
+<star x="171" y="328" showPath="true" cyclePath="false" speed="1.0" />
+<star x="225" y="329" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="241" y="78" id="omnom" angle="-10" />
+<candy x="226" y="410" id="candy" />
+<helicopter x="56" y="278" path="182,-1," startOnContact="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="257" y="154" material="wood" polygon="-30,5,-64,0,-100,-23,-85,-29,-47,-43,16,-61,35,-61,32,-39,22,-20," smoothFactor="2" />
+<polygon_materialized x="196" y="458" material="wood" polygon="-31,-16,-52,-51,-19,-38,14,-34,43,-34,76,-37,106,-48,91,-17,71,-7,35,1," smoothFactor="2" />
+<tutorial_tap x="227" y="326" delay="5.9" />
+</layer>
+</map>

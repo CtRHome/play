@@ -1,0 +1,26 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="forest" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="0" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="54" />
+</layer>
+<layer name="Layer 1">
+<grab x="108" y="76" length="120" target_x="-20" target_y="0" target_id="b1" balloons="0" />
+<grab x="220" y="76" length="120" target_x="-20" target_y="0" target_id="b2" balloons="0" />
+<omnom x="162" y="181" id="omnom" angle="0" />
+<pump x="42" y="288" angle="55" />
+<star x="268" y="151" showPath="true" cyclePath="false" speed="1.0" />
+<pump x="280.2727355957031" y="286.7162170410156" angle="-55" />
+<star x="120" y="354" showPath="true" cyclePath="false" speed="1.0" />
+<star x="45" y="156" showPath="true" cyclePath="false" speed="1.0" />
+<candy x="257" y="406" id="candy" />
+<rectangle_materialized x="165" y="226" material="wood_dynamic" width="95" height="20" angle="0" id="b" />
+<rectangle_materialized x="207" y="214" material="wood_dynamic" width="44" height="20" angle="90" id="b2" />
+<rectangle_materialized x="121" y="214" material="wood_dynamic" width="44" height="20" angle="90" id="b1" />
+<pin x="207" y="222" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="121" y="223" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<polygon_materialized x="143" y="457" material="wood" polygon="-46,5,-89,-21,-99,-55,-98,-90,-106,-117,-135,-151,-135,-184,-120,-202,-91,-202,-71,-178,-66,-123,-49,-92,-24,-73,7,-59,43,-54,114,-37,139,-55,141,-87,106,-172,115,-194,152,-197,168,-179,167,-155,158,-137,155,-108,169,-58,161,-24,135,-11,72,-18,44,-16," smoothFactor="2" />
+<tutorial_tap x="45" y="292" delay="0.8" />
+</layer>
+</map>

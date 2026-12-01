@@ -1,0 +1,19 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="snail" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="5" />
+<fruit_challenge minFruits="24" />
+</layer>
+<layer name="Objects">
+<candy x="162" y="-80" id="candy" />
+<omnom x="267" y="357" id="omnom" angle="0" />
+<star x="238" y="159" showPath="true" cyclePath="false" speed="1.0" />
+<star x="262" y="224" showPath="true" cyclePath="false" speed="1.0" />
+<star x="272" y="291" showPath="true" cyclePath="false" speed="1.0" />
+<snail x="72" y="113" attachTo="p" speed="2.8" percent="0" activeOnStart="0" />
+<polygon_materialized x="232" y="423" material="wood" polygon="-19,-22,-12,-41,17,-30,53,-30,79,-43,81,-14,64,2,32,10," smoothFactor="5" />
+<polygon_materialized x="68" y="150" material="wood" polygon="44,-33,78,-52,112,-54,122,-27,107,0,64,9,42,23,23,41,-5,45,-13,25," smoothFactor="3" id="p" />
+<tutorial_tap x="55" y="138" delay="2.2" />
+</layer>
+</map>

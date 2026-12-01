@@ -1,0 +1,28 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="city" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="5" />
+<fruit_challenge minFruits="34" />
+</layer>
+<layer name="Objects">
+<candy x="156" y="71" id="candy" />
+<grab x="95" y="232" length="80" target_x="0" target_y="0" target_id="b" balloons="0" />
+<trigger x="238" y="467" angle="0" />
+<rectangle_materialized x="155" y="171" material="wood_dynamic" width="40" height="40" angle="0" id="b" />
+<rope_instance x="160" y="117" length="40" body1_id="b" x_shift_1="0" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<omnom x="83" y="358" id="omnom" angle="0" />
+<rectangle_materialized x="81" y="400" material="wood_dynamic" width="110" height="20" angle="0" id="b2" />
+<circle_materialized x="132" y="400" material="wood_dynamic" radius="25" id="c" />
+<circle_materialized x="27" y="399" material="wood_dynamic" radius="25" id="c" />
+<pin x="27" y="399" pin_to_world="false" fixed_rotation="true" enable_motor="true" motor_speed="3" max_force="1" />
+<pin x="133" y="399" pin_to_world="0" fixed_rotation="0" enable_motor="0" motor_speed="1" max_force="1" />
+<polygon_materialized x="41" y="476" material="wood" polygon="-24,-16,-33,-40,-22,-49,12,-44,49,-37,102,-36,167,-42,170,-8,225,-11,231,-49,257,-60,272,-67,287,-63,302,-41,293,4,256,29,183,39,145,38,41,19," smoothFactor="3" />
+<star x="160" y="350" showPath="true" cyclePath="false" speed="1.0" />
+<star x="262" y="351" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="213" y="232" length="80" target_x="0" target_y="0" target_id="b" balloons="0" />
+<grab x="76" y="65" length="80" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="230" y="67" length="80" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<star x="300" y="100" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

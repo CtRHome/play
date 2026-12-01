@@ -1,0 +1,25 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="canyon" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<grab x="93" y="370" length="55" target_x="0" target_y="0" target_id="r" balloons="1" />
+<grab x="130" y="390" length="54" target_x="0" target_y="0" target_id="r" balloons="1" />
+<grab x="167" y="411" length="54" target_x="0" target_y="0" target_id="r" balloons="1" />
+<grab x="205" y="429" length="55" target_x="0" target_y="0" target_id="r" balloons="1" />
+<candy x="241" y="131" id="candy" type="type_0" />
+<star x="224" y="397" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="245" y="447" length="55" target_x="0" target_y="0" target_id="r" balloons="1" />
+<star x="205" y="297" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="50" y="368" material="wood" polygon="-42,-48,-44,-139,-33,-147,21,-115,21,-43,40,-16,179,52,213,51,261,48,262,60,200,99,98,47," smoothFactor="1" hardness="0.1" />
+<star x="44" y="134" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="248" y="173" material="wood" polygon="31,-12,45,-33,45,-77,37,-90,12,-75,12,-40,5,-28,-131,24,-135,37,-118,46," smoothFactor="1" hardness="0.1" />
+<omnom x="287" y="391" id="omnom" angle="0" scale="100" type="type_0" />
+<polygon_materialized x="37" y="39" material="wood" polygon="-21,0,-27,11,-21,22,32,22,38,11,32,0," smoothFactor="1" hardness="0.1" />
+<balloonGenerator x="49" y="195" rope_length="35" balloons="1" />
+<grab x="215" y="200" length="52" target_x="0" target_y="0" target_id="1" balloons="1" />
+</layer>
+</map>

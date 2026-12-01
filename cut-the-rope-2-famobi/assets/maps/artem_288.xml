@@ -1,0 +1,29 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="canyon" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="frog" />
+<fruit_challenge minFruits="27" />
+</layer>
+<layer name="Objects">
+<polygon_materialized x="179" y="238" material="wood" polygon="28,-2,40,-18,29,-27,-14,-25,-59,-28,-96,-65,-107,-113,-86,-156,-75,-158,-37,-167,-3,-180,13,-171,35,-174,51,-173,60,-179,40,-198,-7,-218,-56,-209,-82,-204,-93,-184,-100,-167,-113,-148,-128,-134,-149,-97,-126,-55,-124,-42,-103,-22,-72,-13,-27,7,-13,2," smoothFactor="1" />
+<circle_materialized x="133" y="129" material="wood_dynamic" radius="28" id="c1" />
+<candy x="165" y="199" id="candy" />
+<grab x="133" y="53" length="80" target_x="0" target_y="0" target_id="c1" balloons="0" />
+<grab x="192" y="46" length="70" target_x="0" target_y="0" target_id="c3" balloons="0" />
+<circle_materialized x="192" y="128" material="wood_dynamic" radius="25" id="c3" />
+<star x="132" y="190" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="209" y="224" length="95" target_x="0" target_y="0" target_id="c5" balloons="0" />
+<circle_materialized x="212" y="316" material="wood_dynamic" radius="26" id="c5" />
+<star x="204" y="388" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="125" y="400" id="omnom" angle="0" />
+<star x="158" y="333" showPath="true" cyclePath="false" speed="1.0" />
+<frog x="41" y="302" path="236,-25," tongueOut="0" />
+<polygon_materialized x="291" y="302" material="wood" polygon="-14,-19,-17,-31,3,-76,23,-88,39,-84,46,-31,20,4," smoothFactor="1" />
+<polygon_materialized x="-5" y="259" material="wood" polygon="17,-2,33,13,66,28,76,65,83,137,66,163,24,174,17,166,43,141,51,98,41,76,-1,51,-8,31," smoothFactor="1" />
+<water x="161" y="404" flowspeed="0" />
+<grab x="140" y="226" length="105" target_x="0" target_y="0" target_id="c4" balloons="0" />
+<circle_materialized x="138" y="329" material="wood_dynamic" radius="30" id="c4" />
+<clover x="264" y="139" />
+</layer>
+</map>

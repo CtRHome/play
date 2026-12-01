@@ -1,0 +1,552 @@
+[547b7ecc6e039edc6ad605bd20b8be1b]
+<root>
+  <enableableSales>
+    <sale id="2" count="1500" percent="+50%" action="coins2" uniqueId="1"/>
+    <sale id="4" count="7500" percent="+50%" action="coins4" uniqueId="2"/>
+    <sale id="7" count="1" cost="750" percent="-50%" action="fingertrace2" uniqueId="3"/>
+    <sale id="8" count="1" cost="6000" percent="-20%" action="hat3" uniqueId="4"/>
+  </enableableSales>
+  
+  <sales>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1434801600" timestampFinish="1435233600" uniqueId="330"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1435406400" timestampFinish="1435838400" uniqueId="331"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1436011200" timestampFinish="1436443200" uniqueId="332"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1436616000" timestampFinish="1437048000" uniqueId="333"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1437220800" timestampFinish="1437652800" uniqueId="334"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1437825600" timestampFinish="1438257600" uniqueId="335"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1438430400" timestampFinish="1438862400" uniqueId="336"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1439035200" timestampFinish="1439467200" uniqueId="337"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1439640000" timestampFinish="1440072000" uniqueId="338"/>
+    <sale count="30" cost="480" percent="-20%" action="bombs2" timestampStart="1434801600" timestampFinish="1435233600" uniqueId="339"/>
+    <sale count="45" cost="480" percent="-20%" action="balloons2" timestampStart="1435406400" timestampFinish="1435838400" uniqueId="340"/>
+    <sale count="15" cost="480" percent="-20%" action="teleports2" timestampStart="1436011200" timestampFinish="1436443200" uniqueId="341"/>
+    <sale count="12" cost="1920" percent="-20%" action="hints2" timestampStart="1436616000" timestampFinish="1437048000" uniqueId="342"/>
+    <sale count="30" cost="480" percent="-20%" action="bombs2" timestampStart="1437220800" timestampFinish="1437652800" uniqueId="343"/>
+    <sale count="45" cost="480" percent="-20%" action="balloons2" timestampStart="1437825600" timestampFinish="1438257600" uniqueId="344"/>
+    <sale count="15" cost="480" percent="-20%" action="teleports2" timestampStart="1438430400" timestampFinish="1438862400" uniqueId="345"/>
+    <sale count="12" cost="1920" percent="-20%" action="hints2" timestampStart="1439035200" timestampFinish="1439467200" uniqueId="346"/>
+    <sale count="30" cost="480" percent="-20%" action="bombs2" timestampStart="1439640000" timestampFinish="1440072000" uniqueId="347"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1435233600" timestampFinish="1435406400" uniqueId="348"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1435838400" timestampFinish="1436011200" uniqueId="349"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1436443200" timestampFinish="1436616000" uniqueId="350"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1437048000" timestampFinish="1437220800" uniqueId="351"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1437652800" timestampFinish="1437825600" uniqueId="352"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1438257600" timestampFinish="1438430400" uniqueId="353"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1438862400" timestampFinish="1439035200" uniqueId="354"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1439467200" timestampFinish="1439640000" uniqueId="355"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1440072000" timestampFinish="1440244800" uniqueId="356"/>
+    <sale count="15" cost="263" percent="-25%" action="balloons1" timestampStart="1435233600" timestampFinish="1435406400" uniqueId="357"/>
+    <sale count="10" cost="263" percent="-25%" action="bombs1" timestampStart="1435838400" timestampFinish="1436011200" uniqueId="358"/>
+    <sale count="5" cost="263" percent="-25%" action="teleports1" timestampStart="1436443200" timestampFinish="1436616000" uniqueId="359"/>
+    <sale count="5" cost="900" percent="-25%" action="hints1" timestampStart="1437048000" timestampFinish="1437220800" uniqueId="360"/>
+    <sale count="15" cost="263" percent="-25%" action="balloons1" timestampStart="1437652800" timestampFinish="1437825600" uniqueId="361"/>
+    <sale count="10" cost="263" percent="-25%" action="bombs1" timestampStart="1438257600" timestampFinish="1438430400" uniqueId="362"/>
+    <sale count="5" cost="263" percent="-25%" action="teleports1" timestampStart="1438862400" timestampFinish="1439035200" uniqueId="363"/>
+    <sale count="5" cost="900" percent="-25%" action="hints1" timestampStart="1439467200" timestampFinish="1439640000" uniqueId="364"/>
+    <sale count="15" cost="263" percent="-25%" action="balloons1" timestampStart="1440072000" timestampFinish="1440244800" uniqueId="365"/>
+    <sale cost="3200" percent="-20%" action="hat5" timestampStart="1434801600" timestampFinish="1435406400" uniqueId="366"/>
+    <sale cost="1000" percent="-20%" action="candyskin5" timestampStart="1435406400" timestampFinish="1436011200" uniqueId="367"/>
+    <sale cost="2000" percent="-20%" action="fingertrace5" timestampStart="1436011200" timestampFinish="1436616000" uniqueId="368"/>
+    <sale cost="6000" percent="-20%" action="hat3" timestampStart="1436616000" timestampFinish="1437220800" uniqueId="369"/>
+    <sale cost="2800" percent="-20%" action="candyskin3" timestampStart="1437220800" timestampFinish="1437825600" uniqueId="370"/>
+    <sale cost="4000" percent="-20%" action="fingertrace3" timestampStart="1437825600" timestampFinish="1438430400" uniqueId="371"/>
+    <sale cost="4000" percent="-20%" action="candyskin4" timestampStart="1439035200" timestampFinish="1439640000" uniqueId="373"/>
+    <sale cost="6400" percent="-20%" action="fingertrace4" timestampStart="1439640000" timestampFinish="1440244800" uniqueId="374"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1440244800" timestampFinish="1440676800" uniqueId="375"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1440849600" timestampFinish="1441281600" uniqueId="376"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1441454400" timestampFinish="1441886400" uniqueId="377"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1442059200" timestampFinish="1442491200" uniqueId="378"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1442664000" timestampFinish="1443096000" uniqueId="379"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1443268800" timestampFinish="1443700800" uniqueId="380"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1443873600" timestampFinish="1444305600" uniqueId="381"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1444478400" timestampFinish="1444910400" uniqueId="382"/>
+    <sale count="1500" percent="+50%" action="coins2" timestampStart="1445083200" timestampFinish="1445515200" uniqueId="383"/>
+    <sale count="30" cost="480" percent="-20%" action="bombs2" timestampStart="1440244800" timestampFinish="1440676800" uniqueId="384"/>
+    <sale count="45" cost="480" percent="-20%" action="balloons2" timestampStart="1440849600" timestampFinish="1441281600" uniqueId="385"/>
+    <sale count="15" cost="480" percent="-20%" action="teleports2" timestampStart="1441454400" timestampFinish="1441886400" uniqueId="386"/>
+    <sale count="12" cost="1920" percent="-20%" action="hints2" timestampStart="1442059200" timestampFinish="1442491200" uniqueId="387"/>
+    <sale count="30" cost="480" percent="-20%" action="bombs2" timestampStart="1442664000" timestampFinish="1443096000" uniqueId="388"/>
+    <sale count="45" cost="480" percent="-20%" action="balloons2" timestampStart="1443268800" timestampFinish="1443700800" uniqueId="389"/>
+    <sale count="15" cost="480" percent="-20%" action="teleports2" timestampStart="1443873600" timestampFinish="1444305600" uniqueId="390"/>
+    <sale count="12" cost="1920" percent="-20%" action="hints2" timestampStart="1444478400" timestampFinish="1444910400" uniqueId="391"/>
+    <sale count="30" cost="480" percent="-20%" action="bombs2" timestampStart="1445083200" timestampFinish="1445515200" uniqueId="392"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1440676800" timestampFinish="1440849600" uniqueId="393"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1441281600" timestampFinish="1441454400" uniqueId="394"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1441886400" timestampFinish="1442059200" uniqueId="395"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1442491200" timestampFinish="1442664000" uniqueId="396"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1443096000" timestampFinish="1443268800" uniqueId="397"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1443700800" timestampFinish="1443873600" uniqueId="398"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1444305600" timestampFinish="1444478400" uniqueId="399"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1444910400" timestampFinish="1445083200" uniqueId="400"/>
+    <sale count="100000" percent="+100%" action="coins6" timestampStart="1445515200" timestampFinish="1445688000" uniqueId="401"/>
+    <sale count="15" cost="263" percent="-25%" action="balloons1" timestampStart="1440676800" timestampFinish="1440849600" uniqueId="402"/>
+    <sale count="10" cost="263" percent="-25%" action="bombs1" timestampStart="1441281600" timestampFinish="1441454400" uniqueId="403"/>
+    <sale count="5" cost="263" percent="-25%" action="teleports1" timestampStart="1441886400" timestampFinish="1442059200" uniqueId="404"/>
+    <sale count="5" cost="900" percent="-25%" action="hints1" timestampStart="1442491200" timestampFinish="1442664000" uniqueId="405"/>
+    <sale count="15" cost="263" percent="-25%" action="balloons1" timestampStart="1443096000" timestampFinish="1443268800" uniqueId="406"/>
+    <sale count="10" cost="263" percent="-25%" action="bombs1" timestampStart="1443700800" timestampFinish="1443873600" uniqueId="407"/>
+    <sale count="5" cost="263" percent="-25%" action="teleports1" timestampStart="1444305600" timestampFinish="1444478400" uniqueId="408"/>
+    <sale count="5" cost="900" percent="-25%" action="hints1" timestampStart="1444910400" timestampFinish="1445083200" uniqueId="409"/>
+    <sale count="15" cost="263" percent="-25%" action="balloons1" timestampStart="1445515200" timestampFinish="1445688000" uniqueId="410"/>
+    <sale cost="3200" percent="-20%" action="hat5" timestampStart="1440244800" timestampFinish="1440849600" uniqueId="411"/>
+    <sale cost="1000" percent="-20%" action="candyskin5" timestampStart="1440849600" timestampFinish="1441454400" uniqueId="412"/>
+    <sale cost="2000" percent="-20%" action="fingertrace5" timestampStart="1441454400" timestampFinish="1442059200" uniqueId="413"/>
+    <sale cost="6000" percent="-20%" action="hat3" timestampStart="1442059200" timestampFinish="1442664000" uniqueId="414"/>
+    <sale cost="2800" percent="-20%" action="candyskin3" timestampStart="1442664000" timestampFinish="1443268800" uniqueId="415"/>
+    <sale cost="4000" percent="-20%" action="fingertrace3" timestampStart="1443268800" timestampFinish="1443873600" uniqueId="416"/>
+    <sale cost="4000" percent="-20%" action="candyskin4" timestampStart="1444478400" timestampFinish="1445083200" uniqueId="417"/>
+    <sale cost="6400" percent="-20%" action="fingertrace4" timestampStart="1445083200" timestampFinish="1445688000" uniqueId="418"/>
+  </sales>
+  
+  <category name="STORE_CATEGORY_AMAZON" icon="0" type="6"/>
+  
+  <category name="STORE_CATEGORY_COINS" icon="1" type="0">
+    <sku icon="28" count="250" action="coins1"/>
+    <sku icon="29" count="1000" action="coins2"/>
+    <sku icon="30" count="2000" action="coins3"/>
+    <sku icon="30" count="5000" action="coins4"/>
+    <sku icon="1" count="20000" action="coins5"/>
+    <sku icon="1" count="50000" action="coins6" best_value="true"/>
+  </category>
+
+  <category name="STORE_CATEGORY_HINTS" icon="4" type="3">
+    <sku icon="4" count="5" cost="1200" action="hints1"/>
+    <sku icon="4" count="12" cost="2400" action="hints2"/>
+    <sku icon="4" count="30" cost="4800" action="hints3"/>
+    <sku icon="4" count="75" cost="9600" action="hints4" best_value="true"/>
+  </category>
+
+  <category name="STORE_CATEGORY_POWERUPS" icon="54" type="2">
+    <subcategory name="STORE_ITEM_BOMB" icon="5" subtype="3">
+      <sku icon="5" count="10" cost="350" action="bombs1"/>
+      <sku icon="5" count="30" cost="600" action="bombs2"/>
+      <sku icon="5" count="70" cost="1000" action="bombs3"/>
+      <sku icon="5" count="500" cost="5000" action="bombs4" best_value="true"/>
+    </subcategory>
+    <subcategory name="STORE_ITEM_BALOON" icon="2" subtype="1">
+      <sku icon="2" count="15" cost="350" action="balloons1"/>
+      <sku icon="2" count="45" cost="600" action="balloons2"/>
+      <sku icon="2" count="100" cost="1000" action="balloons3"/>
+      <sku icon="2" count="700" cost="5000" action="balloons4" best_value="true"/>
+    </subcategory>
+    <subcategory name="STORE_ITEM_TELEPORT" icon="3" subtype="2">
+      <sku icon="3" count="5" cost="350" action="teleports1"/>
+      <sku icon="3" count="15" cost="600" action="teleports2"/>
+      <sku icon="3" count="35" cost="1000" action="teleports3"/>
+      <sku icon="3" count="200" cost="5000" action="teleports4" best_value="true"/>
+    </subcategory>
+  </category>
+
+  <category name="STORE_CATEGORY_CUSTOMIZATION" icon="0" type="4">
+    <subcategory name="STORE_CATEGORY_HATS" icon="31" subtype="4">
+      <sku icon="8"  categoryIcon="31" count="1" cost="100"   description=""                                                                       action="hat1"/> <!-- START -->
+      <sku icon="9"  categoryIcon="32" count="1" cost="2000"  description="STORE_CUSTOM_HAT2_DESCR"   descText="+5"  descIcon1="55"                action="hat2"/> <!-- CUTE -->
+      <sku icon="69" categoryIcon="70" count="1" cost="2000"  description="STORE_CUSTOM_COMMON_DESCR" descText=""    descIcon1="53" descIcon2="46" action="hat8"/> <!-- BACK_TO_SCHOOL -->
+      <sku icon="71" categoryIcon="74" count="1" cost="2000"  description="STORE_CUSTOM_COMMON_DESCR" descText=""    descIcon1="53" descIcon2="46" action="hat9"/> <!-- OMNOM_BIRTHDAY -->
+      <sku icon="57" categoryIcon="77" count="1" cost="2000"  description="STORE_CUSTOM_COMMON_DESCR" descText=""    descIcon1="53" descIcon2="46" action="hat7"/> <!-- EASTER -->
+      <sku icon="12" categoryIcon="35" count="1" cost="4000"  description="STORE_CUSTOM_HAT3_DESCR"   descText="+10" descIcon1="55"                action="hat5"/> <!-- WINTER -->
+      <sku icon="10" categoryIcon="33" count="1" cost="7500"  description="STORE_CUSTOM_HAT4_DESCR"   descText="+15" descIcon1="55"                action="hat3"/> <!-- SUPERHERO -->
+      <sku icon="11" categoryIcon="34" count="1" cost="10000" description="STORE_CUSTOM_COMMON_DESCR" descText=""    descIcon1="53" descIcon2="46" action="hat4"/> <!-- ROYAL -->
+    </subcategory>
+    <subcategory name="STORE_CATEGORY_CANDIES" icon="41" subtype="5">
+      <sku icon="13" categoryIcon="41" count="1" cost="50"   description=""                                        action="candyskin1"/> <!-- START -->
+      <sku icon="14" categoryIcon="42" count="1" cost="1000" description="STORE_CUSTOM_CANDY_DESCR" descIcon1="47" action="candyskin2"/> <!-- CUTE -->
+      <sku icon="65" categoryIcon="66" count="1" cost="1000" description="STORE_CUSTOM_CANDY_DESCR" descIcon1="47" action="candyskin8"/> <!-- BACK_TO_SCHOOL -->
+      <sku icon="72" categoryIcon="76" count="1" cost="1000" description="STORE_CUSTOM_CANDY_DESCR" descIcon1="47" action="candyskin9"/> <!-- OMNOM_BIRTHDAY -->
+      <sku icon="61" categoryIcon="62" count="1" cost="1000" description="STORE_CUSTOM_CANDY_DESCR" descIcon1="47" action="candyskin7"/> <!-- EASTER -->
+      <sku icon="17" categoryIcon="45" count="1" cost="1250" description="STORE_CUSTOM_CANDY_DESCR" descIcon1="49" action="candyskin5"/> <!-- WINTER -->
+      <sku icon="15" categoryIcon="43" count="1" cost="3500" description="STORE_CUSTOM_CANDY_DESCR" descIcon1="51" action="candyskin3"/> <!-- SUPERHERO -->
+      <sku icon="16" categoryIcon="44" count="1" cost="5000" description="STORE_CUSTOM_CANDY_DESCR" descIcon1="48" action="candyskin4"/> <!-- ROYAL -->
+    </subcategory>
+    <subcategory name="STORE_CATEGORY_TRACES" icon="36" subtype="6">
+      <sku icon="18" categoryIcon="36" count="1" cost="50"   description=""                                                         action="fingertrace1"/> <!-- START -->
+      <sku icon="19" categoryIcon="37" count="1" cost="1500" description="STORE_CUSTOM_COMMON_DESCR" descText="+10%" descIcon1="46" action="fingertrace2"/> <!-- CUTE -->
+      <sku icon="67" categoryIcon="68" count="1" cost="1500" description="STORE_CUSTOM_COMMON_DESCR" descText="+10%" descIcon1="46" action="fingertrace8"/> <!-- BACK_TO_SCHOOL -->
+      <sku icon="73" categoryIcon="75" count="1" cost="1500" description="STORE_CUSTOM_COMMON_DESCR" descText="+10%" descIcon1="46" action="fingertrace9"/> <!-- OMNOM_BIRTHDAY -->
+      <sku icon="63" categoryIcon="64" count="1" cost="1500" description="STORE_CUSTOM_COMMON_DESCR" descText="+10%" descIcon1="46" action="fingertrace7"/> <!-- EASTER -->
+      <sku icon="22" categoryIcon="40" count="1" cost="2500" description="STORE_CUSTOM_COMMON_DESCR" descText="+15%" descIcon1="46" action="fingertrace5"/> <!-- WINTER -->
+      <sku icon="20" categoryIcon="38" count="1" cost="5000" description="STORE_CUSTOM_COMMON_DESCR" descText="+20%" descIcon1="46" action="fingertrace3"/> <!-- SUPERHERO -->
+      <sku icon="21" categoryIcon="39" count="1" cost="8000" description="STORE_CUSTOM_COMMON_DESCR" descText="+25%" descIcon1="46" action="fingertrace4"/> <!-- ROYAL -->
+    </subcategory>
+  </category>
+
+  <special_offers>
+    <offer/>
+  </special_offers>
+
+  <strings>
+    <string name="STORE_CATEGORY_AMAZON">
+      <en>Merchandise</en>
+      <ru>Всякая всячина</ru>
+      <fr>Marchandises</fr>
+      <de>Waren</de>
+      <ko>상품</ko>
+      <zh>商品</zh>
+      <ja>アイテム</ja>
+      <es>Mercancía</es>
+      <it>Merce</it>
+      <nl>Koopwaar</nl>
+      <br>Mercadoria</br>
+      <tr>Ürün</tr>
+      <he>סחורה</he>
+      <ar>ترويج</ar>
+    </string>
+    <string name="STORE_CATEGORY_COINS">
+      <en>Candy Coins</en>
+      <ru>Монеты</ru>
+      <fr>Pièces bonbons</fr>
+      <de>Bonbon-Münzen</de>
+      <ko>사탕 코인</ko>
+      <zh>糖币</zh>
+      <ja>キャンディーコイン</ja>
+      <es>Monedas de Caramelo</es>
+      <it>Monete caramelle</it>
+      <nl>Snoepmunten</nl>
+      <br>Moedas doces</br>
+      <tr>Şeker Paralar</tr>
+      <he>םיקתממ תועבטמ</he>
+      <ar>ﻯﻮﻠﺤﻟﺍ ﺕﺎﻠﻤﻋ</ar>
+    </string>
+    <string name="STORE_CATEGORY_POWERUPS">
+      <en>Power-ups</en>
+      <ru>Бонусы</ru>
+      <fr>Bonus</fr>
+      <de>Power-Ups</de>
+      <ko>파워업</ko>
+      <zh>强化*道具</zh>
+      <ja>パワーアップ</ja>
+      <es>Aumentos de energía</es>
+      <it>Potenziamenti</it>
+      <nl>Power-ups</nl>
+      <br>Bônus</br>
+      <tr>Güç Arttırma</tr>
+      <he>חוכ תוליבח</he>
+      <ar>ﻞﻴﻐﺸﺘﻟﺍ ﺕﺎﻴﻠﻤﻋ</ar>
+    </string>
+    <string name="STORE_CATEGORY_HINTS">
+      <en>Hints</en>
+      <ru>Подсказки</ru>
+      <fr>Indices</fr>
+      <de>Hinweise</de>
+      <ko>힌트</ko>
+      <zh>提示</zh>
+      <ja>ヒント</ja>
+      <es>Pistas</es>
+      <it>Suggerimenti</it>
+      <nl>Hints</nl>
+      <br>Dicas</br>
+      <tr>İpuçları</tr>
+      <he>םיזמר</he>
+      <ar>ﺕﺎﺤﻴﻤﻠﺗ</ar>
+    </string>
+    <string name="STORE_CATEGORY_CUSTOMIZATION">
+      <en>Customization</en>
+      <ru>Персонализация</ru>
+      <fr>Personnalisation</fr>
+      <de>Anpassung</de>
+      <ko>사용자 지정</ko>
+      <zh>自定义</zh>
+      <ja>カスタマイズ</ja>
+      <es>Personalización</es>
+      <it>Personalizzazione</it>
+      <nl>Aanpassen</nl>
+      <br>Personalização</br>
+      <tr>Özelleştirme</tr>
+      <he>תישיא המאתה</he>
+      <ar>ﺺﻴﺼﺨﺗ</ar>
+    </string>
+    <string name="STORE_CATEGORY_SALE">
+      <en>Sale</en>
+      <ru>Распродажи</ru>
+      <fr>Promos</fr>
+      <de>Angebot!</de>
+      <ko>판매</ko>
+      <zh>销售</zh>
+      <ja>セール</ja>
+      <es>Oferta</es>
+      <it>Vendita</it>
+      <nl>Actie</nl>
+      <br>Promoção</br>
+      <tr>İndirim</tr>
+      <he>עצבמ</he>
+      <ar>ﺕﺎﻌﻴﺒﻤﻟﺍ</ar>
+    </string>
+    <string name="STORE_CATEGORY_SPECIAL_OFFERS">
+      <en>Special Offers</en>
+      <ru>Особые предложения</ru>
+      <fr>Offres spéciales</fr>
+      <de>Sonderangebote</de>
+      <ko>특별 혜택</ko>
+      <zh>优惠活动</zh>
+      <ja>スペシャルオファー</ja>
+      <es>Ofertas especiales</es>
+      <it>Offerte speciali</it>
+      <nl>Speciale aanbiedingen</nl>
+      <br>Ofertas especiais</br>
+      <tr>Özel Teklifler</tr>
+      <he>תודחוימ תועצה</he>
+      <ar>ﺔﺻﺎﺧ ﺽﻭﺮﻋ</ar>
+    </string>
+    <string name="STORE_CATEGORY_HATS">
+      <en>Hats</en>
+      <ru>Шапки</ru>
+      <fr>Chapeaux</fr>
+      <de>Hüte</de>
+      <ko>모자</ko>
+      <zh>帽子</zh>
+      <ja>帽子</ja>
+      <es>Sombreros</es>
+      <it>Cappelli</it>
+      <nl>Hoeden</nl>
+      <br>Chapéus</br>
+      <tr>Şapkalar</tr>
+      <he>םיעבוכ</he>
+      <ar>ﺕﺎﻌﺒﻗ</ar>
+    </string>
+    <string name="STORE_CATEGORY_CANDIES">
+      <en>Candies</en>
+      <ru>Леденцы</ru>
+      <fr>Bonbons</fr>
+      <de>Süßigkeiten</de>
+      <ko>사탕</ko>
+      <zh>糖果</zh>
+      <ja>キャンディー</ja>
+      <es>Caramelos</es>
+      <it>Caramelle</it>
+      <nl>Snoepjes</nl>
+      <br>Doces</br>
+      <tr>Şekerlemeler</tr>
+      <he>םיקתממ</he>
+      <ar>ﻯﻮﻠﺣ ﻊﻂﻗ</ar>
+    </string>
+    <string name="STORE_CATEGORY_TRACES">
+      <en>Traces</en>
+      <ru>Следы</ru>
+      <fr>Traces</fr>
+      <de>Spuren</de>
+      <ko>손가락 자국</ko>
+      <zh>轨迹</zh>
+      <ja>トレース</ja>
+      <es>Huellas</es>
+      <it>Tracce</it>
+      <nl>Vingervegen</nl>
+      <br>Rastros</br>
+      <tr>İzler</tr>
+      <he>תובקע</he>
+      <ar>ﺭﺎﺛآ</ar>
+    </string>
+    <string name="STORE_CATEGORY_TREASURES">
+      <en>Treasures</en>
+      <ru>Сокровища</ru>
+      <fr>Trésors</fr>
+      <de>Schätze</de>
+      <ko>보물</ko>
+      <zh>宝藏</zh>
+      <ja>宝物</ja>
+      <es>Tesoros</es>
+      <it>Tesori</it>
+      <nl>Schatten</nl>
+      <br>Tesouros</br>
+      <tr>Hazineler</tr>
+      <he>תורצוא</he>
+      <ar>ﺯﻮﻨﻛ</ar>
+    </string>
+    <string name="STORE_ITEM_BALOON">
+      <en>Balloons</en>
+      <ru>Шарики</ru>
+      <fr>Ballons</fr>
+      <de>Ballons</de>
+      <ko>풍선</ko>
+      <zh>气球</zh>
+      <ja>風船</ja>
+      <es>Globos</es>
+      <it>Palloncini</it>
+      <nl>Ballonnen</nl>
+      <br>Balões</br>
+      <tr>Balonlar</tr>
+      <he>םינולב</he>
+      <ar>ﺕﺎﻧﻮﻟﺎﺑ</ar>
+    </string>
+    <string name="STORE_ITEM_BOMB">
+      <en>Bombs</en>
+      <ru>Бомбы</ru>
+      <fr>Bombes</fr>
+      <de>Bomben</de>
+      <ko>폭탄</ko>
+      <zh>炸弹</zh>
+      <ja>爆弾</ja>
+      <es>Bombas</es>
+      <it>Bombe</it>
+      <nl>Bommen</nl>
+      <br>Bombas</br>
+      <tr>Bomba</tr>
+      <he>תוצצפ</he>
+      <ar>ﻞﺑﺎﻨﻘﻟﺍ</ar>
+    </string>
+    <string name="STORE_ITEM_HINT">
+      <en>Hint</en>
+      <ru>Подсказка</ru>
+      <fr>Indice</fr>
+      <de>Hinweis</de>
+      <ko>힌트</ko>
+      <zh>提示</zh>
+      <ja>ときかた</ja>
+      <es>Pista</es>
+      <it>Suggerimento</it>
+      <nl>Hint</nl>
+      <br>Dica</br>
+      <tr>İpucu</tr>
+      <he>זמר</he>
+      <ar>ﺢﻴﻤﻠﺗ</ar>
+    </string>
+    <string name="STORE_ITEM_TELEPORT">
+      <en>Teleporters</en>
+      <ru>Телепорты</ru>
+      <fr>Téléporteurs</fr>
+      <de>Teleporter</de>
+      <ko>텔레포터</ko>
+      <zh>传送*门</zh>
+      <ja>電話</ja>
+      <es>Teletransporte</es>
+      <it>Teletrasportatori</it>
+      <nl>Teleport</nl>
+      <br>Teletransportadores</br>
+      <tr>Işınlayıcı</tr>
+      <he>םירטרופלט</he>
+      <ar>ﺕﺎﻠﻗﺎﻨﻟﺍ</ar>
+    </string>
+    <string name="STORE_CUSTOM_COMMON_DESCR">
+      <en>%1 [o::5][i:0]</en>
+      <ru>%1 [o::5][i:0]</ru>
+      <fr>%1 [o::5][i:0]</fr>
+      <de>%1 [o::5][i:0]</de>
+      <ko>%1 [o::5][i:0]</ko>
+      <zh>%1 [o::5][i:0]</zh>
+      <ja>%1 [o::5][i:0]</ja>
+      <es>%1 [o::5][i:0]</es>
+      <it>%1 [o::5][i:0]</it>
+      <nl>%1 [o::5][i:0]</nl>
+      <br>%1 [o::5][i:0]</br>
+      <tr>%1 [o::5][i:0]</tr>
+      <he>%1 [o::5][i:0]</he>
+      <ar>%1 [o::5][i:0]</ar>
+    </string>
+    <string name="STORE_CUSTOM_HAT2_DESCR">
+      <en>[s:150:150]%1*[o::-6][s:40:40][i:0][o::]
+[s:100:100]capacity</en>
+      <ru>[s:150:150]%1*[o::-6][s:40:40][i:0][o::]
+[s:100:100]к максимуму</ru>
+      <fr>Capacité de 
+[o::-6][s:40:40][i:0][o::]*[s:150:150]%1</fr>
+      <de>[s:150:150]%1*[o::-6][s:40:40][i:0][o::]
+[s:100:100]Kapazität</de>
+      <ko>[s:150:150]%1*[o::-6][s:40:40][i:0][o::]
+[s:100:100]능력</ko>
+      <zh>[s:150:150]%1*[o::-6][s:40:40][i:0][o::]
+[s:100:100]容量</zh>
+      <ja>[s:150:150]%1*[o::-6][s:40:40][i:0][o::]
+[s:100:100]パワー</ja>
+      <es>[s:100:100]Capacidad de 
+[s:150:150]%1*[o::-6][s:40:40][i:0]</es>
+      <it>[s:100:100]Capacità
+[s:150:150]%1*[o::-6][s:40:40][i:0]</it>
+      <nl>[s:150:150]%1*[o::-6][s:40:40][i:0][o::]
+[s:100:100]capaciteit</nl>
+      <br>[s:100:100]Capacidade
+[s:150:150]%1*[o::-6][s:40:40][i:0]</br>
+      <tr>[s:150:150]%1*[o::-6][s:40:40][i:0][o::]
+[s:100:100]kapasite</tr>
+      <he>[s:100:100]עוצמה 
+[o::-6][s:40:40][i:0][o::][s:100:100] של [s:150:150]%1*</he>
+      <ar>[s:100:100]سعة 
+[s:150:150]%1*[o::-6][s:40:40][i:0][o::]</ar>
+    </string>
+    <string name="STORE_CUSTOM_HAT3_DESCR">
+      <en>[s:150:150]%1*[s:55:55][i:0]
+[s:100:100]capacity</en>
+      <ru>[s:150:150]%1*[s:55:55][i:0]
+[s:100:100]к максимуму</ru>
+      <fr>Capacité de 
+[s:55:55][i:0]*[s:150:150]%1</fr>
+      <de>[s:150:150]%1*[s:55:55][i:0]
+[s:100:100]Kapazität</de>
+      <ko>[s:150:150]%1*[s:55:55][i:0]
+[s:100:100]능력</ko>
+      <zh>[s:150:150]%1*[s:40:40][i:0]
+[s:100:100]容量</zh>
+      <ja>[s:150:150]%1*[s:55:55][i:0]
+[s:100:100]パワー</ja>
+      <es>[s:100:100]Capacidad de 
+[s:150:150]%1*[s:55:55][i:0]</es>
+      <it>[s:100:100]Capacità
+[s:150:150]%1*[s:55:55][i:0]</it>
+      <nl>[s:150:150]%1*[s:55:55][i:0]
+[s:100:100]capaciteit</nl>
+      <br>[s:100:100]Capacidade
+[s:150:150]%1*[s:55:55][i:0]</br>
+      <tr>[s:150:150]%1*[s:55:55][i:0]
+[s:100:100]kapasite</tr>
+      <he>[s:100:100]עוצמה 
+[s:40:40][i:0][s:100:100] של [s:150:150]%1*</he>
+      <ar>[s:100:100]سعة 
+[s:150:150]%1*[s:40:40][i:0]</ar>
+    </string>
+    <string name="STORE_CUSTOM_HAT4_DESCR">
+      <en>[s:150:150]%1*[o::7][s:70:70][i:0][o::]
+[s:100:100]capacity</en>
+      <ru>[s:150:150]%1*[o::7][s:70:70][i:0][o::]
+[s:100:100]к максимуму</ru>
+      <fr>Capacité de 
+[o::7][s:70:70][i:0][o::]*[s:150:150]%1</fr>
+      <de>[s:150:150]%1*[o::7][s:70:70][i:0][o::]
+[s:100:100]Kapazität</de>
+      <ko>[s:150:150]%1*[o::7][s:70:70][i:0][o::]
+[s:100:100]능력</ko>
+      <zh>[s:150:150]%1*[o::-6][s:40:40][i:0][o::]
+[s:100:100]容量</zh>
+      <ja>[s:150:150]%1*[o::7][s:70:70][i:0][o::]
+[s:100:100]パワー</ja>
+      <es>[s:100:100]Capacidad de 
+[s:150:150]%1*[o::7][s:70:70][i:0]</es>
+      <it>[s:100:100]Capacità
+[s:150:150]%1*[o::7][s:70:70][i:0]</it>
+      <nl>[s:150:150]%1*[o::7][s:70:70][i:0][o::]
+[s:100:100]capaciteit</nl>
+      <br>[s:100:100]Capacidade
+[s:150:150]%1*[o::7][s:70:70][i:0]</br>
+      <tr>[s:150:150]%1*[o::7][s:70:70][i:0][o::]
+[s:100:100]kapasite</tr>
+      <he>[s:100:100]עוצמה 
+[o::-6][s:40:40][i:0][o::][s:100:100] של [s:150:150]%1*</he>
+      <ar>[s:100:100]سعة 
+[s:150:150]%1*[o::-6][s:40:40][i:0]</ar>
+    </string>
+    <string name="STORE_CUSTOM_CANDY_DESCR">
+      <en>[s:70:70]+1 [i:0]
+per day</en>
+      <ru>[s:70:70]+1 [i:0]
+в день</ru>
+      <fr>[s:70:70]+1 [i:0]
+par jour</fr>
+      <de>[s:70:70]+1 [i:0]
+pro Tag</de>
+      <ko>[s:70:70]하루 +1[i:0]</ko>
+      <zh>[s:70:70]每天+1 [i:0]</zh>
+      <ja>[s:70:70]+1 [i:0]/日</ja>
+      <es>[s:70:70]+1 [i:0]
+por día</es>
+      <it>[s:70:70]+1 [i:0]
+al giorno</it>
+      <nl>[s:70:70]+1 [i:0]
+per dag</nl>
+      <br>[s:70:70]+1 [i:0]
+por dia</br>
+      <tr>[s:70:70]günde
++1 [i:0]</tr>
+      <he>[s:70:70][i:0] 1+
+םויל</he>
+      <ar>[s:70:70][i:0] 1+
+ﻡﻮﻴﻟﺍ ﻲﻓ</ar>
+    </string>     
+  </strings>
+</root>

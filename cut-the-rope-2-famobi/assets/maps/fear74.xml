@@ -1,0 +1,21 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="booka" characterPreviewDelay="0.0" tutorial="none" clocks="0" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="4" />
+<fruit_challenge minFruits="19" />
+</layer>
+<layer name="Objects">
+<omnom x="199" y="320" id="omnom" angle="0" />
+<booka x="267" y="229" id="booka" />
+<candy x="58" y="138" id="candy" />
+<grab x="271" y="146" length="80" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<polygon_materialized x="302" y="363" material="wood" polygon="-2,-46,-73,-12,-134,-12,-132,19,-132,45,-83,55,-74,28,-47,26,-38,-2," smoothFactor="1" />
+<polygon_materialized x="22" y="299" material="wood" polygon="5,34,23,19,94,28,99,-1," smoothFactor="1" />
+<star x="160" y="230" showPath="true" cyclePath="false" speed="1.0" />
+<star x="59" y="186" showPath="true" cyclePath="false" speed="1.0" />
+<star x="92" y="278" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="58" y="48" length="80" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<tutorial_swipe x="252" y="171" delay="0.75" angle="180" />
+</layer>
+</map>

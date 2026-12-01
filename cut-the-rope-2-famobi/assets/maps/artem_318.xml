@@ -1,0 +1,25 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="97" />
+</layer>
+<layer name="Objects">
+<grab x="200" y="248" length="200" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<polygon_materialized x="165" y="160" material="wood" polygon="-28,3,-47,13,-62,30,-71,55,-69,75,-58,101,-38,117,-4,123,24,116,42,102,53,71,55,46,46,21,31,34,33,49,33,66,26,82,15,94,-6,101,-33,94,-45,76,-45,51,-31,30,-8,22," smoothFactor="2" />
+<polygon_materialized x="263" y="215" material="wood" polygon="-6,-35,-20,-56,-9,-65,1,-65,13,-33,19,1,18,38,11,58,-1,79,-16,95,-33,107,-62,123,-88,129,-122,131,-166,119,-170,108,-162,103,-151,106,-124,112,-89,109,-57,100,-34,86,-12,62,0,33," smoothFactor="2" />
+<polygon_materialized x="188" y="122" material="wood" polygon="17,6,29,3,30,-6,20,-13,-2,-21,-31,-25,-63,-22,-95,-11,-121,6,-134,23,-147,46,-154,92,-150,130,-136,164,-124,167,-120,154,-129,132,-136,85,-117,34,-90,9,-54,-4,-20,-6," smoothFactor="2" />
+<candy x="155" y="242" id="candy" />
+<magnet x="55" y="65" />
+<magnet x="268" y="66" />
+<grab x="120" y="193" length="130" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<polygon_materialized x="14" y="407" material="wood" polygon="12,25,49,25,79,25,92,-1,41,0," smoothFactor="3" />
+<omnom x="61" y="378" id="omnom" angle="0" />
+<star x="53" y="116" showPath="true" cyclePath="false" speed="1.0" />
+<star x="260" y="332" showPath="true" cyclePath="false" speed="1.0" />
+<star x="105" y="295" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="30" y="43" material="wood" polygon="28,-5,54,-2,54,19,89,67,79,71,63,78,65,65,57,55,43,47,26,48,-3,45,-4,26," smoothFactor="3" />
+<polygon_materialized x="242" y="43" material="wood" polygon="28,-5,54,-2,54,19,55,41,26,48,-3,45,-4,26," smoothFactor="2" />
+</layer>
+</map>

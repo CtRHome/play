@@ -1,0 +1,33 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="36" gift="none" />
+</layer>
+<layer name="Objects">
+<grab x="205" y="120" length="62" target_x="0" target_y="0" target_id="t" balloons="0" />
+<rectangle_materialized x="196" y="45" material="wood_dynamic" width="66" height="20" angle="0" id="b22" />
+<rectangle_materialized x="171" y="71" material="wood_dynamic" width="66" height="20" angle="90" id="b" />
+<rectangle_materialized x="196" y="97" material="wood_dynamic" width="66" height="20" angle="0" id="t" />
+<rectangle_materialized x="224" y="71" material="wood_dynamic" width="66" height="20" angle="90" id="b6" />
+<pin x="172" y="47" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="false" explicit_scale="0" />
+<pin x="221" y="47" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="false" explicit_scale="[object Object]" />
+<pin x="172" y="95" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="false" explicit_scale="0" />
+<pin x="221" y="95" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="false" explicit_scale="[object Object]" />
+<candy x="195" y="72" id="candy" />
+<fireball x="42" y="122" id="f" />
+<omnom x="242" y="416" id="omnom" angle="0" />
+<grab x="45" y="194" length="181" target_x="0" target_y="0" target_id="b" balloons="0" />
+<polygon_materialized x="163" y="109" material="wood" polygon="22,-2,71,-2,83,-11,83,-32,88,-52,119,-78,154,-74,162,-18,143,13,102,23,57,23,24,24,10,24,-1,15," smoothFactor="3" />
+<pump x="287" y="211" angle="270" />
+<pump x="287" y="76" angle="270" />
+<star x="59" y="380" showPath="true" cyclePath="false" speed="1.0" />
+<star x="192" y="204" showPath="true" cyclePath="false" speed="1.0" />
+<star x="191" y="313" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="42" y="41" length="80" target_x="0" target_y="0" target_id="f" balloons="0" />
+<polygon_materialized x="292" y="472" material="wood" polygon="11,-18,14,-45,-6,-51,-14,-44,-24,-31,-40,-28,-97,-30,-171,-34,-208,-38,-246,-48,-267,-61,-283,-65,-279,-17,-251,37,-213,74,-168,91,-123,91,-76,90," smoothFactor="3" />
+<polygon_materialized x="251" y="274" material="wood" polygon="-59,0,-75,0,-86,-11,-80,-20,-65,-22,-34,-22,-19,-23,-3,-40,-3,-64,10,-92,53,-110,67,-100,73,-50,52,-9," smoothFactor="3" />
+<grab x="290" y="118" length="220" target_x="-6" target_y="0" target_id="b6" balloons="0" />
+</layer>
+</map>

@@ -1,0 +1,28 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<rectangle_materialized x="69" y="253" material="wood_dynamic" width="50" height="50" angle="0" id="bb" hardness="0.1" />
+<balloon x="67" y="164" length="32" target_x="0" target_y="-25" target_id="bb" angle="0" />
+<rectangle_materialized x="129" y="318" material="wood_dynamic" width="160" height="20" angle="0" id="b2" hardness="0.1" />
+<pin x="104" y="317" pin_to_world="true" fixed_rotation="0" enable_motor="0" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<grab x="243" y="429" length="116" target_x="80" target_y="0" target_id="b2" balloons="0" />
+<candy x="134" y="407" id="candy" type="type_0" />
+<balloon x="132" y="348" length="35" target_x="0" target_y="0" target_id="candy" angle="0" />
+<balloon x="174" y="352" length="35" target_x="0" target_y="0" target_id="ccc" angle="0" />
+<circle_materialized x="175" y="410" material="wood_dynamic" radius="22" id="ccc" hardness="0.1" />
+<rope_instance x="64" y="291" length="28" body1_id="b2" x_shift_1="-60" y_shift_1="9" body2_id="bb" x_shift_2="0" y_shift_2="24" />
+<star x="51" y="233" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="278" y="387" id="omnom" angle="0" scale="100" type="type_0" />
+<helicopter x="264" y="103" path="17,14,24,36,24,109,23,159,-4,180,-75,181,-99,161,-99,137," startOnContact="true" cyclePath="false" speed="1.7" />
+<star x="204" y="132" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="153" y="58" material="wood" polygon="42,-25,91,-34,124,-18,129,2,104,0,78,2,60,2,42,2,6,20,-21,39,-58,65,-97,91,-139,108,-145,96,-120,80,-91,61,-38,27," smoothFactor="3" hardness="0.1" />
+<star x="230" y="316" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="190" y="186" material="wood" polygon="0,-17,9,-23,43,-23,57,-23,65,-17,66,-3,65,22,53,40,11,39,0,18," smoothFactor="3" hardness="0.1" />
+<polygon_materialized x="245" y="461" material="wood" polygon="-38,-9,-55,-24,-55,-40,-47,-45,-4,-45,47,-46,61,-44,57,-17,37,-4," smoothFactor="3" hardness="0.1" />
+</layer>
+</map>

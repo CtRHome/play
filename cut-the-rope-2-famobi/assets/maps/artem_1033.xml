@@ -1,0 +1,26 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="forest" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="8" />
+<fruit_challenge minFruits="33" />
+</layer>
+<layer name="Layer 1">
+<polygon_materialized x="27" y="313" material="wood" polygon="17,-11,31,-10,45,-5,54,-14,47,-29,24,-38,4,-32,-11,-16," smoothFactor="2" />
+<balloon x="50" y="318" length="105" target_x="0" target_y="0" target_id="candy" />
+<balloon x="273" y="321" length="105" target_x="0" target_y="0" target_id="candy" />
+<polygon_materialized x="276" y="276" material="wood" polygon="-22,9,-29,27,-18,32,-7,28,8,28,20,40,28,35,32,19,20,6," smoothFactor="2" />
+<candy x="160" y="378" id="candy" />
+<grab x="161" y="448" length="70" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<balloon x="159" y="328" length="35" target_x="0" target_y="0" target_id="candy" />
+<polygon_materialized x="59" y="207" material="wood" polygon="21,-13,52,-5,71,6,79,-1,76,-12,48,-28,13,-32,-17,-7," smoothFactor="2" />
+<polygon_materialized x="230" y="174" material="wood" polygon="-25,9,-46,26,-40,40,-18,29,4,21,21,26,33,33,46,27,28,7," smoothFactor="2" />
+<star x="50" y="323" showPath="true" cyclePath="false" speed="1.0" />
+<star x="160" y="241" showPath="true" cyclePath="false" speed="1.0" />
+<star x="207" y="326" showPath="true" cyclePath="false" speed="1.0" />
+<pump x="76" y="143" angle="160" />
+<helicopter x="157" y="152" path="5,-35,39,-60,75,-51," startOnContact="true" cyclePath="false" speed="1.0" />
+<omnom x="233" y="150" id="omnom" angle="0" />
+<polygon_materialized x="45" y="149" material="wood" polygon="13,18,56,5,56,-23,40,-36,19,-36,3,-22," smoothFactor="2" />
+</layer>
+</map>

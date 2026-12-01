@@ -1,0 +1,24 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="5" />
+<fruit_challenge minFruits="31" />
+</layer>
+<layer name="Objects">
+<polygon_materialized x="60" y="389" material="wood" polygon="0,20,11,27,23,11,24,-2,21,-28,19,-101,19,-184,19,-215,15,-225,3,-222,1,-209,1,-174,1,-93," smoothFactor="3" id="we" />
+<polygon_materialized x="239" y="371" material="wood" polygon="-1,18,1,30,13,45,22,41,21,7,21,-82,21,-138,22,-185,20,-216,10,-224,4,-212,4,-178,3,-73,1,-28," smoothFactor="3" id="er" />
+<snail x="51" y="290" attachTo="we" speed="-2" percent="20" activeOnStart="0" />
+<snail x="228" y="291" attachTo="er" speed="-2" percent="17" activeOnStart="0" />
+<omnom x="212" y="235" id="omnom" angle="0" />
+<grab x="161" y="25" length="75" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<candy x="161" y="98" id="candy" />
+<booka x="226" y="85" id="booka1" />
+<booka x="95" y="84" id="booka" />
+<grab x="226" y="25" length="65" target_x="0" target_y="0" target_id="booka1" balloons="0" />
+<grab x="95" y="24" length="65" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<star x="106" y="279" showPath="true" cyclePath="false" speed="1.0" />
+<star x="213" y="161" showPath="true" cyclePath="false" speed="1.0" />
+<star x="210" y="350" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

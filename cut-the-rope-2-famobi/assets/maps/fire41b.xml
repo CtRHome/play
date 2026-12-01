@@ -1,0 +1,30 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="1" minScore="-1" maxRopes="-1" forbiddenElements="trigger" timer="-1" />
+<fruit_challenge minFruits="54" gift="none" />
+</layer>
+<layer name="Objects">
+<omnom x="166" y="362" id="omnom" angle="0" />
+<candy x="147" y="248" id="candy" />
+<rope_instance x="122" y="162" length="118" body1_id="f" x_shift_1="0" y_shift_1="0" body2_id="m" x_shift_2="0" y_shift_2="0" />
+<circle_materialized x="116" y="75" material="wood_dynamic" radius="20" id="m" />
+<thrower x="41" y="314" id="thrower" angle="6" />
+<polygon_materialized x="84" y="91" material="wood" polygon="104,0,130,0,176,38,124,38,21,39,-26,1," smoothFactor="3" id="r" />
+<snail x="73" y="63" attachTo="r" speed="2.7" percent="0" activeOnStart="false" />
+<polygon_materialized x="-4" y="330" material="wood" polygon="30,1,65,3,78,4,80,-7,84,-18,105,-12,100,9,92,33,84,52,37,41,11,27,-2,13," smoothFactor="3" />
+<fireball x="43" y="288" id="f" />
+<rectangle_materialized x="159" y="272" material="wood_dynamic" width="97" height="20" angle="0" id="b" />
+<pin x="196" y="272" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="1" max_force="30" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" />
+<water x="521" y="359" flowspeed="0" />
+<star x="258" y="411" showPath="true" cyclePath="false" speed="1.0" />
+<star x="48" y="168" showPath="true" cyclePath="false" speed="1.0" />
+<star x="112" y="243" showPath="true" cyclePath="false" speed="1.0" />
+<booka x="214" y="384" id="booka" />
+<trigger x="245" y="107" angle="32" />
+<polygon_materialized x="343" y="301" material="wood" polygon="-8,-21,-31,-18,-46,24,-49,33,-35,42,-27,55,-33,72,-43,81,-41,114,-29,167,-16,165,2,119,5,76," smoothFactor="3" />
+<rectangle_materialized x="254" y="361" material="wood_dynamic" width="110" height="20" angle="0" id="b" />
+<pin x="292" y="361" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="30" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" />
+</layer>
+</map>

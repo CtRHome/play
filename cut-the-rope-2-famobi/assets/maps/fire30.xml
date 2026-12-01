@@ -1,0 +1,27 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="pump" timer="-1" />
+<fruit_challenge minFruits="60" gift="none" />
+</layer>
+<layer name="Objects">
+<polygon_materialized x="188" y="400" material="wood" polygon="10,-1,42,-1,62,-1,69,-11,65,-55,62,-73,64,-91,95,-110,130,-116,130,-33,119,0,106,27,85,38,51,50,10,62,-16,68,-17,30," smoothFactor="3" />
+<gremlin x="222" y="384" angle="0" />
+<fireball x="230" y="348" id="f" />
+<pump x="289" y="331" angle="270" />
+<polygon_materialized x="8" y="147" material="wood" polygon="30,17,85,1,80,-24,69,-41,27,-40,6,-39,-2,-76,-2,-133,-11,-133," smoothFactor="3" />
+<rectangle_materialized x="71" y="65" material="wood_dynamic" width="73" height="20" angle="90" id="b" />
+<omnom x="37" y="78" id="omnom" angle="0" />
+<pin x="71" y="41" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" />
+<candy x="291" y="196" id="candy" />
+<grab x="289" y="117" length="80" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="211" y="116" length="120" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<grab x="132" y="116" length="200" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<star x="210" y="233" showPath="true" cyclePath="false" speed="1.0" />
+<star x="93" y="312" showPath="true" cyclePath="false" speed="1.0" />
+<star x="102" y="90" showPath="true" cyclePath="false" speed="1.0" />
+<frog x="203" y="432" path="-111,-291," tongueOut="0" />
+<polygon_materialized x="-2" y="33" material="wood" polygon="18,-9,67,-7,84,-9,80,-30,4,-46," smoothFactor="3" />
+</layer>
+</map>

@@ -1,0 +1,32 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="85" gift="none" />
+</layer>
+<layer name="Objects">
+<candy x="258" y="236" id="candy" type="type_0" />
+<polygon_materialized x="22" y="414" material="wood" polygon="13,-61,25,-60,28,0,47,13,80,12,176,8,196,43,185,49,151,28,59,49," smoothFactor="1" hardness="0.1" />
+<trigger x="263" y="54" angle="210" />
+<rectangle_materialized x="166" y="300" material="wood_dynamic" width="115" height="20" angle="0" id="b" hardness="0.1" />
+<rectangle_materialized x="167" y="301" material="wood_dynamic" width="115" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="167" y="302" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="0.8" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<omnom x="94" y="399" id="omnom" angle="0" scale="100" type="type_0" />
+<star x="151" y="168" showPath="true" cyclePath="false" speed="1.0" />
+<rectangle_materialized x="177" y="142" material="wood_dynamic" width="115" height="20" angle="0" id="b" hardness="0.1" />
+<rectangle_materialized x="178" y="143" material="wood_dynamic" width="115" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="178" y="143" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="-0.8" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="false" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<rectangle_materialized x="66" y="210" material="wood_dynamic" width="115" height="20" angle="0" id="b" hardness="0.1" />
+<rectangle_materialized x="67" y="211" material="wood_dynamic" width="115" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="67" y="212" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="0.8" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<star x="227" y="260" path="33,13,62,4,69,-23,59,-49,33,-58,1,-45,-3,-15," showPath="true" cyclePath="true" speed="1.0" />
+<rectangle_materialized x="255" y="385" material="wood_dynamic" width="115" height="20" angle="0" id="b" hardness="0.1" />
+<rectangle_materialized x="256" y="386" material="wood_dynamic" width="115" height="20" angle="90" id="b" hardness="0.1" />
+<pin x="256" y="386" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="-0.8" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<star x="137" y="270" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="54" y="37" material="wood" polygon="29,-15,175,-31,196,-8,258,9,251,114,257,159,248,166,234,115,230,27,195,3,171,-1,71,8,33,2,10,13," smoothFactor="1" hardness="0.1" />
+<balloon x="259" y="171" length="40" target_x="0" target_y="0" target_id="candy" />
+<grab x="259" y="308" length="71" target_x="0" target_y="0" target_id="candy" balloons="0" />
+</layer>
+</map>

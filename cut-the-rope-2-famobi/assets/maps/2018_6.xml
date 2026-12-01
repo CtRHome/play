@@ -1,0 +1,25 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="canyon" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<frog x="196" y="236" path="0,144," tongueOut="0" />
+<frog x="146" y="268" path="0,139," tongueOut="0" />
+<polygon_materialized x="127" y="266" material="wood" polygon="0,-45,0,-112,-1,-194,-1,-215,13,-225,27,-216,27,-195,39,-147,64,-73,95,-39,95,-17,16,32,2,21," smoothFactor="1" hardness="0.1" />
+<star x="221" y="273" path="0,70," showPath="true" cyclePath="false" speed="1.0" />
+<star x="170" y="370" path="0,-70," showPath="true" cyclePath="false" speed="1.0" />
+<star x="115" y="333" path="0,70," showPath="true" cyclePath="false" speed="1.0" />
+<candy x="177" y="108" id="candy" type="type_0" />
+<polygon_materialized x="22" y="456" material="wood" polygon="-14,-17,-9,-29,14,-29,60,-30,105,-43,194,-94,231,-115,252,-116,284,-69,277,-31,165,-8,128,11,61,11,37,0," smoothFactor="1" hardness="0.1" />
+<omnom x="36" y="400" id="omnom" angle="0" scale="100" type="type_0" />
+<balloon x="79" y="47" length="50" target_x="0" target_y="-5" target_id="c" angle="0" />
+<polygon_materialized x="237" y="41" material="wood" polygon="22,-11,49,-1,61,18,56,35,60,55,46,67,15,56,-3,29," smoothFactor="1" hardness="0.1" />
+<rectangle_materialized x="78" y="115" material="wood_dynamic" width="62" height="62" angle="0" id="c" hardness="0.1" />
+<frog x="255" y="370" path="1,-274," tongueOut="0" />
+<rope_instance x="144" y="99" length="42" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="c" x_shift_2="0" y_shift_2="0" />
+<tutorial_tap x="252" y="372" delay="0" />
+</layer>
+</map>

@@ -1,0 +1,29 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" clocks="0" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="booka" timer="-1" />
+<fruit_challenge minFruits="51" />
+</layer>
+<layer name="Objects">
+<candy x="279" y="252" id="candy" />
+<omnom x="75" y="265" id="omnom" angle="0" />
+<polygon_materialized x="3" y="384" material="wood" polygon="37,26,75,41,121,46,167,41,204,30,266,0,313,-1,296,58,251,51,231,77,245,105,67,114,94,76,72,53,22,69,-19,37," smoothFactor="1" />
+<trigger x="287" y="380" angle="0" />
+<rectangle_materialized x="132" y="310" material="wood_dynamic" width="60" height="20" angle="90" id="b" />
+<pin x="130" y="331" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<rectangle_materialized x="132" y="211" material="wood_dynamic" width="130" height="20" angle="90" id="b" />
+<pin x="132" y="268" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="-1" max_force="1" />
+<star x="274" y="311" showPath="true" cyclePath="false" speed="1.0" />
+<star x="36" y="380" path="63,24,126,23,204,-4," showPath="false" cyclePath="false" speed="1.0" />
+<thrower x="76" y="298" id="thrower" angle="0" />
+<rectangle_materialized x="75" y="330" material="wood_dynamic" width="130" height="20" angle="0" id="b" />
+<star x="63" y="128" showPath="true" cyclePath="false" speed="1.0" />
+<rectangle_materialized x="12" y="310" material="wood_dynamic" width="60" height="20" angle="90" id="b" />
+<pin x="12" y="331" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<grab x="170" y="100" length="115" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<grab x="280" y="45" length="60" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<booka x="279" y="99" id="booka" />
+<rope_instance x="280" y="173" length="70" body1_id="booka" x_shift_1="0" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+</layer>
+</map>

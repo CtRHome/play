@@ -1,0 +1,33 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="8" />
+<fruit_challenge minFruits="63" gift="none" />
+</layer>
+<layer name="Objects">
+<rectangle_materialized x="71" y="414" material="wood_dynamic" width="108" height="20" angle="0" id="b" />
+<rectangle_materialized x="25" y="378" material="wood_dynamic" width="90" height="20" angle="90" id="b" />
+<pin x="24" y="414" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="true" explicit_angle="-45" use_explicit_scale="true" explicit_scale="0.9" />
+<pin x="117" y="414" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="true" explicit_angle="45" use_explicit_scale="true" explicit_scale="0.9" />
+<rectangle_materialized x="116" y="368" material="wood_dynamic" width="110" height="20" angle="90" id="b" />
+<rectangle_materialized x="71" y="321" material="wood_dynamic" width="110" height="20" angle="0" id="k" />
+<pin x="115" y="323" pin_to_world="true" fixed_rotation="false" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" />
+<rope_instance x="39" y="281" length="50" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="k" x_shift_2="-50" y_shift_2="0" />
+<grab x="32" y="123" length="105" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<thrower x="75" y="383" id="thrower" angle="0" />
+<fireball x="75" y="358" id="f" />
+<rectangle_materialized x="103" y="194" material="wood_dynamic" width="197" height="20" angle="0" id="b" />
+<candy x="27" y="227" id="candy" />
+<magnet x="238" y="98" />
+<magnet x="262" y="174" />
+<polygon_materialized x="206" y="81" material="wood" polygon="0,47,0,92,7,117,50,141,66,150,101,115,89,87,97,54,68,42,63,34,64,2,34,-24," smoothFactor="3" />
+<omnom x="137" y="156" id="omnom" angle="0" />
+<star x="179" y="104" showPath="true" cyclePath="false" speed="1.0" />
+<star x="71" y="298" showPath="true" cyclePath="false" speed="1.0" />
+<star x="260" y="323" showPath="true" cyclePath="false" speed="1.0" />
+<pin x="15" y="194" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" />
+<polygon_materialized x="236" y="408" material="wood" polygon="45,3,65,-18,77,-39,74,-82,64,-92,55,-87,51,-64,45,-58,22,-58,-14,-57,-30,-36,-38,-12,-28,-4," smoothFactor="3" />
+<clover x="66" y="84" />
+</layer>
+</map>

@@ -1,0 +1,72 @@
+{
+  "gameIdOnPortal": "9NG73ZBCQWXN",
+  "analytics": {
+    "enabled": true
+  },
+  "auth": {
+    "enabled": true
+  },
+  "console": {
+    "enabled": true,
+    "enforce": true
+  },
+  "toolGameId": "4ajtvVRfigqv9ZnbQWLL",
+  "gameId": "cut-the-rope-2",
+  "name": "Famobi Cut the Rope 2",
+  "version": "1.1.0",
+  "exportedAt": "2026-03-24T15:27:59.776Z",
+  "features": {
+    "audio": true,
+    "copyright": true,
+    "credits": true,
+    "pause": true,
+    "progress": true,
+    "score": true,
+    "tutorial": true,
+    "version": true,
+    "visibilitychange": true,
+    "iap": true,
+    "home": true,
+    "privacy": true,
+    "rewarded": true
+  },
+  "ads": {
+    "initial": {
+      "retry": 2000,
+      "timeout": 250,
+      "preload": 250,
+      "enabled": false
+    },
+    "interstitial": {
+      "preload": 250,
+      "retry": 2000,
+      "timeout": 250,
+      "cooldown": 60,
+      "enabled": true,
+      "placement": "breaks",
+      "eventIds": [
+        "break:result"
+      ]
+    },
+    "rewarded": {
+      "retry": 2000,
+      "timeout": 250,
+      "enabled": true,
+      "preload": 500,
+      "eventIds": [
+        "button:map:tv"
+      ]
+    },
+    "banner": {
+      "retry": 2000,
+      "timeout": 250,
+      "enabled": false,
+      "preload": 250
+    }
+  },
+  "storage": {
+    "shouldCompress": false,
+    "isLegacyMode": false
+  },
+  "microsoftStart": {}
+}

@@ -1,0 +1,36 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="2" />
+<fruit_challenge minFruits="18" gift="none" />
+</layer>
+<layer name="Objects">
+<helicopter x="283" y="167" startOnContact="0" cyclePath="0" speed="1.0" />
+<helicopter x="36" y="168" startOnContact="0" cyclePath="0" speed="1.0" />
+<helicopter x="285" y="73" startOnContact="0" cyclePath="0" speed="1.0" />
+<fireball x="36" y="191" id="f" />
+<fireball x="285" y="101" id="f1" />
+<fireball x="283" y="193" id="f2" />
+<rectangle_materialized x="85" y="382" material="wood_dynamic" width="50" height="50" angle="0" id="b" hardness="0.1" />
+<rectangle_materialized x="85" y="332" material="wood_dynamic" width="50" height="50" angle="0" id="b" hardness="0.1" />
+<rectangle_materialized x="85" y="282" material="wood_dynamic" width="50" height="50" angle="0" id="b" hardness="0.1" />
+<candy x="161" y="224" id="candy" type="type_0" />
+<polygon_materialized x="2" y="375" material="wood" polygon="22,22,35,30,54,33,109,33,120,33,132,13,160,14,185,12,201,33,208,33,262,33,272,33,293,25,316,-3,315,59,293,59,269,72,238,65,212,67,199,82,126,96,115,88,97,85,61,96,24,99,22,71,0,65," smoothFactor="3" hardness="0.1" />
+<omnom x="164" y="102" id="omnom" angle="0" scale="100" type="type_0" />
+<rectangle_materialized x="161" y="247" material="wood_dynamic" width="200" height="20" angle="0" id="b" hardness="0.1" />
+<fireball x="33" y="99" id="f1" />
+<helicopter x="33" y="71" startOnContact="0" cyclePath="0" speed="1.0" />
+<rectangle_materialized x="237" y="382" material="wood_dynamic" width="50" height="50" angle="0" id="b" hardness="0.1" />
+<rectangle_materialized x="237" y="332" material="wood_dynamic" width="50" height="50" angle="0" id="b" hardness="0.1" />
+<rectangle_materialized x="237" y="282" material="wood_dynamic" width="50" height="50" angle="0" id="b" hardness="0.1" />
+<star x="160" y="279" showPath="true" cyclePath="false" speed="1.0" />
+<star x="160" y="174" showPath="true" cyclePath="false" speed="1.0" />
+<star x="160" y="320" showPath="true" cyclePath="false" speed="1.0" />
+<helicopter x="164" y="67" startOnContact="0" cyclePath="0" speed="1.0" />
+<fireball x="159" y="364" id="f" />
+<pin x="163" y="570" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="false" explicit_angle="0" use_explicit_scale="false" explicit_scale="[object Object]" is_spring="false" spring_gain="0" />
+<rectangle_materialized x="163" y="572" material="wood_dynamic" width="20" height="20" angle="0" id="b" hardness="0.1" />
+<rectangle_materialized x="163" y="573" material="wood_dynamic" width="20" height="20" angle="0" id="b" hardness="0.1" />
+</layer>
+</map>

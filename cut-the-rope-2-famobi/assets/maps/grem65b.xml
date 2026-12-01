@@ -1,0 +1,24 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="16" />
+<fruit_challenge minFruits="67" gift="none" />
+</layer>
+<layer name="Objects">
+<omnom x="85" y="69" id="omnom" angle="0" />
+<polygon_materialized x="290" y="392" material="wood" polygon="15,-126,-97,-24,-207,17,-153,55,-42,48," smoothFactor="5" />
+<frog x="287" y="316" path="-174,-206," tongueOut="true" />
+<star x="183" y="330" showPath="true" cyclePath="false" speed="1.0" />
+<candy x="20" y="217" id="candy" />
+<star x="229" y="290" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="9" y="201" material="wood" polygon="40,-48,74,-72,112,-97,62,-95,28,-94,-23,-94," smoothFactor="5" />
+<frog x="262" y="372" path="-202,-233," tongueOut="true" />
+<frog x="213" y="406" path="-192,-230," tongueOut="true" />
+<star x="176" y="144" showPath="true" cyclePath="false" speed="1.0" />
+<magnet x="139" y="421" />
+<balloonGenerator x="280" y="224" rope_length="50" balloons="1" />
+<polygon_materialized x="201" y="37" material="wood" polygon="-59,-33,2,-32,56,-32," smoothFactor="5" />
+<water x="164" y="112" flowspeed="0" />
+</layer>
+</map>

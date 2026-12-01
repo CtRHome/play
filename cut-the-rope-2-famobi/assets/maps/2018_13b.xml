@@ -1,0 +1,24 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<balloon x="195" y="154" length="85" target_x="0" target_y="0" target_id="candy" angle="90" />
+<candy x="155" y="99" id="candy" type="type_0" />
+<omnom x="270" y="405" id="omnom" angle="0" scale="100" type="type_0" />
+<helicopter x="278" y="273" path="-239,0," startOnContact="true" cyclePath="0" speed="1.8" />
+<balloon x="197" y="358" length="185" target_x="0" target_y="0" target_id="c" angle="90" />
+<circle_materialized x="50" y="239" material="wood_dynamic" radius="18" id="c" hardness="0.1" />
+<polygon_materialized x="138" y="132" material="wood" polygon="28,0,72,0,87,5,95,4,90,-14,73,-20,34,-20,23,-20,-36,-20,-61,-7,-57,5,-47,5,-35,0," smoothFactor="3" hardness="0.1" />
+<star x="216" y="52" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="236" y="454" material="wood" polygon="25,8,54,-5,70,-13,69,-27,39,-24,28,-24,5,-26,-21,-58,-39,-65,-74,-65,-109,-65,-139,-76,-167,-97,-184,-120,-192,-134,-207,-141,-208,-128,-174,-78,-116,-39,-66,-19,-36,-10," smoothFactor="3" hardness="0.1" />
+<grab x="155" y="40" length="60" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<star x="52" y="129" showPath="true" cyclePath="false" speed="1.0" />
+<star x="277" y="219" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="52" y="52" length="190" target_x="0" target_y="0" target_id="c" balloons="0" />
+<polygon_materialized x="185" y="325" material="wood" polygon="-41,0,-62,0,-58,15,-45,22,-27,22,-1,22,12,21,23,21,38,16,47,5,41,0,22,0," smoothFactor="3" hardness="0.1" />
+</layer>
+</map>

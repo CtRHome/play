@@ -1,0 +1,28 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="trigger" timer="-1" />
+<fruit_challenge minFruits="52" gift="none" />
+</layer>
+<layer name="Objects">
+<fireball x="277" y="266" id="f" />
+<candy x="158" y="346" id="candy" />
+<rope_instance x="193" y="265" length="74" body1_id="f" x_shift_1="0" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<thrower x="159" y="369" id="thrower" angle="0" />
+<polygon_materialized x="32" y="454" material="wood" polygon="-6,-32,33,-29,61,-33,85,-66,120,-66,168,-67,172,-67,226,-85,260,-121,278,-153,291,-179,298,-179,295,-132,233,-43,112,13," smoothFactor="3" />
+<rectangle_materialized x="64" y="277" material="wood_dynamic" width="110" height="20" angle="0" id="b" />
+<omnom x="266" y="61" id="omnom" angle="0" />
+<pin x="21" y="277" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="-2" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" />
+<star x="154" y="236" showPath="true" cyclePath="false" speed="1.0" />
+<water x="450" y="370" flowspeed="0" />
+<helicopter x="153" y="187" path="0,-142," startOnContact="true" cyclePath="false" speed="2.0" />
+<rectangle_materialized x="262" y="97" material="wood_dynamic" width="100" height="20" angle="0" id="b" />
+<pin x="299" y="98" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="-2" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" />
+<trigger x="64" y="421" angle="0" />
+<rectangle_materialized x="65" y="242" material="wood_dynamic" width="50" height="50" angle="0" id="b" />
+<star x="271" y="128" showPath="true" cyclePath="false" speed="1.0" />
+<star x="151" y="76" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="277" y="197" length="70" target_x="0" target_y="0" target_id="f" balloons="0" />
+</layer>
+</map>

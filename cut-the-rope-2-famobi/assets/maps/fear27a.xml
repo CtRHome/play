@@ -1,0 +1,26 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="44" gift="none" />
+</layer>
+<layer name="Objects">
+<omnom x="207" y="363" id="omnom" angle="0" />
+<candy x="40" y="78" id="candy" />
+<booka x="224" y="118" id="booka" />
+<star x="190" y="246" path="-31,-2,-48,-25,-31,-52,8,-52,17,-33," showPath="false" cyclePath="true" speed="1.0" />
+<star x="135" y="196" path="-9,-50,-76,-50,-100,5,-54,41," showPath="false" cyclePath="true" speed="1.0" />
+<star x="87" y="330" path="18,-31,64,-31,75,-2,60,28,19,29," showPath="false" cyclePath="true" speed="1.0" />
+<polygon_materialized x="22" y="395" material="wood" polygon="244,0,246,-211,316,-201,298,70,233,68,240,34,190,26,185,63,159,62,158,28,106,27,105,60,76,62,70,26,17,34,26,66,-21,75,-33,-135,4,-127," smoothFactor="1" />
+<frog x="294" y="336" path="-273,-1," tongueOut="false" />
+<booka x="224" y="259" id="r" />
+<frog x="294" y="274" path="-274,5," tongueOut="false" />
+<grab x="225" y="34" length="80" target_x="0" target_y="0" target_id="booka" balloons="0" />
+<booka x="224" y="186" id="t" />
+<rope_instance x="222" y="150" length="30" body1_id="booka" x_shift_1="0" y_shift_1="0" body2_id="t" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="222" y="226" length="30" body1_id="r" x_shift_1="0" y_shift_1="0" body2_id="t" x_shift_2="0" y_shift_2="0" />
+<polygon_materialized x="10" y="105" material="wood" polygon="14,33,43,27,63,0," smoothFactor="1" />
+<helicopter x="40" y="20" path="84,37,86,140," startOnContact="false" cyclePath="false" speed="1.2" />
+</layer>
+</map>

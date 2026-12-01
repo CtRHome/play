@@ -1,0 +1,40 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="1" minScore="-1" maxRopes="-1" forbiddenElements="none" />
+<fruit_challenge minFruits="31" />
+</layer>
+<layer name="Objects">
+<omnom x="66" y="335" id="omnom" angle="0" />
+<circle_materialized x="76" y="172" material="wood_dynamic" radius="20" id="j" />
+<rope_instance x="31" y="242" length="80" body1_id="j" x_shift_1="0" y_shift_1="0" body2_id="y" x_shift_2="-30" y_shift_2="0" />
+<rope_instance x="107" y="240" length="80" body1_id="j" x_shift_1="0" y_shift_1="0" body2_id="h" x_shift_2="-30" y_shift_2="0" />
+<rectangle_materialized x="67" y="376" material="wood_dynamic" width="100" height="20" angle="0" id="b" />
+<rectangle_materialized x="23" y="345" material="wood_dynamic" width="80" height="20" angle="90" id="y" />
+<rectangle_materialized x="110" y="351" material="wood_dynamic" width="70" height="20" angle="90" id="h" />
+<pin x="22" y="369" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="113" y="367" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<circle_materialized x="230" y="84" material="wood_dynamic" radius="20" id="c" />
+<rope_instance x="213" y="160" length="80" body1_id="c" x_shift_1="0" y_shift_1="0" body2_id="r" x_shift_2="-30" y_shift_2="0" />
+<rope_instance x="289" y="158" length="80" body1_id="c" x_shift_1="0" y_shift_1="0" body2_id="f" x_shift_2="-30" y_shift_2="0" />
+<rectangle_materialized x="249" y="294" material="wood_dynamic" width="100" height="20" angle="0" id="b" />
+<rectangle_materialized x="205" y="263" material="wood_dynamic" width="80" height="20" angle="90" id="r" />
+<rectangle_materialized x="292" y="264" material="wood_dynamic" width="80" height="20" angle="90" id="f" />
+<pin x="204" y="287" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="295" y="285" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<candy x="241" y="236" id="candy" />
+<helicopter x="233" y="53" path="0,85," startOnContact="0" cyclePath="0" speed="1.0" />
+<gremlin x="246" y="269" angle="0" />
+<star x="200" y="419" showPath="true" cyclePath="false" speed="1.0" />
+<star x="86" y="419" showPath="true" cyclePath="false" speed="1.0" />
+<star x="133" y="294" showPath="true" cyclePath="false" speed="1.0" />
+<rectangle_materialized x="153" y="129" material="wood_dynamic" width="200" height="20" angle="-30" id="b" />
+<pin x="231" y="85" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="77" y="172" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="153" y="130" pin_to_world="true" fixed_rotation="false" enable_motor="false" motor_speed="1" max_force="1" />
+<polygon_materialized x="147" y="21" material="wood" polygon="-35,69,35,68," smoothFactor="3" />
+<polygon_materialized x="113" y="166" material="wood" polygon="79,0,40,61," smoothFactor="3" />
+<clover x="70" y="205" />
+</layer>
+</map>

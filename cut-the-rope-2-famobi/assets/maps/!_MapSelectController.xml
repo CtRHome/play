@@ -1,0 +1,271 @@
+[f13f767b8d7515274659265246c7f914]
+<map>
+<layer name="settings">
+<map width="6200" height="480" gridSize="40" />
+<gameDesign id="level_design" location="forest" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="-1" gift="none" />
+</layer>
+<layer name="Objects">
+<level x="149" y="117" id="1-1" children="1-2" wrapper="skin2" />
+<level x="102" y="170" id="1-2" children="1-3" wrapper="skin2" />
+<level x="78" y="237" id="1-3" children="1-4" wrapper="skin2" />
+<level x="85" y="310" id="1-4" children="1-5" wrapper="skin2_inverted" />
+<level x="131" y="367" id="1-5" children="1-6" wrapper="skin1_inverted" />
+<level x="204" y="387" id="1-6" children="1-8" wrapper="skin1" />
+<level x="292" y="241" id="1-9" children="cartoon_1" wrapper="skin2_inverted" />
+<level x="340" y="79" id="1-11" children="1-12" wrapper="skin1" />
+<level x="274" y="362" id="1-8" children="chest_2,gates_2" wrapper="skin2" />
+<level x="413" y="94" id="1-12" children="1-14" wrapper="skin1_inverted" />
+<level x="460" y="144" id="1-14" children="1-15" wrapper="skin2_inverted" />
+<level x="468" y="211" id="1-15" children="1-16" wrapper="skin2" />
+<level x="445" y="276" id="1-16" children="1-17" wrapper="skin2" />
+<gates x="231" y="318" id="gates_2" children="1-7" type="type_1" medals="4" timeout="5" cost="45" />
+<level x="199" y="265" id="1-7" children="chest_1" wrapper="skin2_inverted" />
+<chest x="181" y="209" id="chest_1" size="small" />
+<chest x="306" y="298" id="chest_2" children="1-9" size="small" />
+<level x="280" y="109" id="1-10" children="1-11,gates_4" wrapper="skin1" />
+<gates x="336" y="156" id="gates_4" children="1-13" type="type_1" medals="7" timeout="10" cost="125" />
+<level x="359" y="215" id="1-13" children="chest_2b" wrapper="skin2_inverted" />
+<level x="445" y="346" id="1-17" children="1-18,gates_6" wrapper="skin2_inverted" />
+<level x="501" y="391" id="1-18" children="1-20" wrapper="skin1_inverted" />
+<level x="575" y="392" id="1-20" children="chest_3" wrapper="skin1" />
+<chest x="633" y="352" id="chest_3" children="1-19" size="small" />
+<gates x="698" y="92" id="gates_5" children="2-1" type="type_2" medals="19" timeout="1440" cost="650" />
+<level x="543" y="256" id="1-22" children="1-23" wrapper="skin2_inverted" />
+<level x="553" y="192" id="1-23" children="chest_4" wrapper="skin2" />
+<level x="632" y="147" id="1-21" children="gates_5" wrapper="skin2" />
+<gates x="501" y="305" id="gates_6" children="1-22" type="type_1" medals="12" timeout="10" cost="200" />
+<level x="645" y="289" id="1-19" children="1-24" wrapper="skin2_inverted" />
+<level x="627" y="220" id="1-24" children="1-21" wrapper="skin2_inverted" />
+<chest x="548" y="131" id="chest_4" size="medium" />
+<level x="784" y="107" id="2-1" children="cartoon_2" wrapper="skin1_inverted" />
+<level x="802" y="232" id="2-2" children="2-5" wrapper="skin2" />
+<level x="758" y="288" id="2-5" children="2-4" wrapper="skin2" />
+<level x="744" y="353" id="2-4" children="2-3" wrapper="skin2_inverted" />
+<level x="781" y="407" id="2-3" children="2-6,gates_7" wrapper="skin1_inverted" />
+<level x="851" y="419" id="2-6" children="chest_5" wrapper="skin1" />
+<gates x="826" y="341" id="gates_7" children="2-22" type="type_2" medals="28" timeout="15" cost="450" />
+<level x="871" y="286" id="2-22" children="chest_6" wrapper="skin2" />
+<chest x="913" y="399" id="chest_5" children="2-7" size="small" />
+<chest x="893" y="224" id="chest_6" size="medium" />
+<level x="951" y="349" id="2-7" children="2-8" wrapper="skin2" />
+<level x="966" y="282" id="2-8" children="2-9" wrapper="skin2_inverted" />
+<level x="968" y="212" id="2-9" children="2-10" wrapper="skin2" />
+<level x="984" y="139" id="2-10" children="2-13" wrapper="skin2" />
+<level x="1039" y="98" id="2-13" children="2-11,gates_8" wrapper="skin1" />
+<gates x="1048" y="156" id="gates_8" children="2-21" type="type_2" medals="43" timeout="20" cost="850" />
+<level x="1060" y="215" id="2-21" children="2-23" wrapper="skin2_inverted" />
+<level x="1078" y="276" id="2-23" children="2-24" wrapper="skin2_inverted" />
+<level x="1111" y="334" id="2-24" children="chest_7" wrapper="skin1_inverted" />
+<chest x="1161" y="374" id="chest_7" size="big" />
+<level x="1111" y="94" id="2-11" children="2-17" wrapper="skin1_inverted" />
+<level x="1178" y="134" id="2-17" children="2-14" wrapper="skin2_inverted" />
+<level x="1207" y="204" id="2-14" children="2-15" wrapper="skin2_inverted" />
+<level x="1221" y="277" id="2-15" children="2-18" wrapper="skin2_inverted" />
+<level x="1246" y="340" id="2-18" children="2-16" wrapper="skin2_inverted" />
+<level x="1301" y="384" id="2-16" children="2-20" wrapper="skin1_inverted" />
+<level x="1374" y="371" id="2-20" children="chest_8" wrapper="skin1" />
+<chest x="1401" y="310" id="chest_8" children="2-19" size="small" />
+<level x="1386" y="248" id="2-19" children="2-12" wrapper="skin2_inverted" />
+<level x="1359" y="185" id="2-12" children="gates_10" wrapper="skin2_inverted" />
+<gates x="1367" y="113" id="gates_10" children="3-1" type="type_3" medals="68" timeout="1440" cost="1500" />
+<level x="1438" y="70" id="3-1" children="cartoon_3" wrapper="skin1" />
+<level x="1553" y="152" id="3-2" children="3-3" wrapper="skin2_inverted" />
+<level x="1538" y="226" id="3-3" children="chest_9" wrapper="skin2" />
+<chest x="1499" y="286" id="chest_9" children="3-4" size="small" />
+<level x="1489" y="361" id="3-4" children="3-6,gates_11" wrapper="skin2_inverted" />
+<gates x="1563" y="330" id="gates_11" children="3-21" type="type_3" medals="69" timeout="15" cost="450" />
+<level x="1612" y="272" id="3-21" children="3-23" wrapper="skin2" />
+<level x="1638" y="208" id="3-23" children="chest_9b" wrapper="skin2_inverted" />
+<level x="1542" y="413" id="3-6" children="3-7" wrapper="skin1_inverted" />
+<level x="1615" y="412" id="3-7" children="gates_12" wrapper="skin1" />
+<gates x="1680" y="364" id="gates_12" children="3-5" type="type_3" medals="88" timeout="1440" cost="1300" />
+<level x="1707" y="302" id="3-5" children="3-8" wrapper="skin2" />
+<level x="1721" y="232" id="3-8" children="3-9" wrapper="skin2" />
+<level x="1740" y="166" id="3-9" children="3-10,gates_13" wrapper="skin2" />
+<gates x="1797" y="210" id="gates_13" children="3-22" type="type_3" medals="94" timeout="25" cost="1400" />
+<level x="1818" y="272" id="3-22" children="3-24" wrapper="skin2_inverted" />
+<level x="1813" y="345" id="3-24" children="chest_10" wrapper="skin2" />
+<chest x="1770" y="399" id="chest_10" size="big" />
+<level x="1789" y="106" id="3-10" children="3-11" wrapper="skin1" />
+<chest x="2144" y="229" id="chest_11" size="small" />
+<level x="1859" y="79" id="3-11" children="3-12" wrapper="skin1" />
+<gates x="2020" y="201" id="gates_14" children="3-18" type="type_3" medals="109" timeout="1440" cost="1600" />
+<level x="1931" y="92" id="3-12" children="3-13" wrapper="skin1_inverted" />
+<level x="2053" y="134" id="3-14" children="3-16" wrapper="skin1_inverted" />
+<level x="1987" y="144" id="3-13" children="gates_14,3-15,3-14" wrapper="skin2_inverted" />
+<level x="1941" y="192" id="3-15" children="3-17" wrapper="skin2" />
+<level x="2058" y="256" id="3-18" children="3-19" wrapper="skin2_inverted" />
+<level x="2100" y="314" id="3-19" children="chest_12" wrapper="skin1_inverted" />
+<chest x="2155" y="354" id="chest_12" children="3-20" size="small" />
+<level x="2219" y="375" id="3-20" children="gates_15" wrapper="skin1_inverted" />
+<gates x="2300" y="383" id="gates_15" children="4-1" type="type_4" medals="124" timeout="120" cost="3300" />
+<level x="2380" y="363" id="4-1" children="cartoon_4" wrapper="skin1" />
+<level x="2467" y="261" id="4-3" children="4-4" wrapper="skin2" />
+<level x="2495" y="193" id="4-4" children="4-2" wrapper="skin2" />
+<level x="2540" y="134" id="4-2" children="4-7" wrapper="skin1" />
+<level x="2606" y="105" id="4-7" children="chest_13" wrapper="skin1" />
+<chest x="2679" y="107" id="chest_13" children="4-5" size="small" />
+<level x="2728" y="154" id="4-5" children="gates_16,4-10" wrapper="skin2_inverted" />
+<gates x="2718" y="221" id="gates_16" children="4-9" type="type_4" medals="142" timeout="1440" cost="2200" />
+<level x="2684" y="287" id="4-9" children="4-6" wrapper="skin2" />
+<level x="2683" y="355" id="4-6" children="4-8" wrapper="skin2_inverted" />
+<level x="2742" y="401" id="4-8" children="chest_14" wrapper="skin1_inverted" />
+<chest x="2815" y="395" id="chest_14" children="4-12" size="medium" />
+<level x="2663" y="172" id="4-10" children="4-11" wrapper="skin1" />
+<level x="2607" y="205" id="4-11" children="4-19" wrapper="skin1" />
+<level x="2569" y="263" id="4-19" children="4-20" wrapper="skin2" />
+<level x="2560" y="332" id="4-20" children="chest_13b" wrapper="skin2_inverted" />
+<level x="2863" y="340" id="4-12" children="4-15" wrapper="skin2" />
+<level x="2860" y="264" id="4-15" children="gates_17" wrapper="skin2_inverted" />
+<gates x="2832" y="202" id="gates_17" children="4-14" type="type_4" medals="151" timeout="1440" cost="2400" />
+<level x="2834" y="141" id="4-14" children="4-13" wrapper="skin2" />
+<level x="2889" y="97" id="4-13" children="4-16" wrapper="skin1" />
+<level x="2961" y="93" id="4-16" children="4-17" wrapper="skin1_inverted" />
+<level x="3028" y="132" id="4-17" children="4-18,gates_19" wrapper="skin1_inverted" />
+<level x="3032" y="208" id="4-18" children="chest_15" wrapper="skin2" />
+<chest x="3005" y="274" id="chest_15" children="4-22" size="small" />
+<level x="2996" y="341" id="4-22" children="4-21" wrapper="skin2_inverted" />
+<level x="3026" y="405" id="4-21" children="gates_18" wrapper="skin1_inverted" />
+<gates x="3106" y="425" id="gates_18" children="5-1" type="type_5" medals="196" timeout="1440" cost="5500" />
+<gates x="2967" y="169" id="gates_19" children="4-23" type="type_4" medals="162" timeout="25" cost="2500" />
+<level x="2931" y="237" id="4-23" children="4-24" wrapper="skin2" />
+<level x="2922" y="307" id="4-24" children="chest_16" wrapper="skin2_inverted" />
+<chest x="2926" y="375" id="chest_16" size="big" />
+<level x="3184" y="406" id="5-1" children="cartoon_5" wrapper="skin1" />
+<level x="3224" y="292" id="5-2" children="5-4" wrapper="skin2_inverted" />
+<level x="3174" y="241" id="5-4" children="5-5" wrapper="skin1_inverted" />
+<level x="3122" y="185" id="5-5" children="5-3,gates_24" wrapper="skin2_inverted" />
+<level x="3123" y="115" id="5-3" children="5-6" wrapper="skin2" />
+<gates x="3196" y="176" id="gates_24" children="5-21" type="type_5" medals="160" timeout="15" cost="1100" />
+<level x="3276" y="203" id="5-21" children="chest_16b" wrapper="skin2_inverted" />
+<level x="3341" y="113" id="5-7" children="5-8" wrapper="skin2_inverted" />
+<level x="3368" y="183" id="5-8" children="5-9,gates_20" wrapper="skin2" />
+<level x="3377" y="261" id="5-9" children="5-10" wrapper="skin2" />
+<gates x="3440" y="197" id="gates_20" children="5-22" type="type_5" medals="204" timeout="20" cost="2300" />
+<level x="3476" y="253" id="5-22" children="chest_16c" wrapper="skin2_inverted" />
+<level x="3394" y="329" id="5-10" children="gates_26" wrapper="skin2_inverted" />
+<level x="3530" y="374" id="5-11" children="5-14" wrapper="skin1" />
+<level x="3574" y="312" id="5-14" children="5-12,gates_27" wrapper="skin2" />
+<level x="3585" y="237" id="5-12" children="5-15" wrapper="skin2" />
+<level x="3606" y="163" id="5-15" children="5-16" wrapper="skin2" />
+<gates x="3648" y="311" id="gates_27" children="5-23" type="type_5" medals="216" timeout="20" cost="2400" />
+<level x="3703" y="257" id="5-23" children="chest_16d" wrapper="skin2" />
+<level x="3654" y="110" id="5-16" children="5-13" wrapper="skin1" />
+<level x="3723" y="97" id="5-13" children="5-20" wrapper="skin1_inverted" />
+<level x="3788" y="131" id="5-20" children="5-17,gates_28" wrapper="skin2_inverted" />
+<level x="3818" y="202" id="5-17" children="chest_18" wrapper="skin2_inverted" />
+<chest x="3832" y="268" id="chest_18" children="5-18" size="small" />
+<level x="3860" y="337" id="5-18" children="5-19" wrapper="skin2_inverted" />
+<level x="3920" y="377" id="5-19" children="gates_29" wrapper="skin1_inverted" />
+<gates x="3872" y="130" id="gates_28" children="5-24" type="type_5" medals="226" timeout="25" cost="2500" />
+<level x="3948" y="165" id="5-24" children="chest_19" wrapper="skin2_inverted" />
+<chest x="3991" y="228" id="chest_19" size="medium" />
+<chest x="378" y="275" id="chest_2b" size="medium" />
+<chest x="1640" y="135" id="chest_9b" size="small" />
+<level x="2114" y="172" id="3-16" children="chest_11" wrapper="skin2_inverted" />
+<level x="1945" y="263" id="3-17" children="chest_11b" wrapper="skin2_inverted" />
+<chest x="1984" y="319" id="chest_11b" size="small" />
+<chest x="2567" y="398" id="chest_13b" size="medium" />
+<chest x="3321" y="252" id="chest_16b" size="small" />
+<chest x="3492" y="317" id="chest_16c" size="medium" />
+<chest x="3709" y="187" id="chest_16d" size="medium" />
+<level x="3179" y="70" id="5-6" children="gates_25" wrapper="skin1" />
+<soloAds x="1455" y="174" />
+<soloAds x="706" y="193" />
+<soloAds x="2427" y="135" />
+<soloApps x="375" y="349" />
+<soloApps x="2775" y="270" />
+<soloApps x="1871" y="136" />
+<soloApps x="1307" y="187" />
+<gates x="3266" y="68" id="gates_25" children="5-7" type="type_5" medals="198" timeout="1440" cost="3100" />
+<gates x="3440" y="378" id="gates_26" children="5-11" type="type_5" medals="208" timeout="120" cost="3300" />
+<cartoon x="2439" y="316" id="cartoon_4" bcov_id="3159591497001" zepto_id="EP#4_CTR2_iOS" type="type_4" children="4-3" />
+<cartoon x="260" y="172" id="cartoon_1" bcov_id="3035697670001" zepto_id="EP#1_CTR2_iOS" type="type_1" children="1-10" />
+<cartoon x="1509" y="83" id="cartoon_3" bcov_id="3035697657001" zepto_id="EP#3_CTR2_iOS" type="type_3" children="3-2" />
+<cartoon x="3237" y="354" id="cartoon_5" bcov_id="3178910981001" zepto_id="EP#5_CTR2_iOS" type="type_5" children="5-2" />
+<cartoon x="820" y="162" id="cartoon_2" bcov_id="3035697665001" zepto_id="EP#2_CTR2_iOS" type="type_2" children="2-2" />
+<chest x="4297" y="65" id="chest_20" children="6-7" size="small" />
+<gates x="4004" y="391" id="gates_29" children="6-1" type="type_6" medals="271" timeout="1440" cost="7500" />
+<gates x="4200" y="211" id="gates_30" children="6-21" type="type_6" medals="218" timeout="-1" cost="1430" />
+<level x="4092" y="385" id="6-1" children="cartoon_6" wrapper="skin1" />
+<level x="4153" y="277" id="6-2" children="6-3" wrapper="skin2" />
+<level x="4127" y="207" id="6-3" children="6-4,gates_30" wrapper="skin2_inverted" />
+<level x="4128" y="136" id="6-4" children="6-5" wrapper="skin2_inverted" />
+<level x="4171" y="85" id="6-5" children="6-6" wrapper="skin2" />
+<level x="4233" y="66" id="6-6" children="chest_20" wrapper="skin1" />
+<level x="4361" y="81" id="6-7" children="6-8" wrapper="skin1_inverted" />
+<level x="4407" y="130" id="6-8" children="6-9" wrapper="skin2_inverted" />
+<level x="4405" y="201" id="6-9" children="6-10" wrapper="skin2" />
+<gates x="4454" y="253" id="gates_31" children="6-22" type="type_6" medals="281" timeout="-1" cost="2900" />
+<level x="4368" y="259" id="6-10" children="6-11,gates_31" wrapper="skin2" />
+<level x="4366" y="332" id="6-11" children="6-12" wrapper="skin2_inverted" />
+<level x="4415" y="382" id="6-12" children="6-13" wrapper="skin1_inverted" />
+<level x="4482" y="394" id="6-13" children="gates_32" wrapper="skin1_inverted" />
+<gates x="4569" y="390" id="gates_32" children="6-14" type="type_6" medals="288" timeout="1440" cost="4230" />
+<level x="4641" y="351" id="6-14" children="chest_21" wrapper="skin1" />
+<chest x="4676" y="292" id="chest_21" children="6-15" size="medium" />
+<level x="4667" y="229" id="6-15" children="6-16" wrapper="skin2_inverted" />
+<level x="4646" y="161" id="6-16" children="6-17" wrapper="skin2_inverted" />
+<level x="4674" y="95" id="6-17" children="6-18,gates_33" wrapper="skin2" />
+<gates x="4747" y="138" id="gates_33" children="6-24" type="type_6" medals="298" timeout="-1" cost="3100" />
+<level x="4737" y="67" id="6-18" children="6-19" wrapper="skin2" />
+<level x="4810" y="70" id="6-19" children="6-20" wrapper="skin1" />
+<level x="4874" y="101" id="6-20" children="gates_34" wrapper="skin1" />
+<chest x="4840" y="260" id="chest_24" size="small" />
+<level x="4277" y="191" id="6-21" children="chest_22" wrapper="skin2" />
+<chest x="4327" y="139" id="chest_22" size="medium" />
+<level x="4524" y="222" id="6-22" children="6-23" wrapper="skin2_inverted" />
+<chest x="4543" y="78" id="chest_23" size="medium" />
+<level x="4805" y="196" id="6-24" children="chest_24" wrapper="skin2_inverted" />
+<level x="4566" y="158" id="6-23" children="chest_23" wrapper="skin2" />
+<cartoon x="4150" y="341" id="cartoon_6" bcov_id="3562700365001" zepto_id="EP#6_CTR2_iOS" type="type_6" children="6-2" />
+<soloAds x="4744" y="247" />
+<missions x="147" y="291" />
+<missions x="1142" y="239" />
+<missions x="2049" y="365" />
+<missions x="2775" y="112" />
+<missions x="3530" y="187" />
+<missions x="4303" y="260" />
+<soloAds x="3105" y="289" />
+<soloApps x="3765" y="221" />
+<soloApps x="4460" y="321" />
+<gates x="4918" y="160" id="gates_34" children="7-1" type="type_7" medals="340" timeout="1440" cost="9000" />
+<level x="4940" y="223" id="7-1" children="cartoon_7" wrapper="skin2_inverted" />
+<level x="5010" y="370" id="7-2" children="7-3" wrapper="skin1_inverted" />
+<level x="5088" y="405" id="7-3" children="7-4" wrapper="skin1_inverted" />
+<level x="5171" y="401" id="7-4" children="7-5" wrapper="skin1" />
+<gates x="5169" y="308" id="gates_35" children="7-6" type="type_7" medals="290" timeout="-1" cost="2500" />
+<level x="5110" y="264" id="7-6" children="7-8" wrapper="skin1_inverted" />
+<level x="5078" y="185" id="7-8" children="chest_25" wrapper="skin2_inverted" />
+<level x="5237" y="351" id="7-5" children="7-7,gates_35" wrapper="skin2" />
+<level x="5247" y="268" id="7-7" children="7-9" wrapper="skin2_inverted" />
+<level x="5216" y="191" id="7-9" children="7-10" wrapper="skin2_inverted" />
+<level x="5236" y="117" id="7-10" children="7-11" wrapper="skin2" />
+<level x="5303" y="69" id="7-11" children="chest_26" wrapper="skin1" />
+<level x="5443" y="69" id="7-12" children="7-13" wrapper="skin1_inverted" />
+<gates x="5478" y="268" id="gates_36" children="7-15" type="type_7" medals="360" timeout="-1" cost="5800" />
+<level x="5490" y="127" id="7-13" children="7-14" wrapper="skin2" />
+<level x="5489" y="203" id="7-14" children="gates_36" wrapper="skin2" />
+<level x="5485" y="334" id="7-15" children="7-16" wrapper="skin2_inverted" />
+<level x="5531" y="397" id="7-16" children="7-17" wrapper="skin1_inverted" />
+<level x="5605" y="408" id="7-17" children="7-18" wrapper="skin1" />
+<level x="5682" y="389" id="7-18" children="7-19" wrapper="skin1" />
+<level x="5741" y="348" id="7-19" children="7-20" wrapper="skin1" />
+<level x="5788" y="297" id="7-20" children="gates_37" wrapper="skin2" />
+<chest x="5083" y="87" id="chest_25" size="medium" />
+<cartoon x="4961" y="293" id="cartoon_7" bcov_id="3919116189001" zepto_id="EP#7_CTR2_iOS" type="type_7" children="7-2" />
+<chest x="5371" y="54" id="chest_26" children="7-12" size="small" />
+<gates x="5835" y="226" id="gates_37" children="7-23,7-21" type="type_7" medals="370" timeout="-1" cost="6500" />
+<level x="5779" y="193" id="7-21" children="7-22" wrapper="skin1_inverted" />
+<level x="5705" y="193" id="7-22" children="chest_27" wrapper="skin1" />
+<chest x="5643" y="227" id="chest_27" size="medium" />
+<level x="5882" y="156" id="7-23" children="7-24" wrapper="skin2" />
+<level x="5933" y="111" id="7-24" children="chest_28" wrapper="skin1" />
+<chest x="5998" y="74" id="chest_28" size="big" />
+<soloApps x="5959" y="294" />
+<missions x="5152" y="183" />
+<soloAds x="5605" y="119" />
+</layer>
+</map>

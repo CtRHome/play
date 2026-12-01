@@ -1,0 +1,33 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="booka" timer="-1" />
+<fruit_challenge minFruits="48" gift="none" />
+</layer>
+<layer name="Objects">
+<candy x="162" y="114" id="candy" />
+<circle_materialized x="200" y="309" material="wood_dynamic" radius="25" id="c1" />
+<circle_materialized x="268" y="310" material="wood_dynamic" radius="25" id="c" />
+<rectangle_materialized x="236" y="364" material="wood_dynamic" width="190" height="20" angle="90" id="b" />
+<pin x="201" y="310" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="-1" max_force="1" />
+<pin x="268" y="311" pin_to_world="true" fixed_rotation="true" enable_motor="true" motor_speed="1" max_force="1" />
+<omnom x="101" y="301" id="omnom" angle="0" />
+<trigger x="84" y="37" angle="180" />
+<rectangle_materialized x="238" y="272" material="wood_dynamic" width="110" height="20" angle="0" id="b" />
+<polygon_materialized x="174" y="333" material="wood" polygon="-2,126,125,127,122,-301,-132,-301,-161,-279,-173,-334,164,-333,146,20,167,143,-33,171,-15,22,-81,23,-78,63,-45,62,-44,88,-82,88,-130,0," smoothFactor="1" />
+<rectangle_materialized x="238" y="173" material="wood_dynamic" width="110" height="20" angle="0" id="b" />
+<rectangle_materialized x="285" y="224" material="wood_dynamic" width="110" height="20" angle="90" id="b" />
+<pin x="286" y="178" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="285" y="271" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<pin x="239" y="274" pin_to_world="false" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" />
+<magnet x="26" y="211" />
+<grab x="164" y="33" length="80" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<star x="235" y="144" showPath="true" cyclePath="0" speed="1.0" />
+<star x="80" y="77" showPath="true" cyclePath="0" speed="1.0" />
+<booka x="159" y="228" id="booka" />
+<polygon_materialized x="46" y="188" material="wood" polygon="7,33,-15,55,-44,42,-45,5,-26,-7," smoothFactor="1" />
+<star x="203" y="226" showPath="true" cyclePath="false" speed="1.0" />
+<rope_instance x="162" y="172" length="60" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="booka" x_shift_2="0" y_shift_2="0" />
+</layer>
+</map>

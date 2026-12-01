@@ -1,0 +1,27 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="-1" minScore="-1" maxRopes="-1" forbiddenElements="helicopter" timer="-1" />
+<fruit_challenge minFruits="40" gift="none" />
+</layer>
+<layer name="Objects">
+<water x="154" y="229" flowspeed="0" />
+<fireball x="273" y="107" id="f" />
+<grab x="275" y="49" length="60" target_x="0" target_y="0" target_id="f" balloons="0" />
+<omnom x="63" y="98" id="omnom" angle="0" />
+<candy x="196" y="386" id="candy" />
+<polygon_materialized x="8" y="285" material="wood" polygon="14,23,37,26,37,-13,37,-32,26,-37,25,-53,24,-89,6,-70,-3,-32," smoothFactor="3" />
+<rectangle_materialized x="64" y="223" material="wood_dynamic" width="56" height="56" angle="-2" id="b" />
+<star x="64" y="224" showPath="true" cyclePath="false" speed="1.0" />
+<frog x="282" y="221" path="-188,55," tongueOut="0" />
+<polygon_materialized x="157" y="353" material="wood" polygon="-5,-25,3,-52,28,-60,69,-72,85,-94,86,-158,92,-186,124,-203,153,-205,152,-129,152,-82,152,-14,136,30,75,26,16,9," smoothFactor="3" />
+<gremlin x="123" y="357" angle="99" />
+<polygon_materialized x="78" y="303" material="wood" polygon="3,14,20,11,20,-4,19,-20,19,-48,0,-49,0,-21," smoothFactor="3" />
+<grab x="294" y="420" length="100" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<star x="64" y="285" showPath="true" cyclePath="false" speed="1.0" />
+<frog x="182" y="331" path="-96,-13," tongueOut="true" />
+<helicopter x="63" y="61" startOnContact="0" cyclePath="0" speed="1.0" />
+<star x="63" y="161" showPath="true" cyclePath="false" speed="1.0" />
+</layer>
+</map>

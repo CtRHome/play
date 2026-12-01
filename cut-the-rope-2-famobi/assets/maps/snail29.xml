@@ -1,0 +1,28 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="helicopter" timer="-1" />
+<fruit_challenge minFruits="60" />
+</layer>
+<layer name="Objects">
+<rope_instance x="299" y="93" length="50" body1_id="c" x_shift_1="0" y_shift_1="0" body2_id="b1" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="303" y="130" length="50" body1_id="b1" x_shift_1="0" y_shift_1="0" body2_id="candy" x_shift_2="0" y_shift_2="0" />
+<candy x="200" y="160" id="candy" />
+<circle_materialized x="60" y="166" material="wood_dynamic" radius="22" id="b1" />
+<star x="160" y="308" showPath="true" cyclePath="false" speed="1.0" />
+<omnom x="133" y="369" id="omnom" angle="0" />
+<star x="81" y="311" showPath="true" cyclePath="false" speed="1.0" />
+<star x="236" y="307" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="128" y="166" material="wood" polygon="-38,-4,-56,-56,-37,-86,-16,-99,28,-94,48,-74,52,-27,36,-5," smoothFactor="3" id="j" />
+<rope_instance x="298" y="67" length="50" body1_id="c" x_shift_1="0" y_shift_1="0" body2_id="ch" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="301" y="44" length="50" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="ch" x_shift_2="0" y_shift_2="0" />
+<snail x="127" y="209" attachTo="j" speed="2.0" percent="0" activeOnStart="0" />
+<booka x="73" y="56" id="c" />
+<polygon_materialized x="2" y="398" material="wood" polygon="24,-1,163,5,177,6,179,28,178,40,191,52,292,51,310,51,309,80,226,81,49,82,2,73,-5,24," smoothFactor="3" />
+<thrower x="262" y="425" id="thrower" angle="0" />
+<helicopter x="264" y="108" startOnContact="0" cyclePath="0" speed="1.0" />
+<booka x="264" y="133" id="booka" />
+<booka x="182" y="62" id="ch" />
+</layer>
+</map>

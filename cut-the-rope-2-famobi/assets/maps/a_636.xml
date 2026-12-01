@@ -1,0 +1,28 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="candyshop" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="3" minScore="-1" maxRopes="1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="53" gift="none" />
+</layer>
+<layer name="Objects">
+<rectangle_materialized x="225" y="290" material="wood_dynamic" width="155" height="17" angle="17" id="b1" hardness="0.1" />
+<polygon_materialized x="141" y="415" material="wood" polygon="19,13,33,22,59,32,100,32,115,8,104,-30,70,-38,35,-38,8,-37,-7,-37,-12,-11," smoothFactor="3" id="yy" hardness="0.1" />
+<grab x="302" y="168" length="125" target_x="78" target_y="0" target_id="b1" balloons="0" />
+<snail x="262" y="368" attachTo="yy" speed="-2.4" percent="50" activeOnStart="0" />
+<grab x="150" y="179" length="90" target_x="-78" target_y="0" target_id="b1" balloons="0" />
+<polygon_materialized x="76" y="143" material="wood" polygon="-12,38,0,64,51,62,84,53,94,37,87,19,70,9,29,1," smoothFactor="3" id="qq" hardness="0.1" />
+<snail x="52" y="121" attachTo="qq" speed="-2.5" percent="88" activeOnStart="0" />
+<grab x="213" y="46" length="128" target_x="0" target_y="0" target_id="candy" balloons="0" />
+<candy x="212" y="172" id="candy" type="type_0" />
+<omnom x="41" y="401" id="omnom" angle="0" scale="100" type="type_0" />
+<polygon_materialized x="28" y="470" material="wood" polygon="28,-12,43,-24,36,-41,16,-41,-12,-41,-17,-19," smoothFactor="3" hardness="0.1" />
+<star x="72" y="327" showPath="true" cyclePath="false" speed="1.0" />
+<pump x="97" y="177" angle="90" power="0.15" />
+<star x="210" y="81" showPath="true" cyclePath="false" speed="1.0" />
+<star x="98" y="113" showPath="true" cyclePath="false" speed="1.0" />
+<pump x="35" y="59" angle="90" power="0.15" />
+<polygon_materialized x="14" y="82" material="wood" polygon="36,3,55,-5,60,-36,37,-49,-2,-47,-13,-22," smoothFactor="3" hardness="0.1" />
+<clover x="284" y="421" />
+</layer>
+</map>

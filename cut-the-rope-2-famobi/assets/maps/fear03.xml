@@ -1,0 +1,23 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="ventilation" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="none" />
+<fruit_challenge minFruits="18" />
+</layer>
+<layer name="Objects">
+<candy x="45" y="362" id="candy" />
+<omnom x="183" y="353" id="omnom" angle="0" />
+<polygon_materialized x="-5" y="246" material="wood" polygon="72,19,-9,237," smoothFactor="1" />
+<thrower x="39" y="233" id="thrower" angle="10" />
+<water x="157" y="357" flowspeed="0" />
+<polygon_materialized x="248" y="266" material="wood" polygon="82,-22,85,199," smoothFactor="1" />
+<thrower x="279" y="235" id="thrower" angle="-10" />
+<booka x="273" y="211" id="booka" />
+<booka x="43" y="206" id="booka" />
+<star x="132" y="323" path="-76,0," showPath="false" cyclePath="false" speed="1.0" />
+<star x="83" y="284" path="85,1," showPath="false" cyclePath="false" speed="1.0" />
+<star x="55" y="404" path="70,-1," showPath="false" cyclePath="false" speed="1.0" />
+<clover x="179" y="454" />
+</layer>
+</map>

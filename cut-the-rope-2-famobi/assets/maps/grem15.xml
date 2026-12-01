@@ -1,0 +1,21 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="3" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="5" />
+<fruit_challenge minFruits="23" />
+</layer>
+<layer name="Objects">
+<candy x="105" y="372" id="candy" />
+<omnom x="155" y="361" id="omnom" angle="0" />
+<star x="266" y="365" showPath="true" cyclePath="false" speed="1.0" />
+<star x="113" y="292" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="304" y="417" material="wood" polygon="-215,2,-281,-3,-289,-77,-265,-90,-222,-78,-210,-28,-178,-28,-143,-28,-82,-28,-11,-28,2,-84,12,-84,16,-55," smoothFactor="5" />
+<star x="191" y="248" showPath="true" cyclePath="false" speed="1.0" />
+<magnet x="115" y="78" />
+<pump x="48" y="362" angle="90" />
+<polygon_materialized x="38" y="230" material="wood" polygon="60,0,183,-2,169,-37,122,-23,59,-75,-2,-35," smoothFactor="3" />
+<polygon_materialized x="79" y="43" material="wood" polygon="81,11,73,65,8,65," smoothFactor="3" />
+<clover x="50" y="259" />
+</layer>
+</map>

@@ -1,0 +1,25 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="junkyard" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="2" minScore="-1" maxRopes="-1" forbiddenElements="gremlin" timer="-1" />
+<fruit_challenge minFruits="30" gift="none" />
+</layer>
+<layer name="Layer 1">
+<polygon_materialized x="-10" y="313" material="wood" polygon="18,-24,48,-19,103,6,166,34,153,57,129,46,104,35,48,6,40,31,103,59,147,79,157,87,148,111,102,95,37,66,8,44," smoothFactor="2" />
+<rectangle_materialized x="91" y="358" material="wood_dynamic" width="120" height="20" angle="23" id="b" />
+<balloon x="39" y="227" length="90" target_x="-55" target_y="0" target_id="b" />
+<star x="37" y="271" showPath="true" cyclePath="false" speed="1.0" />
+<candy x="155" y="210" id="candy" />
+<omnom x="281" y="396" id="omnom" angle="0" />
+<star x="257" y="255" showPath="true" cyclePath="false" speed="1.0" />
+<star x="216" y="369" showPath="true" cyclePath="false" speed="1.0" />
+<polygon_materialized x="249" y="426" material="wood" polygon="32,-1,63,-3,49,45,16,46," smoothFactor="3" />
+<rope_instance x="152" y="131" length="60" body1_id="candy" x_shift_1="0" y_shift_1="0" body2_id="c" x_shift_2="0" y_shift_2="0" />
+<circle_materialized x="152" y="85" material="wood_dynamic" radius="20" id="c" />
+<gremlin x="111" y="156" angle="270" />
+<polygon_materialized x="78" y="176" material="wood" polygon="87,3,234,6,232,21,67,16,-54,13,-69,-72,-12,-71," smoothFactor="5" />
+<pump x="34" y="133" angle="90" />
+<grab x="152" y="32" length="50" target_x="0" target_y="0" target_id="c" balloons="0" />
+</layer>
+</map>

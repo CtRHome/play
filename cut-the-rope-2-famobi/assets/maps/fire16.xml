@@ -1,0 +1,29 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="bakery" characterPreview="none" characterPreviewDelay="0" tutorial="none" />
+<challenge desiredStars="1" minScore="-1" maxRopes="-1" forbiddenElements="thrower" timer="-1" />
+<fruit_challenge minFruits="49" gift="none" />
+</layer>
+<layer name="Objects">
+<candy x="281" y="329" id="candy" type="type_0" />
+<rectangle_materialized x="145" y="257" material="wood_dynamic" width="130" height="20" angle="0" id="b" hardness="0.1" />
+<rope_instance x="3" y="233" length="70" body1_id="b" x_shift_1="-45" y_shift_1="0" body2_id="f" x_shift_2="0" y_shift_2="0" />
+<rope_instance x="318" y="228" length="70" body1_id="b" x_shift_1="45" y_shift_1="0" body2_id="f" x_shift_2="0" y_shift_2="0" />
+<grab x="65" y="71" length="95" target_x="0" target_y="0" target_id="f" balloons="0" />
+<grab x="230" y="65" length="95" target_x="0" target_y="0" target_id="f" balloons="0" />
+<omnom x="145" y="217" id="omnom" angle="0" scale="100" type="type_0" />
+<fireball x="145" y="120" id="f" />
+<polygon_materialized x="265" y="460" material="wood" polygon="-59,-1,-67,-22,-60,-28,-45,-23,-5,-41,42,-64,43,-1," smoothFactor="3" hardness="0.1" />
+<star x="228" y="255" showPath="true" cyclePath="false" speed="1.0" />
+<star x="41" y="206" showPath="true" cyclePath="false" speed="1.0" />
+<rectangle_materialized x="261" y="384" material="wood_dynamic" width="105" height="20" angle="0" id="j" hardness="0.1" />
+<pin x="218" y="384" pin_to_world="true" fixed_rotation="true" enable_motor="false" motor_speed="1" max_force="1" use_explicit_angle="0" explicit_angle="0" use_explicit_scale="0" explicit_scale="0.77" is_spring="0" spring_gain="0" />
+<thrower x="281" y="353" id="thrower" angle="0" />
+<star x="228" y="345" showPath="true" cyclePath="false" speed="1.0" />
+<grab x="145" y="34" length="80" target_x="0" target_y="0" target_id="f" balloons="0" />
+<thrower x="45" y="338" id="thrower" angle="0" />
+<polygon_materialized x="9" y="432" material="wood" polygon="55,-33,89,-55,90,-77,77,-75,45,-75,-9,-74," smoothFactor="3" hardness="0.1" />
+<clover x="103" y="52" />
+</layer>
+</map>

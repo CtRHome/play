@@ -1,0 +1,43 @@
+<map>
+<layer name="settings">
+<map width="320" height="480" gridSize="32" />
+<gameDesign id="level_design" location="forest" characterPreview="none" characterPreviewDelay="0.0" tutorial="none" />
+<challenge desiredStars="0" minScore="-1" maxRopes="-1" forbiddenElements="none" timer="-1" />
+<fruit_challenge minFruits="30" />
+</layer>
+<layer name="Objects">
+<candy x="153" y="89" id="candy" />
+<omnom x="269" y="400" id="omnom" angle="0" />
+<rectangle_materialized x="157" y="112" material="wood_dynamic" width="195" height="15" angle="0" id="bb" />
+<star x="182" y="125" showPath="true" cyclePath="false" speed="1.0" />
+<star x="106" y="167" showPath="true" cyclePath="false" speed="1.0" />
+<star x="204" y="204" showPath="true" cyclePath="false" speed="1.0" />
+<rectangle_materialized x="25" y="294" material="wood" width="20" height="20" angle="0" id="v1" />
+<rectangle_materialized x="289" y="244" material="wood" width="20" height="20" angle="0" id="v5" />
+<balloon x="69" y="235" length="60" target_x="0" target_y="0" target_id="v1" />
+<balloon x="244" y="182" length="60" target_x="0" target_y="0" target_id="v5" />
+<rectangle_materialized x="25" y="246" material="wood" width="20" height="20" angle="0" id="v2" />
+<balloon x="69" y="187" length="60" target_x="0" target_y="0" target_id="v2" />
+<rectangle_materialized x="25" y="196" material="wood" width="20" height="20" angle="0" id="v3" />
+<balloon x="69" y="143" length="60" target_x="0" target_y="0" target_id="v3" />
+<balloon x="244" y="230" length="60" target_x="0" target_y="0" target_id="v4" />
+<rectangle_materialized x="288" y="289" material="wood" width="20" height="20" angle="0" id="v4" />
+<rectangle_materialized x="291" y="193" material="wood" width="20" height="20" angle="0" id="v6" />
+<balloon x="244" y="137" length="60" target_x="0" target_y="0" target_id="v6" />
+<balloon x="70" y="285" length="60" target_x="0" target_y="0" target_id="v8" />
+<rectangle_materialized x="26" y="344" material="wood" width="10" height="10" angle="0" id="v8" />
+<rectangle_materialized x="287" y="335" material="wood" width="10" height="10" angle="0" id="v7" />
+<balloon x="243" y="276" length="60" target_x="0" target_y="0" target_id="v7" />
+<polygon_materialized x="287" y="353" material="wood" polygon="-23,-23,-31,-49,-27,-139,-26,-208,-28,-271,-2,-244,17,-184,25,-126,19,-38," smoothFactor="2" />
+<polygon_materialized x="30" y="366" material="wood" polygon="27,-23,34,-40,31,-66,24,-146,21,-204,23,-264,20,-286,-2,-257,-14,-213,-23,-102,-20,-52,-11,-17," smoothFactor="2" />
+<polygon_materialized x="192" y="474" material="wood" polygon="-51,-11,-92,-13,-117,-10,-115,-23,-61,-44,-12,-48,42,-47,96,-45,108,-45,134,-35,139,-9,66,11," smoothFactor="2" />
+<grab x="27" y="195" length="30" target_x="0" target_y="0" target_id="ttt" balloons="0" />
+<grab x="28" y="247" length="30" target_x="0" target_y="0" target_id="ttt" balloons="0" />
+<grab x="28" y="297" length="30" target_x="0" target_y="0" target_id="ttt" balloons="0" />
+<grab x="29" y="344" length="30" target_x="0" target_y="0" target_id="ttt" balloons="0" />
+<grab x="288" y="332" length="30" target_x="0" target_y="0" target_id="ttt" balloons="0" />
+<grab x="293" y="291" length="30" target_x="0" target_y="0" target_id="ttt" balloons="0" />
+<grab x="293" y="245" length="30" target_x="0" target_y="0" target_id="ttt" balloons="0" />
+<grab x="292" y="193" length="30" target_x="0" target_y="0" target_id="ttt" balloons="0" />
+</layer>
+</map>
