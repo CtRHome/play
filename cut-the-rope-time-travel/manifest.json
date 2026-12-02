@@ -1,0 +1,20 @@
+{
+  "short_name": "Cut the Rope Time Travel",
+  "name": "Cut the Rope: Time Travel",
+  "icons": [
+    {
+      "src": "icon24.png",
+      "type": "image/png",
+      "sizes": "24x24"
+    },
+    {
+      "src": "icon512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#63CBEF",
+  "background_color": "#000000"
+}
