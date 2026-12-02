@@ -7055,9 +7055,12 @@ var ASM_CONSTS = {
         } catch (e) {}
     },
     875087: () => {
+        // Was a 5s delay: the result screen hides its buttons until this
+        // "break:result" interstitial resolves. Run it right away so the
+        // buttons show with the level complete screen, like other versions.
         setTimeout(function() {
             Module._famobi_showad_scheduled()
-        }, 5e3)
+        }, 0)
     },
     875160: () => {
         if (Module.zfAudioDisabled) return;
@@ -7325,7 +7328,15 @@ var ASM_CONSTS = {
                     return false
                 }
             };
+            // Key of the music track that is playing (or loading), so asking
+            // for the same track again keeps it going instead of restarting it.
+            audio.currentMusic = null;
+            // {key, pos} of the music track while the game is paused.
+            audio.pausedMusic = null;
+            audio.musicToken = 0;
             audio.stopMusic = function() {
+                audio.currentMusic = null;
+                audio.pausedMusic = null;
                 try {
                     var playing = audio.playing;
                     for (var k in playing) {
@@ -7416,9 +7427,40 @@ var ASM_CONSTS = {
             if (b.indexOf("music_") === 0) infinite = true
         } catch (_) {}
         var isMusic = typeof audio.isMusicKey === "function" ? audio.isMusicKey(key) : false;
-        if (isMusic && typeof audio.stopMusic === "function") audio.stopMusic();
+        var musicOffset = 0;
+        var musicToken = 0;
+        if (isMusic) {
+            // Restart, next level and resume all request the game music again.
+            // Keep the track going if it is already playing, continue it from
+            // where it was if it was paused (see stopAll), and only start over
+            // when switching tracks (e.g. back to the menu music).
+            if (audio.currentMusic === key) {
+                if (!audio.pausedMusic) {
+                    var cur = audio.playing[key];
+                    if (cur) {
+                        var curVol = Math.max(0, Math.min(1, isNaN(vol) ? 1 : vol));
+                        for (var ci = 0; ci < cur.length; ci++) {
+                            try {
+                                cur[ci].gain.gain.value = curVol
+                            } catch (e) {}
+                        }
+                    }
+                    return
+                }
+                musicOffset = audio.pausedMusic.pos;
+                audio.pausedMusic = null
+            } else {
+                if (typeof audio.stopMusic === "function") audio.stopMusic();
+                audio.currentMusic = key
+            }
+            musicToken = audio.musicToken = (audio.musicToken | 0) + 1
+        }
         var startWithBuffer = function(buf) {
-            if (!buf) return;
+            if (isMusic && (audio.currentMusic !== key || audio.musicToken !== musicToken || audio.pausedMusic)) return;
+            if (!buf) {
+                if (isMusic) audio.currentMusic = null;
+                return
+            }
             var gain = audio.ctx.createGain();
             var eff = Math.max(0, Math.min(1, isNaN(vol) ? 1 : vol));
             gain.gain.value = eff;
@@ -7427,8 +7469,9 @@ var ASM_CONSTS = {
             var dst = audio.masterGain ? audio.masterGain : audio.ctx.destination;
             src.loop = !!infinite;
             src.connect(gain).connect(dst);
+            var offset = isMusic && buf.duration > 0 ? musicOffset % buf.duration : 0;
             try {
-                src.start(0)
+                src.start(0, offset)
             } catch (e) {
                 console.warn("[Audio] start failed", e)
             }
@@ -7436,7 +7479,9 @@ var ASM_CONSTS = {
             audio.playing[key].push({
                 src,
                 gain,
-                isMusic
+                isMusic,
+                startedAt: audio.ctx.currentTime,
+                offset
             });
             src.onended = function() {
                 var arr = audio.playing[key];
@@ -7463,6 +7508,10 @@ var ASM_CONSTS = {
         var key = Module.__soundKeys && Module.__soundKeys[$0 | 0] ? Module.__soundKeys[$0 | 0] : null;
         if (!key) return;
         var n = $1 | 0;
+        if (Module.zfAudio.pausedMusic && Module.zfAudio.pausedMusic.key === key) {
+            Module.zfAudio.pausedMusic = null;
+            Module.zfAudio.currentMusic = null
+        }
         var arr = Module.zfAudio.playing[key];
         if (!arr || arr.length === 0) return;
         if (n <= 0 || n > arr.length) n = arr.length;
@@ -7472,19 +7521,42 @@ var ASM_CONSTS = {
                 it.src.stop(0)
             } catch (e) {}
         }
+        if (Module.zfAudio.currentMusic === key && arr.length === 0) Module.zfAudio.currentMusic = null
     },
     884277: () => {
         if (!Module.zfAudio) return;
-        var playing = Module.zfAudio.playing;
+        // The game calls this when pausing (and on the way back to the menu).
+        // Stop the sound effects, but only pause the music: remember where it
+        // was so the next request for the same track (resume, restart) picks
+        // it up from there. Switching tracks (menu music) discards it.
+        var audio = Module.zfAudio;
+        var playing = audio.playing;
         for (var k in playing) {
             var arr = playing[k];
             if (!arr) continue;
-            while (arr.length) {
-                var it = arr.shift();
+            for (var i = arr.length - 1; i >= 0; i--) {
+                var it = arr[i];
+                arr.splice(i, 1);
+                if (it && it.isMusic && !audio.pausedMusic) {
+                    var pos = 0;
+                    try {
+                        pos = it.offset + (audio.ctx.currentTime - it.startedAt);
+                        if (it.src.buffer && it.src.buffer.duration > 0) pos = pos % it.src.buffer.duration
+                    } catch (e) {}
+                    audio.pausedMusic = {
+                        key: k,
+                        pos: pos
+                    }
+                }
                 try {
                     it.src.stop(0)
                 } catch (e) {}
             }
+        }
+        // Music requested but still loading: keep it from starting while paused.
+        if (audio.currentMusic && !audio.pausedMusic) audio.pausedMusic = {
+            key: audio.currentMusic,
+            pos: 0
         }
     },
     884485: () => {
